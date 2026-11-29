@@ -1,0 +1,1878 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<cockatrice_carddatabase version='4'>
+	<sets>
+		<set>
+			<name>HSR</name>
+			<longname></longname>
+			<settype>Custom</settype>
+			<releasedate>2026-11-29</releasedate>
+		</set>
+	</sets>
+	<cards>
+		<card>
+			<name>Herta Puppet</name>
+			<text>When Herta Puppet enters, surveil X, where X is the number of creatures you control named Herta Puppet or The Herta.
+A deck can have any number of cards named Herta Puppet.</text>
+			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/0.png" num="26">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Robot</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>March 7th of the Astral Express</name>
+			<text>Reach (This creature can block creatures with flying.)
+Whenever one or more other creatures you control leave the battlefield without dying, put a +1/+1 counter on target creature you control.</text>
+			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/1.png" num="29">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Nameless</type>
+				<maintype>Creature</maintype>
+				<manacost>2U</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>2/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Dan Heng of the Astral Express</name>
+			<text>Trample
+Whenever Dan Heng becomes the target of a spell or ability you control, put a +1/+1 counter on Dan Heng. This ability triggers only once each turn.</text>
+			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/2.png" num="61">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Dragon Nameless Warrior</type>
+				<maintype>Creature</maintype>
+				<manacost>2G</manacost>
+				<cmc>3</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Bailu</name>
+			<text>Lifelink
+Sacrifice Bailu: Put a lifelink counter on target creature you control. Until end of turn, it gains indestructible. Tap it.</text>
+			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/3.png" num="67">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Dragon Doctor</type>
+				<maintype>Creature</maintype>
+				<manacost>1GW</manacost>
+				<cmc>3</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Himeko of the Astral Express</name>
+			<text>Prowess
+As long as you control two or more Nameless, other Nameless creatures you control get +1/+1.</text>
+			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/4.png" num="48">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Nameless</type>
+				<maintype>Creature</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Blade, Stellaron Hunter</name>
+			<text>As long as it&apos;s your turn, Blade has indestructible.
+As long as your life total is less than half your starting life total, Blade has double strike.</text>
+			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/5.png" num="68">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Warrior</type>
+				<maintype>Creature</maintype>
+				<manacost>1RW</manacost>
+				<cmc>3</cmc>
+				<colors>WR</colors>
+				<coloridentity>WR</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Sunday of the Astral Express</name>
+			<text>At the beginning of your postcombat main phase, if you lost and gained life this turn, proliferate.
+Pay 3 life: Put a lifelink counter on target creature you control. (Damage dealt by this this creature also causes you to gain that much life.)</text>
+			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/6.png" num="86">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Angel Nameless</type>
+				<maintype>Creature</maintype>
+				<manacost>WB</manacost>
+				<cmc>2</cmc>
+				<colors>WB</colors>
+				<coloridentity>WB</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Welt of the Astral Express</name>
+			<text>Whenever you cast a Nameless spell or a Class spell, draw a card.
+As long as you control two or more Nameless, Nameless spells and noncreature spells you cast cost {1} less to cast.</text>
+			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/7.png" num="32">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Nameless</type>
+				<maintype>Creature</maintype>
+				<manacost>2U</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Iron Cavalry</name>
+			<text>Squad {2} (As an additional cost to cast this spell, you may pay {2} any number of times. When this creature enters, create that many tokens that are copies of it.)</text>
+			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/8.png" num="37">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Knight</type>
+				<maintype>Creature</maintype>
+				<manacost>1BB</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Black Swan, Memokeeper</name>
+			<text>{T}: The next time an instant or sorcery card would be put into a graveyard, exile it with a memory counter instead.
+{T}: Choose target card in exile with a memory counter on it. You may play it this turn. If that card would be put into a graveyard this turn, exile it instead.</text>
+			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/9.png" num="22">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Cleric</type>
+				<maintype>Creature</maintype>
+				<manacost>2U</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>2/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Sparkle, Masked Fool</name>
+			<text>Menace (This creature can&apos;t be blocked except by two or more creatures.)
+Whenever Sparkle deals combat damage to a player, you may discard your hand. If you do, return target permanent card from your graveyard to your hand.</text>
+			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/10.png" num="84">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Performer</type>
+				<maintype>Creature</maintype>
+				<manacost>2BR</manacost>
+				<cmc>4</cmc>
+				<colors>BR</colors>
+				<coloridentity>BR</coloridentity>
+				<pt>4/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>The Simulated Universe</name>
+			<text>{T}: Add {C}.
+{1}, {T}: Add two mana in any combination of colors. Spend this mana only to cast Class spells or to activate abilities of Classes.</text>
+			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/11.png" num="98">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Aeon&apos;s Gaze</name>
+			<text>Choose one — 
+• Exile target creature you don&apos;t control.
+• Put an indestructible counter on target creature you control.</text>
+			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/12.png" num="1">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>6</manacost>
+				<cmc>6</cmc>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>The Astral Express</name>
+			<text></text>
+			<set rarity="mythic" picurl="https://degasthepink.github.io/sets/HSR-files/img/13.png" num="89">HSR</set>
+			<prop>
+				<layout>leveler</layout>
+				<side>front</side>
+				<type>Legendary Artifact — Spacecraft</type>
+				<maintype>Artifact</maintype>
+				<manacost>4</manacost>
+				<cmc>4</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>You Suck, Bro</name>
+			<text>Target creature gets -1/-1 until end of turn.
+Draw a card.</text>
+			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/14.png" num="43">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>B</manacost>
+				<cmc>1</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>All In!</name>
+			<text>Until end of turn, lands you control gain &quot;Sacrifice this land: Create a Treasure token.&quot;</text>
+			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/15.png" num="45">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>R</manacost>
+				<cmc>1</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Fight With Me</name>
+			<text>Put a +1/+1 counter on each creature you control.</text>
+			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/16.png" num="12">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Zero Skill, All Grind</name>
+			<text>Whenever you trailblaze, you get an experience counter. (Whenever one or more opponents lose life during combat on your turn, you trailblaze. This happens only once each combat.)
+Creatures you control get +1/+1 for each experience counter you have.</text>
+			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/17.png" num="58">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Penacony</name>
+			<text>This land enters tapped.
+{T}: Add {B}.
+Station (Tap another creature you control: Put charge counters equal to its power on this Planet. Station only as a sorcery.)
+[level 4+] {B},{T}, Sacrifice another permanent: Create a Treasure token.</text>
+			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/18.png" num="96">HSR</set>
+			<prop>
+				<layout>leveler</layout>
+				<side>front</side>
+				<type>Land — Planet</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Jarilo-VI</name>
+			<text>This land enters tapped.
+{T}: Add {U}.
+Station (Tap another creature you control: Put charge counters equal to its power on this Planet. Station only as a sorcery.)
+[level 6+] {1}{U}, {T}: Put a stun counter on target creature. Activate only as a sorcery.</text>
+			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/19.png" num="95">HSR</set>
+			<prop>
+				<layout>leveler</layout>
+				<side>front</side>
+				<type>Land — Planet</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>The Xianzhou Luofu</name>
+			<text>This land enters tapped.
+{T}: Add {G}.
+Station (Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery. It&apos;s an artifact creature at 4+.)
+[level 4+] Flying (That creature can&apos;t be blocked except by creatures with flying or reach.) [2/3]</text>
+			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/20.png" num="92">HSR</set>
+			<prop>
+				<layout>leveler</layout>
+				<side>front</side>
+				<type>Artifact Land — Planet Spacecraft</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Amphoreus</name>
+			<text>This land enters tapped.
+{T}: Add {W}.
+Station (Tap another creature you control: Put charge counters equal to its power on this Planet. Station only as a sorcery.)
+[level 12+] {2}{W}{W}, {T}: Return to the battlefield tapped all creature cards in your graveyard that were put there from the battlefield this turn. Activate only as a sorcery.</text>
+			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/21.png" num="93">HSR</set>
+			<prop>
+				<layout>leveler</layout>
+				<side>front</side>
+				<type>Land — Planet</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Herta Space Station</name>
+			<text>Whenever you draw a card, put a charge counter on this Spacecraft.
+Station (Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery. It&apos;s an artifact creature at 8+.)
+[level 8+] Flying, vigilance
+Whenever you trailblaze, draw a card. (Whenever one or more opponents lose life during combat on your turn, you trailblaze. This happens only once each combat.) [4/4]</text>
+			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/22.png" num="27">HSR</set>
+			<prop>
+				<layout>leveler</layout>
+				<side>front</side>
+				<type>Legendary Artifact — Spacecraft</type>
+				<maintype>Artifact</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Planarcadia</name>
+			<text>This land enters tapped.
+{T}: Add {R}.
+Station (Tap another creature you control: Put charge counters equal to its power on this Planet. Station only as a sorcery.)
+[level 6+] {2}{R}, {T}: Draw two cards, then discard a card at random.</text>
+			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/23.png" num="97">HSR</set>
+			<prop>
+				<layout>leveler</layout>
+				<side>front</side>
+				<type>Land — Planet</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Bronya, Supreme Guardian</name>
+			<text>Vigilance
+Whenever Bronya attacks or blocks, other creatures you control get +1/+1 until end of turn.</text>
+			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/24.png" num="9">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Noble</type>
+				<maintype>Creature</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Robin, Charmony&apos;s Headliner</name>
+			<text>Lifelink (Damage dealt by this this creature also causes you to gain that much life.)
+If an ability of an Angel or a Nameless you control triggers, that ability triggers an additional time.</text>
+			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/25.png" num="16">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Angel Noble Performer</type>
+				<maintype>Creature</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Seele, Butterfly of Tempest</name>
+			<text>Haste (This creature can attack and {T} as soon as it comes under your control.)
+Whenever a blocking creature dealt combat damage by Seele this turn dies, if Seele is on the battlefield, untap her. After this phase, there is an additional combat phase.</text>
+			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/26.png" num="53">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Rogue</type>
+				<maintype>Creature</maintype>
+				<manacost>2RR</manacost>
+				<cmc>4</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Aha Instant</name>
+			<text>Each creature you control deals damage equal to its power to target creature you don&apos;t control.</text>
+			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/27.png" num="44">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>3R</manacost>
+				<cmc>4</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Kafka, Stellaron Hunter</name>
+			<text>Menace
+Whenever Kafka deals combat damage to a player, put two bleed counters on that player, then each opponent loses life equal to the number of counters they have. (At the beginning of your upkeep, if you have any bleed counters, remove a bleed counter and lose 1 life.)</text>
+			<set rarity="mythic" picurl="https://degasthepink.github.io/sets/HSR-files/img/28.png" num="38">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Rogue</type>
+				<maintype>Creature</maintype>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Trailblazer of the Astral Express</name>
+			<text>Whenever you trailblaze, put a +1/+1 counter on Trailblazer. (Whenever one or more opponents lose life during combat on your turn, you trailblaze. This happens only once each combat.)</text>
+			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/29.png" num="6">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Nameless</type>
+				<maintype>Creature</maintype>
+				<manacost>3</manacost>
+				<cmc>3</cmc>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>As I&apos;ve Written</name>
+			<text>Spells and abilities your opponents control can&apos;t cause cards in your graveyard to leave your graveyard.</text>
+			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/30.png" num="88">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost>1</manacost>
+				<cmc>1</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>The Galactic Baseballer</name>
+			<text>{1}, {T}: Add one mana of any color.
+Grandeur — Discard another card named The Galactic Baseballer: Move a counter from target creature you control onto another target creature you control. Activate only as a sorcery.</text>
+			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/31.png" num="2">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Nameless</type>
+				<maintype>Creature</maintype>
+				<manacost>2</manacost>
+				<cmc>2</cmc>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Path of the Hunt</name>
+			<text>(Gain the next level as a sorcery to add its ability.)
+When this Class enters, put a trample counter on target creature you control.
+{1}{G} Level 2
+Whenever a creature you control deals combat damage to a player, put a bleed counter on that player. (At the beginning of your upkeep, if you have any bleed counters, remove a bleed counter and lose 1 life.)
+{2}{R} Level 3
+If a source you control would deal damage to a player who has a bleed counter, it deals double that damage instead.</text>
+			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/32.png" num="81">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Enchantment — Class</type>
+				<maintype>Enchantment</maintype>
+				<manacost>RG</manacost>
+				<cmc>2</cmc>
+				<colors>RG</colors>
+				<coloridentity>RG</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Path of Elation</name>
+			<text>(Gain the next level as a sorcery to add its ability.)
+When this Class enters, put a menace counter on target creature you control.
+{B} Level 2
+Whenever a player draws their second card each turn, that player discards a card.
+{1}{R}{B} Level 3
+Whenever one or more cards are put into a graveyard from a hand or library, this Class deals 1 damage to target player and you gain 1 life.</text>
+			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/33.png" num="74">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Enchantment — Class</type>
+				<maintype>Enchantment</maintype>
+				<manacost>BR</manacost>
+				<cmc>2</cmc>
+				<colors>BR</colors>
+				<coloridentity>BR</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Path of Abundance</name>
+			<text>(Gain the next level as a sorcery to add its ability.)
+When this Class enters, put a vigilance counter on target creature you control.
+{2}{G} Level 2
+When this Class becomes level 2, return target permanent card with mana value 2 or less from your graveyard to your hand.
+{3}{W} Level 3
+When this Class becomes level 3, return target permanent card with mana value 3 or less from your graveyard to the battlefield.</text>
+			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/34.png" num="72">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Enchantment — Class</type>
+				<maintype>Enchantment</maintype>
+				<manacost>GW</manacost>
+				<cmc>2</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Path of Harmony</name>
+			<text>(Gain the next level as a sorcery to add its ability.)
+When this Class enters, put a lifelink counter on target creature you control.
+{W}{B} Level 2
+At the beginning of your end step, if you lost and gained life this turn, draw a card.
+{W}{B} Level 3
+Whenever you gain life, each opponent loses 1 life.</text>
+			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/35.png" num="76">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Enchantment — Class</type>
+				<maintype>Enchantment</maintype>
+				<manacost>WB</manacost>
+				<cmc>2</cmc>
+				<colors>WB</colors>
+				<coloridentity>WB</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Path of Nihility</name>
+			<text>(Gain the next level as a sorcery to add its ability.)
+When this Class enters, put a stun counter on target creature you don&apos;t control.
+{1}{B} Level 2
+If a card you don&apos;t own would be put into a graveyard, exile it instead.
+{1}{B}{B} Level 3
+Whenever a nonland permanent you don&apos;t own leaves the battlefield, its owner loses 1 life.</text>
+			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/36.png" num="77">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Enchantment — Class</type>
+				<maintype>Enchantment</maintype>
+				<manacost>UB</manacost>
+				<cmc>2</cmc>
+				<colors>UB</colors>
+				<coloridentity>UB</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Path of Remembrance</name>
+			<text>(Gain the next level as a sorcery to add its ability.)
+When this Class enters, put a hexproof counter on target creature you control.
+{2}{U}{U} Level 2
+When this Class becomes level 2, you may cast target instant or sorcery card from a graveyard without paying its mana cost. If a spell cast this way would be put into a graveyard, exile it instead.
+{2}{G}{G} Level 3
+When this Class becomes level 3, return this Class and up to one other target permanent to their owners&apos; hands.</text>
+			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/37.png" num="80">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Enchantment — Class</type>
+				<maintype>Enchantment</maintype>
+				<manacost>GU</manacost>
+				<cmc>2</cmc>
+				<colors>UG</colors>
+				<coloridentity>UG</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Path of Destruction</name>
+			<text>(Gain the next level as a sorcery to add its ability.)
+When this Class enters, put a first strike counter on target creature you control.
+{W}{W} Level 2
+Whenever you attack, put a +1/+1 counter on target attacking creature.
+{R}{R} Level 3
+All creatures attack each combat if able.</text>
+			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/38.png" num="73">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Enchantment — Class</type>
+				<maintype>Enchantment</maintype>
+				<manacost>RW</manacost>
+				<cmc>2</cmc>
+				<colors>WR</colors>
+				<coloridentity>WR</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Path of Propagation</name>
+			<text>(Gain the next level as a sorcery to add its ability.)
+When this Class enters, put a deathtouch counter on target creature you control
+{1}{G}{G} Level 2
+At the beginning of your upkeep, create a black and green 1/1 Insect creature token.
+{1}{B}{B} Level 3
+Tokens you control have menace and haste.</text>
+			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/39.png" num="79">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Enchantment — Class</type>
+				<maintype>Enchantment</maintype>
+				<manacost>BG</manacost>
+				<cmc>2</cmc>
+				<colors>BG</colors>
+				<coloridentity>BG</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Path of Preservation</name>
+			<text>(Gain the next level as a sorcery to add its ability.)
+When this Class enters, put a shield counter on target creature you control.
+{W}{W} Level 2
+Creatures you control have ward {1}.
+{2}{U}{U} Level 3
+At the beginning of your end step, you may exile target creature you control, then return that card to the battlefield under its owner&apos;s control with a shield counter on it.</text>
+			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/40.png" num="78">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Enchantment — Class</type>
+				<maintype>Enchantment</maintype>
+				<manacost>WU</manacost>
+				<cmc>2</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Path of Trailblaze</name>
+			<text>(Gain the next level as a sorcery to add its ability.)
+When this Class enters, put a +1/+1 counter on target creature you control. It becomes an Incarnation in addition to its other types.
+{4} Level 2
+When this Class becomes level 2, put one of each kind of counter among creatures you control on target Incarnation you control.
+{8} Level 3
+When this Class becomes level 3, take an extra turn after this one. During your next turn, permanents you control have hexproof and indestructible.</text>
+			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/41.png" num="3">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Enchantment — Class</type>
+				<maintype>Enchantment</maintype>
+				<manacost>2</manacost>
+				<cmc>2</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Path of Erudition</name>
+			<text>(Gain the next level as a sorcery to add its ability.)
+When this Class enters, put a prowess counter on target creature you control.
+{2}{U} Level 2
+When this Class becomes level 2, draw two cards.
+{3}{R} Level 3
+Whenever you cast an instant or sorcery that targets only a single creature you don&apos;t control, you may copy that spell. You may choose new targets for the copy.</text>
+			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/42.png" num="75">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Enchantment — Class</type>
+				<maintype>Enchantment</maintype>
+				<manacost>UR</manacost>
+				<cmc>2</cmc>
+				<colors>UR</colors>
+				<coloridentity>UR</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Time to Twirl</name>
+			<text>Return target creature you don&apos;t control to its owner&apos;s hand.</text>
+			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/43.png" num="31">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Charmony Dove</name>
+			<text>Flying
+When this creature enters or dies, you gain 1 life.</text>
+			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/44.png" num="10">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Bird</type>
+				<maintype>Creature</maintype>
+				<manacost>W</manacost>
+				<cmc>1</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Himeko&apos;s Coffee</name>
+			<text>When this artifact enters, it deals 3 damage to target player and 3 damage to you.
+{2}, {T}, Sacrifice this artifact: You gain 3 life.</text>
+			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/45.png" num="49">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact — Food</type>
+				<maintype>Artifact</maintype>
+				<manacost>R</manacost>
+				<cmc>1</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Hard Chip of Nihility</name>
+			<text>When this artifact enters, exile target card from a graveyard.
+{T}: Add {C}.</text>
+			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/46.png" num="90">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost>2</manacost>
+				<cmc>2</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Goodnight</name>
+			<text>Target player mills four cards. Until end of turn, you may cast a spell from among the cards milled this way, and you may spend mana as though it were mana of any color to cast it.</text>
+			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/47.png" num="24">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Phainon</name>
+			<text>First strike
+When Phainon enters or transforms into Phainon, draw a card.
+At the beginning of your upkeep, if you control only one creature, transform Phainon.
+---
+(Back): Khaslana, Beginning of the End</text>
+			<set rarity="mythic" picurl="https://degasthepink.github.io/sets/HSR-files/img/48_front.png" num="15a">HSR</set>
+			<prop>
+				<layout>transform</layout>
+				<side>front</side>
+				<type>Legendary Creature — Demigod</type>
+				<maintype>Creature</maintype>
+				<manacost>2WW</manacost>
+				<cmc>4</cmc>
+				<colors>W</colors>
+				<coloridentity>WR</coloridentity>
+				<pt>4/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related attach="transform">Khaslana, Beginning of the End</related>
+		</card>
+		<card>
+			<name>Khaslana, Beginning of the End</name>
+			<text>Flying, first strike
+At the beginning of your end step, transform Khaslana.
+---
+(Front): Phainon</text>
+			<set rarity="mythic" picurl="https://degasthepink.github.io/sets/HSR-files/img/48_back.png" num="15b">HSR</set>
+			<prop>
+				<layout>transform</layout>
+				<side>back</side>
+				<type>Legendary Creature — Demigod Incarnation</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>WR</colors>
+				<coloridentity>WR</coloridentity>
+				<pt>6/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related attach="transform">Phainon</related>
+		</card>
+		<card>
+			<name>Cyrene</name>
+			<text>You may cast Cyrene from exile.
+At the beginning of your upkeep, transform Cyrene.
+{1}{G}, Exile Cyrene from your graveyard: Put a +1/+1 counter on target creature you control.
+---
+(Back): Cyrene, Heart of Amphoreus</text>
+			<set rarity="mythic" picurl="https://degasthepink.github.io/sets/HSR-files/img/50_front.png" num="60a">HSR</set>
+			<prop>
+				<layout>transform</layout>
+				<side>front</side>
+				<type>Legendary Creature — Illusion Priestess</type>
+				<maintype>Creature</maintype>
+				<manacost>2G</manacost>
+				<cmc>3</cmc>
+				<colors>G</colors>
+				<coloridentity>UG</coloridentity>
+				<pt>1/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related attach="transform">Cyrene, Heart of Amphoreus</related>
+		</card>
+		<card>
+			<name>Cyrene, Heart of Amphoreus</name>
+			<text>Flying
+Whenever Cyrene attacks, choose a kind of counter among creatures you control. Put a counter of that kind on each creature you control.
+---
+(Front): Cyrene</text>
+			<set rarity="mythic" picurl="https://degasthepink.github.io/sets/HSR-files/img/50_back.png" num="60b">HSR</set>
+			<prop>
+				<layout>transform</layout>
+				<side>back</side>
+				<type>Legendary Creature — Demigod Incarnation</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>UG</colors>
+				<coloridentity>UG</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related attach="transform">Cyrene</related>
+		</card>
+		<card>
+			<name>Hop In</name>
+			<text>Search your library for a basic land card or a Planet card, reveal it, put it into your hand, then shuffle.</text>
+			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/52.png" num="62">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>G</manacost>
+				<cmc>1</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Star Rail Warp</name>
+			<text>Reveal the top five cards of your library. You may choose a legendary creature card from among them. Put that card onto the battlefield or into your hand. Put the rest on the bottom of your library in a random order.</text>
+			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/53.png" num="66">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>3G</manacost>
+				<cmc>4</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>The Swarm</name>
+			<text>Squad {G} (As an additional cost to cast this spell, you may pay {G} any number of times. When this creature enters, create that many tokens that are copies of it.)
+When this creature enters, if it isn&apos;t a token, create a token copy of this creature for each creature named The Swarm you control.</text>
+			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/54.png" num="87">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Insect</type>
+				<maintype>Creature</maintype>
+				<manacost>2BG</manacost>
+				<cmc>4</cmc>
+				<colors>BG</colors>
+				<coloridentity>BG</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>The Herta</name>
+			<text>Ward {2}
+{X}{U}: Create a token copy of target nontoken artifact or enchantment with mana value X or less, except it isn&apos;t legendary. Activate only as a sorcery.</text>
+			<set rarity="mythic" picurl="https://degasthepink.github.io/sets/HSR-files/img/55.png" num="25">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Incarnation Scientist</type>
+				<maintype>Creature</maintype>
+				<manacost>4U</manacost>
+				<cmc>5</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Sampo, Mr. Cold Feet</name>
+			<text>Whenever a player casts their first spell each turn from anywhere other than their hand, that player loses 1 life and you create a tapped Treasure token. (It&apos;s an artifact with &quot;{T}, Sacrifice this token: Add one mana of any color.&quot;)</text>
+			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/56.png" num="41">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Rogue</type>
+				<maintype>Creature</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Mara-Struck Soldier</name>
+			<text>When this creature dies, you may exile it from your graveyard. If you do, create a token that&apos;s a copy of it.</text>
+			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/57.png" num="65">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Zombie Soldier</type>
+				<maintype>Creature</maintype>
+				<manacost>3G</manacost>
+				<cmc>4</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Banana Outrage</name>
+			<text>Until end of turn, all creatures lose all abilities and become green Monkey creatures with base power and toughness 0/1.</text>
+			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/58.png" num="21">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>2U</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Acheron</name>
+			<text>Whenever a player puts a counter on a creature for the second time each turn, draw a card, then you may transform Acheron.
+---
+(Back): Acheron, Guardian of Nihility</text>
+			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/59_front.png" num="20a">HSR</set>
+			<prop>
+				<layout>transform</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Ranger</type>
+				<maintype>Creature</maintype>
+				<manacost>2U</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>UB</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related attach="transform">Acheron, Guardian of Nihility</related>
+		</card>
+		<card>
+			<name>Acheron, Guardian of Nihility</name>
+			<text>Acheron can&apos;t be blocked.
+Whenever Acheron deals combat damage to a player, remove all counters from target creature defending player controls, then transform Acheron.
+---
+(Front): Acheron</text>
+			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/59_back.png" num="20b">HSR</set>
+			<prop>
+				<layout>transform</layout>
+				<side>back</side>
+				<type>Legendary Creature — Human Incarnation Ranger</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>UB</colors>
+				<coloridentity>UB</coloridentity>
+				<pt>3/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related attach="transform">Acheron</related>
+		</card>
+		<card>
+			<name>Livestream</name>
+			<text>Tap up to three target creatures. Put a stun counter on each of them.</text>
+			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/61.png" num="28">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>4U</manacost>
+				<cmc>5</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Sparxie, Fool Masked</name>
+			<text>Menace (This creature can&apos;t be blocked except by two or more creatures.)
+When Sparxie enters, you may have each player discard their hand, then draw that many cards.</text>
+			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/62.png" num="85">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Performer</type>
+				<maintype>Creature</maintype>
+				<manacost>2BR</manacost>
+				<cmc>4</cmc>
+				<colors>BR</colors>
+				<coloridentity>BR</coloridentity>
+				<pt>2/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Spirit Whisper</name>
+			<text>Gain control of target creature until end of turn. Untap it, it gains haste until end of turn. At the beginning of the next upkeep, that creature deals 1 damage to each other creature its owner controls. (That creature can attack and {T} as soon as it comes under your control.)</text>
+			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/63.png" num="54">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Romantic Rendezvous</name>
+			<text>Discard a card, then draw two cards.</text>
+			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/64.png" num="51">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Firefly</name>
+			<text>When Firefly enters or transforms into Firefly, discard a card, then draw a card.
+At the beginning of each end step, if you have three or fewer cards in your hand, transform Firefly.
+---
+(Back): S.A.M., Stellaron Hunter</text>
+			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/65_front.png" num="47a">HSR</set>
+			<prop>
+				<layout>transform</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Rogue</type>
+				<maintype>Creature</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related attach="transform">S.A.M., Stellaron Hunter</related>
+		</card>
+		<card>
+			<name>S.A.M., Stellaron Hunter</name>
+			<text>Flying, prowess
+At the beginning of your end step, transform S.A.M.
+---
+(Front): Firefly</text>
+			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/65_back.png" num="47b">HSR</set>
+			<prop>
+				<layout>transform</layout>
+				<side>back</side>
+				<type>Legendary Artifact Creature — Human Rogue</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related attach="transform">Firefly</related>
+		</card>
+		<card>
+			<name>Castorice</name>
+			<text>Deathtouch
+At the beginning of each end step, if you lost life this turn, transform Castorice.
+---
+(Back): Pollux, Netherwing Husk</text>
+			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/67_front.png" num="35a">HSR</set>
+			<prop>
+				<layout>transform</layout>
+				<side>front</side>
+				<type>Legendary Creature — Demigod</type>
+				<maintype>Creature</maintype>
+				<manacost>2BB</manacost>
+				<cmc>4</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>2/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related attach="transform">Pollux, Netherwing Husk</related>
+		</card>
+		<card>
+			<name>Pollux, Netherwing Husk</name>
+			<text>Deathtouch
+At the beginning of your end step, if a creature died this turn, each opponent loses half their life, rounded up.
+At the beginning of your end step, if no creature died this turn, transform Pollux.
+---
+(Front): Castorice</text>
+			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/67_back.png" num="35b">HSR</set>
+			<prop>
+				<layout>transform</layout>
+				<side>back</side>
+				<type>Legendary Creature — Dragon Demigod</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related attach="transform">Castorice</related>
+		</card>
+		<card>
+			<name>Wubbaboo</name>
+			<text>Flying (This creature can&apos;t be blocked except by creatures with flying or reach.)
+When this creature enters, you may return another target nonland permanent you control to its owner&apos;s hand.</text>
+			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/69.png" num="34">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Spirit</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Negotiation Starts</name>
+			<text>Counter target spell unless its controller pays {X}, where X is the number of kind of counters among creatures you control.</text>
+			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/71.png" num="30">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Silvermane Guards</name>
+			<text>When this creature enters, put a shield counter on another target creature you control.</text>
+			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/72.png" num="17">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Soldier</type>
+				<maintype>Creature</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Horizon of Existence</name>
+			<text>When this land enters, exile target card from a graveyard.
+{T}: Add {C}.
+{2}{B}, {T}, Sacrifice this land: You may play the card exiled with this land this turn, and you may spend mana as though it were mana of any color to cast it.</text>
+			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/73.png" num="94">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Transactional Recovery</name>
+			<text>Return target creature card with mana value 3 or less from your graveyard to the battlefield. It enters with a lifelink counter on it. (Damage dealt by this spell also causes you to gain that much life.)</text>
+			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/74.png" num="19">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>3W</manacost>
+				<cmc>4</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Cosmic Reversal</name>
+			<text>Until end of turn, target creature gains &quot;When this creature dies, return it to the battlefield tapped under its owner&apos;s control and target player loses 2 life.&quot;</text>
+			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/75.png" num="36">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>B</manacost>
+				<cmc>1</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>When Geniuses Meet</name>
+			<text>Choose one —
+• Draw two cards. Target creature can&apos;t be blocked this turn.
+• Draw two cards. Target creature gains hexproof until end of turn. (This instant can&apos;t be the target of spells or abilities your opponents control.)</text>
+			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/76.png" num="33">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>3U</manacost>
+				<cmc>4</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Weakness Break</name>
+			<text>As an additional cost to cast this spell, you may discard a card.
+Each creature gets -2/-2 until end of turn. If you paid the additional cost, creatures your opponents control get -2/-2 until end of turn instead.</text>
+			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/77.png" num="42">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>3B</manacost>
+				<cmc>4</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Trailblazer, Nameless Hero</name>
+			<text>When Trailblazer enters, search your library for a Class enchantment and put it on the battlefield, then shuffle.
+{W}{U}{B}{R}{G}: If you control five or more Class enchantments that are level 3, you win the game.</text>
+			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/78.png" num="5">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Nameless</type>
+				<maintype>Creature</maintype>
+				<manacost>4</manacost>
+				<cmc>4</cmc>
+				<coloridentity>WUBRG</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Trailblazer, Akivili&apos;s Proxy</name>
+			<text>Trailblazer enters with a stellaron counter on it.
+Remove a stellaron counter from Trailblazer: For each Class enchantment you control, you may have it gain a level. Activate only as a sorcery.</text>
+			<set rarity="mythic" picurl="https://degasthepink.github.io/sets/HSR-files/img/79.png" num="4">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Incarnation Nameless</type>
+				<maintype>Creature</maintype>
+				<manacost>5</manacost>
+				<cmc>5</cmc>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Asta, Head Researcher</name>
+			<text>Whenever you trailblaze, create a Treasure token. (Whenever one or more opponents lose life during combat on your turn, you trailblaze. This happens only once each combat.)</text>
+			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/80.png" num="46">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Noble Scientist</type>
+				<maintype>Creature</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>1/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Clara</name>
+			<text>{T}: Put a +1/+1 counter on Clara. Activate only as a sorcery.
+Whenever you lose life, you may transform Clara.
+---
+(Back): Clara and Mr. Svarog</text>
+			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/81_front.png" num="11a">HSR</set>
+			<prop>
+				<layout>transform</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Artificer</type>
+				<maintype>Creature</maintype>
+				<manacost>W</manacost>
+				<cmc>1</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>0/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related attach="transform">Clara and Mr. Svarog</related>
+		</card>
+		<card>
+			<name>Clara and Mr. Svarog</name>
+			<text>First strike, vigilance, ward {1}
+At the beginning of your end step, transform Clara and Mr. Svarog.
+---
+(Front): Clara</text>
+			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/81_back.png" num="11b">HSR</set>
+			<prop>
+				<layout>transform</layout>
+				<side>back</side>
+				<type>Legendary Artifact Creature — Human Robot</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related attach="transform">Clara</related>
+		</card>
+		<card>
+			<name>Lesser Sting</name>
+			<text>Flying
+When this creature dies, each creature gets -1/-1 until end of turn.</text>
+			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/83.png" num="39">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Insect</type>
+				<maintype>Creature</maintype>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Silvermane Lieutenant</name>
+			<text>When this creature enters, create two white 2/2 Human Soldier creature tokens.</text>
+			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/85.png" num="18">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Soldier</type>
+				<maintype>Creature</maintype>
+				<manacost>5W</manacost>
+				<cmc>6</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Warp Trotter</name>
+			<text>Haste (This creature can attack and {T} as soon as it comes under your control.)
+When this creature dies, create two Treasure tokens. (They&apos;re artifacts with &quot;{T}, Sacrifice this token: Add one mana of any color.&quot;)</text>
+			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/86.png" num="57">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Beast</type>
+				<maintype>Creature</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Lordly Trashcan</name>
+			<text>First strike, vigilance
+When this creature enters, draw a card, then discard a card.
+Basic landcycling {2} ({2}, Discard this card: Search your library for a basic land card, reveal it, put it into your hand, then shuffle.)</text>
+			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/87.png" num="91">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Spirit</type>
+				<maintype>Creature</maintype>
+				<manacost>6</manacost>
+				<cmc>6</cmc>
+				<pt>3/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Automaton Beetle</name>
+			<text>When this creature enters, put a shield counter on it.</text>
+			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/88.png" num="7">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Robot</type>
+				<maintype>Creature</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Ternary Assimilation Unit</name>
+			<text>Madness {1}{R} (If you discard this card, discard it into exile. When you do, cast it for its madness cost or put it into your graveyard.)</text>
+			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/89.png" num="55">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Robot</type>
+				<maintype>Creature</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Evernight</name>
+			<text>Vigilance
+At the beginning of your upkeep, create a blue 1/1 Spirit creature token named Memosprite. 
+Sacrifice a Memosprite: Target creature gains shroud until end of turn. Transform Evernight. (This creature can&apos;t be the target of spells or abilities.)
+---
+(Back): March 7th and Evernight</text>
+			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/90_front.png" num="23a">HSR</set>
+			<prop>
+				<layout>transform</layout>
+				<side>front</side>
+				<type>Legendary Creature — Demigod</type>
+				<maintype>Creature</maintype>
+				<manacost>3UU</manacost>
+				<cmc>5</cmc>
+				<colors>U</colors>
+				<coloridentity>WU</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related attach="transform">March 7th and Evernight</related>
+		</card>
+		<card>
+			<name>March 7th and Evernight</name>
+			<text>Vigilance, reach
+At the beginning of your upkeep, create a blue 1/1 Spirit creature token named Memosprite.
+Sacrifice a Memosprite: Put a +1/+1 counter on target creature you control. Draw a card.
+---
+(Front): Evernight</text>
+			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/90_back.png" num="23b">HSR</set>
+			<prop>
+				<layout>transform</layout>
+				<side>back</side>
+				<type>Legendary Creature — Demigod Incarnation Nameless</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related attach="transform">Evernight</related>
+		</card>
+		<card>
+			<name>Topaz and Numby, Stoneheart</name>
+			<text>Whenever another source you control deals damage to an opponent, Topaz and Numby deals 1 damage to that player.</text>
+			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/92.png" num="56">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Beast Advisor</type>
+				<maintype>Creature</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Feixiao, Arbiter General</name>
+			<text>Double strike, trample
+Whenever Feixiao deals combat damage to a player, put a +1/+1 counter on Feixiao.</text>
+			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/93.png" num="70">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Fox Incarnation Soldier</type>
+				<maintype>Creature</maintype>
+				<manacost>4RG</manacost>
+				<cmc>6</cmc>
+				<colors>RG</colors>
+				<coloridentity>RG</coloridentity>
+				<pt>3/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Phantylia, Lord Ravager</name>
+			<text>Vigilance, lifelink, trample
+Other creatures you control have trample and attack each combat if able.</text>
+			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/94.png" num="83">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Horror Incarnation</type>
+				<maintype>Creature</maintype>
+				<manacost>2RGW</manacost>
+				<cmc>5</cmc>
+				<colors>WRG</colors>
+				<coloridentity>WRG</coloridentity>
+				<pt>5/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Phantasmoon Games</name>
+			<text>Whenever you discard one or more cards, put a plan counter on this enchantment and draw a card.
+When the seventh plan counter is put on this enchantment, sacrifice it. When you do, choose one —
+• Search your library for a permanent card, put it onto the battlefield, then shuffle.
+• Put target permanent card from a graveyard onto the battlefield under your control.</text>
+			<set rarity="mythic" picurl="https://degasthepink.github.io/sets/HSR-files/img/95.png" num="82">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Plan</type>
+				<maintype>Enchantment</maintype>
+				<manacost>1BR</manacost>
+				<cmc>3</cmc>
+				<colors>BR</colors>
+				<coloridentity>BR</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Nihilux</name>
+			<text>Delirium — When Nihilux enters and at the beginning of your upkeep, if there are four or more card types among cards in your graveyard, transform Nihilux.
+---
+(Back): Aha, Aeon of Elation</text>
+			<set rarity="mythic" picurl="https://degasthepink.github.io/sets/HSR-files/img/96_front.png" num="71a">HSR</set>
+			<prop>
+				<layout>transform</layout>
+				<side>front</side>
+				<type>Legendary Creature — Avatar</type>
+				<maintype>Creature</maintype>
+				<manacost>BR</manacost>
+				<cmc>2</cmc>
+				<colors>BR</colors>
+				<coloridentity>BR</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related attach="transform">Aha, Aeon of Elation</related>
+		</card>
+		<card>
+			<name>Aha, Aeon of Elation</name>
+			<text>Aha&apos;s power and toughness are each equal to the number of creatures on the battlefield.
+At the beginning of combat on your turn, creatures you control gain first strike until end of turn if a creature you control has first strike. The same is true for deathtouch, hexproof, lifelink, prowess, menace, trample, and vigilance.
+---
+(Front): Nihilux</text>
+			<set rarity="mythic" picurl="https://degasthepink.github.io/sets/HSR-files/img/96_back.png" num="71b">HSR</set>
+			<prop>
+				<layout>transform</layout>
+				<side>back</side>
+				<type>Legendary Creature — Avatar</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>BR</colors>
+				<coloridentity>BR</coloridentity>
+				<pt>*/*</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related attach="transform">Nihilux</related>
+		</card>
+		<card>
+			<name>Sableclaw Wolftrooper</name>
+			<text>Trample (This creature can deal excess combat damage to the player or planeswalker it&apos;s attacking.)
+When this creature deals combat damage to a player, put two bleed counters on that player. (At the beginning of your upkeep, if you have any bleed counters, remove a bleed counter and lose 1 life.)</text>
+			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/98.png" num="52">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Wolf Warrior</type>
+				<maintype>Creature</maintype>
+				<manacost>3R</manacost>
+				<cmc>4</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Howling Casket</name>
+			<text>1{G}, {T}: Put a bleed counter on target opponent. (At the beginning of your upkeep, if you have any bleed counters, remove a bleed counter and lose 1 life.)</text>
+			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/100.png" num="63">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Wolf Robot</type>
+				<maintype>Creature</maintype>
+				<manacost>G</manacost>
+				<cmc>1</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Jing Yuan, Divine Foresight</name>
+			<text>First strike, prowess
+Whenever you cast a noncreature spell, Jing Yuan deals 2 damage divided as you choose among one or two targets.</text>
+			<set rarity="mythic" picurl="https://degasthepink.github.io/sets/HSR-files/img/101.png" num="50">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Incarnation Soldier</type>
+				<maintype>Creature</maintype>
+				<manacost>2RR</manacost>
+				<cmc>4</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Luminary Wardance</name>
+			<text>Target creature you control fights target creature you don&apos;t control. If excess damage was dealt to the creature you don&apos;t control this way, put that many bleed counters on its controller. (At the beginning of your upkeep, if you have any bleed counters, remove a bleed counter and lose 1 life.)</text>
+			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/102.png" num="64">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Awake From a Winter Dream</name>
+			<text>Choose a kind of counter. Remove
+all counters of that kind from permanents you control, then untap each creature you control.</text>
+			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/103.png" num="8">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Make Your Move</name>
+			<text>Destroy target artifact, enchantment, or creature with power 4 or greater.</text>
+			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/104.png" num="14">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Dan Heng, Cloud Piercing Spear</name>
+			<text>Vigilance, first strike, trample
+You can trailblaze up to three times each combat instead of once. (Whenever one or more opponents lose life during combat on your turn, you trailblaze.)</text>
+			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/105.png" num="69">HSR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Dragon Demigod Nameless</type>
+				<maintype>Creature</maintype>
+				<manacost>2RG</manacost>
+				<cmc>4</cmc>
+				<colors>RG</colors>
+				<coloridentity>RG</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+	</cards>
+</cockatrice_carddatabase>

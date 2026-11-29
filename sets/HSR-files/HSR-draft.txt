@@ -1,0 +1,1327 @@
+﻿[CustomCards]
+	[
+		{
+			"name": "Herta Puppet",
+			"rarity": "common",
+			"mana_cost": "{1}{U}",
+			"type": "Artifact Creature — Robot",
+			"collector_number": "26",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/0.png"
+			}
+		},
+		{
+			"name": "March 7th of the Astral Express",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{U}",
+			"type": "Legendary Creature — Human Nameless",
+			"collector_number": "29",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/1.png"
+			}
+		},
+		{
+			"name": "Dan Heng of the Astral Express",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{G}",
+			"type": "Legendary Creature — Dragon Nameless Warrior",
+			"collector_number": "61",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/2.png"
+			}
+		},
+		{
+			"name": "Bailu",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{G}{W}",
+			"type": "Legendary Creature — Dragon Doctor",
+			"collector_number": "67",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/3.png"
+			}
+		},
+		{
+			"name": "Himeko of the Astral Express",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{R}",
+			"type": "Legendary Creature — Human Nameless",
+			"collector_number": "48",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/4.png"
+			}
+		},
+		{
+			"name": "Blade, Stellaron Hunter",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{R}{W}",
+			"type": "Legendary Creature — Human Warrior",
+			"collector_number": "68",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/5.png"
+			}
+		},
+		{
+			"name": "Sunday of the Astral Express",
+			"rarity": "uncommon",
+			"mana_cost": "{W}{B}",
+			"type": "Legendary Creature — Angel Nameless",
+			"collector_number": "86",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/6.png"
+			}
+		},
+		{
+			"name": "Welt of the Astral Express",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{U}",
+			"type": "Legendary Creature — Human Nameless",
+			"collector_number": "32",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/7.png"
+			}
+		},
+		{
+			"name": "Iron Cavalry",
+			"rarity": "common",
+			"mana_cost": "{1}{B}{B}",
+			"type": "Creature — Human Knight",
+			"collector_number": "37",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/8.png"
+			}
+		},
+		{
+			"name": "Black Swan, Memokeeper",
+			"rarity": "rare",
+			"mana_cost": "{2}{U}",
+			"type": "Legendary Creature — Human Cleric",
+			"collector_number": "22",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/9.png"
+			}
+		},
+		{
+			"name": "Sparkle, Masked Fool",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{B}{R}",
+			"type": "Legendary Creature — Human Performer",
+			"collector_number": "84",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/10.png"
+			}
+		},
+		{
+			"name": "The Simulated Universe",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "98",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/11.png"
+			}
+		},
+		{
+			"name": "Aeon's Gaze",
+			"rarity": "rare",
+			"mana_cost": "{6}",
+			"type": "Instant",
+			"collector_number": "1",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/12.png"
+			}
+		},
+		{
+			"name": "The Astral Express",
+			"rarity": "mythic",
+			"mana_cost": "{4}",
+			"type": "Legendary Artifact — Spacecraft",
+			"collector_number": "89",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/13.png"
+			}
+		},
+		{
+			"name": "You Suck, Bro",
+			"rarity": "common",
+			"mana_cost": "{B}",
+			"type": "Instant",
+			"collector_number": "43",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/14.png"
+			}
+		},
+		{
+			"name": "All In!",
+			"rarity": "rare",
+			"mana_cost": "{R}",
+			"type": "Sorcery",
+			"collector_number": "45",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/15.png"
+			}
+		},
+		{
+			"name": "Fight With Me",
+			"rarity": "common",
+			"mana_cost": "{2}{W}",
+			"type": "Sorcery",
+			"collector_number": "12",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/16.png"
+			}
+		},
+		{
+			"name": "Zero Skill, All Grind",
+			"rarity": "rare",
+			"mana_cost": "{2}{R}",
+			"type": "Enchantment",
+			"collector_number": "58",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/17.png"
+			}
+		},
+		{
+			"name": "Penacony",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land — Planet",
+			"collector_number": "96",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/18.png"
+			}
+		},
+		{
+			"name": "Jarilo-VI",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land — Planet",
+			"collector_number": "95",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/19.png"
+			}
+		},
+		{
+			"name": "The Xianzhou Luofu",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Artifact Land — Planet Spacecraft",
+			"collector_number": "92",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/20.png"
+			}
+		},
+		{
+			"name": "Amphoreus",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land — Planet",
+			"collector_number": "93",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/21.png"
+			}
+		},
+		{
+			"name": "Herta Space Station",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Legendary Artifact — Spacecraft",
+			"collector_number": "27",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/22.png"
+			}
+		},
+		{
+			"name": "Planarcadia",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land — Planet",
+			"collector_number": "97",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/23.png"
+			}
+		},
+		{
+			"name": "Bronya, Supreme Guardian",
+			"rarity": "rare",
+			"mana_cost": "{1}{W}",
+			"type": "Legendary Creature — Human Noble",
+			"collector_number": "9",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/24.png"
+			}
+		},
+		{
+			"name": "Robin, Charmony's Headliner",
+			"rarity": "rare",
+			"mana_cost": "{2}{W}",
+			"type": "Legendary Creature — Angel Noble Performer",
+			"collector_number": "16",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/25.png"
+			}
+		},
+		{
+			"name": "Seele, Butterfly of Tempest",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{R}{R}",
+			"type": "Legendary Creature — Human Rogue",
+			"collector_number": "53",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/26.png"
+			}
+		},
+		{
+			"name": "Aha Instant",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{R}",
+			"type": "Instant",
+			"collector_number": "44",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/27.png"
+			}
+		},
+		{
+			"name": "Kafka, Stellaron Hunter",
+			"rarity": "mythic",
+			"mana_cost": "{2}{B}",
+			"type": "Legendary Creature — Human Rogue",
+			"collector_number": "38",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/28.png"
+			}
+		},
+		{
+			"name": "Trailblazer of the Astral Express",
+			"rarity": "uncommon",
+			"mana_cost": "{3}",
+			"type": "Legendary Creature — Human Nameless",
+			"collector_number": "6",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/29.png"
+			}
+		},
+		{
+			"name": "As I've Written",
+			"rarity": "rare",
+			"mana_cost": "{1}",
+			"type": "Legendary Artifact",
+			"collector_number": "88",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/30.png"
+			}
+		},
+		{
+			"name": "The Galactic Baseballer",
+			"rarity": "common",
+			"mana_cost": "{2}",
+			"type": "Legendary Creature — Human Nameless",
+			"collector_number": "2",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/31.png"
+			}
+		},
+		{
+			"name": "Path of the Hunt",
+			"rarity": "uncommon",
+			"mana_cost": "{R}{G}",
+			"type": "Legendary Enchantment — Class",
+			"collector_number": "81",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/32.png"
+			}
+		},
+		{
+			"name": "Path of Elation",
+			"rarity": "uncommon",
+			"mana_cost": "{B}{R}",
+			"type": "Legendary Enchantment — Class",
+			"collector_number": "74",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/33.png"
+			}
+		},
+		{
+			"name": "Path of Abundance",
+			"rarity": "uncommon",
+			"mana_cost": "{G}{W}",
+			"type": "Legendary Enchantment — Class",
+			"collector_number": "72",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/34.png"
+			}
+		},
+		{
+			"name": "Path of Harmony",
+			"rarity": "uncommon",
+			"mana_cost": "{W}{B}",
+			"type": "Legendary Enchantment — Class",
+			"collector_number": "76",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/35.png"
+			}
+		},
+		{
+			"name": "Path of Nihility",
+			"rarity": "uncommon",
+			"mana_cost": "{U}{B}",
+			"type": "Legendary Enchantment — Class",
+			"collector_number": "77",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/36.png"
+			}
+		},
+		{
+			"name": "Path of Remembrance",
+			"rarity": "uncommon",
+			"mana_cost": "{G}{U}",
+			"type": "Legendary Enchantment — Class",
+			"collector_number": "80",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/37.png"
+			}
+		},
+		{
+			"name": "Path of Destruction",
+			"rarity": "uncommon",
+			"mana_cost": "{R}{W}",
+			"type": "Legendary Enchantment — Class",
+			"collector_number": "73",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/38.png"
+			}
+		},
+		{
+			"name": "Path of Propagation",
+			"rarity": "uncommon",
+			"mana_cost": "{B}{G}",
+			"type": "Legendary Enchantment — Class",
+			"collector_number": "79",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/39.png"
+			}
+		},
+		{
+			"name": "Path of Preservation",
+			"rarity": "uncommon",
+			"mana_cost": "{W}{U}",
+			"type": "Legendary Enchantment — Class",
+			"collector_number": "78",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/40.png"
+			}
+		},
+		{
+			"name": "Path of Trailblaze",
+			"rarity": "rare",
+			"mana_cost": "{2}",
+			"type": "Legendary Enchantment — Class",
+			"collector_number": "3",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/41.png"
+			}
+		},
+		{
+			"name": "Path of Erudition",
+			"rarity": "uncommon",
+			"mana_cost": "{U}{R}",
+			"type": "Legendary Enchantment — Class",
+			"collector_number": "75",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/42.png"
+			}
+		},
+		{
+			"name": "Time to Twirl",
+			"rarity": "common",
+			"mana_cost": "{1}{U}",
+			"type": "Instant",
+			"collector_number": "31",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/43.png"
+			}
+		},
+		{
+			"name": "Charmony Dove",
+			"rarity": "common",
+			"mana_cost": "{W}",
+			"type": "Creature — Bird",
+			"collector_number": "10",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/44.png"
+			}
+		},
+		{
+			"name": "Himeko's Coffee",
+			"rarity": "uncommon",
+			"mana_cost": "{R}",
+			"type": "Artifact — Food",
+			"collector_number": "49",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/45.png"
+			}
+		},
+		{
+			"name": "Hard Chip of Nihility",
+			"rarity": "uncommon",
+			"mana_cost": "{2}",
+			"type": "Artifact",
+			"collector_number": "90",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/46.png"
+			}
+		},
+		{
+			"name": "Goodnight",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{U}",
+			"type": "Sorcery",
+			"collector_number": "24",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/47.png"
+			}
+		},
+		{
+			"name": "Phainon",
+			"rarity": "mythic",
+			"mana_cost": "{2}{W}{W}",
+			"type": "Legendary Creature — Demigod",
+			"collector_number": "15",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://degasthepink.github.io/sets/HSR-files/img/48_back.png"
+				}
+			},
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/48_front.png"
+			}
+		},
+		{
+			"name": "Cyrene",
+			"rarity": "mythic",
+			"mana_cost": "{2}{G}",
+			"type": "Legendary Creature — Illusion Priestess",
+			"collector_number": "60",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://degasthepink.github.io/sets/HSR-files/img/50_back.png"
+				}
+			},
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/50_front.png"
+			}
+		},
+		{
+			"name": "Hop In",
+			"rarity": "common",
+			"mana_cost": "{G}",
+			"type": "Sorcery",
+			"collector_number": "62",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/52.png"
+			}
+		},
+		{
+			"name": "Star Rail Warp",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{G}",
+			"type": "Sorcery",
+			"collector_number": "66",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/53.png"
+			}
+		},
+		{
+			"name": "The Swarm",
+			"rarity": "rare",
+			"mana_cost": "{2}{B}{G}",
+			"type": "Creature — Insect",
+			"collector_number": "87",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/54.png"
+			}
+		},
+		{
+			"name": "The Herta",
+			"rarity": "mythic",
+			"mana_cost": "{4}{U}",
+			"type": "Legendary Creature — Human Incarnation Scientist",
+			"collector_number": "25",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/55.png"
+			}
+		},
+		{
+			"name": "Sampo, Mr. Cold Feet",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{B}",
+			"type": "Legendary Creature — Human Rogue",
+			"collector_number": "41",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/56.png"
+			}
+		},
+		{
+			"name": "Mara-Struck Soldier",
+			"rarity": "common",
+			"mana_cost": "{3}{G}",
+			"type": "Creature — Zombie Soldier",
+			"collector_number": "65",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/57.png"
+			}
+		},
+		{
+			"name": "Banana Outrage",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{U}",
+			"type": "Instant",
+			"collector_number": "21",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/58.png"
+			}
+		},
+		{
+			"name": "Acheron",
+			"rarity": "rare",
+			"mana_cost": "{2}{U}",
+			"type": "Legendary Creature — Human Ranger",
+			"collector_number": "20",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://degasthepink.github.io/sets/HSR-files/img/59_back.png"
+				}
+			},
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/59_front.png"
+			}
+		},
+		{
+			"name": "Livestream",
+			"rarity": "common",
+			"mana_cost": "{4}{U}",
+			"type": "Sorcery",
+			"collector_number": "28",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/61.png"
+			}
+		},
+		{
+			"name": "Sparxie, Fool Masked",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{B}{R}",
+			"type": "Legendary Creature — Human Performer",
+			"collector_number": "85",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/62.png"
+			}
+		},
+		{
+			"name": "Spirit Whisper",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{R}",
+			"type": "Sorcery",
+			"collector_number": "54",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/63.png"
+			}
+		},
+		{
+			"name": "Romantic Rendezvous",
+			"rarity": "common",
+			"mana_cost": "{1}{R}",
+			"type": "Sorcery",
+			"collector_number": "51",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/64.png"
+			}
+		},
+		{
+			"name": "Firefly",
+			"rarity": "rare",
+			"mana_cost": "{1}{R}",
+			"type": "Legendary Creature — Human Rogue",
+			"collector_number": "47",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://degasthepink.github.io/sets/HSR-files/img/65_back.png"
+				}
+			},
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/65_front.png"
+			}
+		},
+		{
+			"name": "Castorice",
+			"rarity": "rare",
+			"mana_cost": "{2}{B}{B}",
+			"type": "Legendary Creature — Demigod",
+			"collector_number": "35",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://degasthepink.github.io/sets/HSR-files/img/67_back.png"
+				}
+			},
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/67_front.png"
+			}
+		},
+		{
+			"name": "Wubbaboo",
+			"rarity": "common",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Spirit",
+			"collector_number": "34",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/69.png"
+			}
+		},
+		{
+			"name": "Negotiation Starts",
+			"rarity": "common",
+			"mana_cost": "{1}{U}",
+			"type": "Instant",
+			"collector_number": "30",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/71.png"
+			}
+		},
+		{
+			"name": "Silvermane Guards",
+			"rarity": "common",
+			"mana_cost": "{1}{W}",
+			"type": "Creature — Human Soldier",
+			"collector_number": "17",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/72.png"
+			}
+		},
+		{
+			"name": "Horizon of Existence",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "94",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/73.png"
+			}
+		},
+		{
+			"name": "Transactional Recovery",
+			"rarity": "common",
+			"mana_cost": "{3}{W}",
+			"type": "Sorcery",
+			"collector_number": "19",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/74.png"
+			}
+		},
+		{
+			"name": "Cosmic Reversal",
+			"rarity": "common",
+			"mana_cost": "{B}",
+			"type": "Instant",
+			"collector_number": "36",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/75.png"
+			}
+		},
+		{
+			"name": "When Geniuses Meet",
+			"rarity": "common",
+			"mana_cost": "{3}{U}",
+			"type": "Instant",
+			"collector_number": "33",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/76.png"
+			}
+		},
+		{
+			"name": "Weakness Break",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{B}",
+			"type": "Sorcery",
+			"collector_number": "42",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/77.png"
+			}
+		},
+		{
+			"name": "Trailblazer, Nameless Hero",
+			"rarity": "rare",
+			"mana_cost": "{4}",
+			"type": "Legendary Creature — Human Nameless",
+			"collector_number": "5",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/78.png"
+			}
+		},
+		{
+			"name": "Trailblazer, Akivili's Proxy",
+			"rarity": "mythic",
+			"mana_cost": "{5}",
+			"type": "Legendary Creature — Human Incarnation Nameless",
+			"collector_number": "4",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/79.png"
+			}
+		},
+		{
+			"name": "Asta, Head Researcher",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{R}",
+			"type": "Legendary Creature — Human Noble Scientist",
+			"collector_number": "46",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/80.png"
+			}
+		},
+		{
+			"name": "Clara",
+			"rarity": "uncommon",
+			"mana_cost": "{W}",
+			"type": "Legendary Creature — Human Artificer",
+			"collector_number": "11",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://degasthepink.github.io/sets/HSR-files/img/81_back.png"
+				}
+			},
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/81_front.png"
+			}
+		},
+		{
+			"name": "Lesser Sting",
+			"rarity": "common",
+			"mana_cost": "{2}{B}",
+			"type": "Creature — Insect",
+			"collector_number": "39",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/83.png"
+			}
+		},
+		{
+			"name": "Silvermane Lieutenant",
+			"rarity": "common",
+			"mana_cost": "{5}{W}",
+			"type": "Creature — Human Soldier",
+			"collector_number": "18",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/85.png"
+			}
+		},
+		{
+			"name": "Warp Trotter",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{R}",
+			"type": "Creature — Beast",
+			"collector_number": "57",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/86.png"
+			}
+		},
+		{
+			"name": "Lordly Trashcan",
+			"rarity": "common",
+			"mana_cost": "{6}",
+			"type": "Artifact Creature — Spirit",
+			"collector_number": "91",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/87.png"
+			}
+		},
+		{
+			"name": "Automaton Beetle",
+			"rarity": "common",
+			"mana_cost": "{2}{W}",
+			"type": "Artifact Creature — Robot",
+			"collector_number": "7",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/88.png"
+			}
+		},
+		{
+			"name": "Ternary Assimilation Unit",
+			"rarity": "common",
+			"mana_cost": "{2}{R}",
+			"type": "Artifact Creature — Robot",
+			"collector_number": "55",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/89.png"
+			}
+		},
+		{
+			"name": "Evernight",
+			"rarity": "rare",
+			"mana_cost": "{3}{U}{U}",
+			"type": "Legendary Creature — Demigod",
+			"collector_number": "23",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://degasthepink.github.io/sets/HSR-files/img/90_back.png"
+				}
+			},
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/90_front.png"
+			}
+		},
+		{
+			"name": "Topaz and Numby, Stoneheart",
+			"rarity": "rare",
+			"mana_cost": "{2}{R}",
+			"type": "Legendary Creature — Human Beast Advisor",
+			"collector_number": "56",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/92.png"
+			}
+		},
+		{
+			"name": "Feixiao, Arbiter General",
+			"rarity": "rare",
+			"mana_cost": "{4}{R}{G}",
+			"type": "Legendary Creature — Fox Incarnation Soldier",
+			"collector_number": "70",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/93.png"
+			}
+		},
+		{
+			"name": "Phantylia, Lord Ravager",
+			"rarity": "rare",
+			"mana_cost": "{2}{R}{G}{W}",
+			"type": "Legendary Creature — Horror Incarnation",
+			"collector_number": "83",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/94.png"
+			}
+		},
+		{
+			"name": "Phantasmoon Games",
+			"rarity": "mythic",
+			"mana_cost": "{1}{B}{R}",
+			"type": "Enchantment — Plan",
+			"collector_number": "82",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/95.png"
+			}
+		},
+		{
+			"name": "Nihilux",
+			"rarity": "mythic",
+			"mana_cost": "{B}{R}",
+			"type": "Legendary Creature — Avatar",
+			"collector_number": "71",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://degasthepink.github.io/sets/HSR-files/img/96_back.png"
+				}
+			},
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/96_front.png"
+			}
+		},
+		{
+			"name": "Sableclaw Wolftrooper",
+			"rarity": "common",
+			"mana_cost": "{3}{R}",
+			"type": "Creature — Wolf Warrior",
+			"collector_number": "52",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/98.png"
+			}
+		},
+		{
+			"name": "Howling Casket",
+			"rarity": "common",
+			"mana_cost": "{G}",
+			"type": "Artifact Creature — Wolf Robot",
+			"collector_number": "63",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/100.png"
+			}
+		},
+		{
+			"name": "Jing Yuan, Divine Foresight",
+			"rarity": "mythic",
+			"mana_cost": "{2}{R}{R}",
+			"type": "Legendary Creature — Human Incarnation Soldier",
+			"collector_number": "50",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/101.png"
+			}
+		},
+		{
+			"name": "Luminary Wardance",
+			"rarity": "common",
+			"mana_cost": "{1}{G}",
+			"type": "Sorcery",
+			"collector_number": "64",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/102.png"
+			}
+		},
+		{
+			"name": "Awake From a Winter Dream",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{W}",
+			"type": "Sorcery",
+			"collector_number": "8",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/103.png"
+			}
+		},
+		{
+			"name": "Make Your Move",
+			"rarity": "common",
+			"mana_cost": "{2}{W}",
+			"type": "Instant",
+			"collector_number": "14",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/104.png"
+			}
+		},
+		{
+			"name": "Dan Heng, Cloud Piercing Spear",
+			"rarity": "rare",
+			"mana_cost": "{2}{R}{G}",
+			"type": "Legendary Creature — Dragon Demigod Nameless",
+			"collector_number": "69",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/105.png"
+			}
+		}
+	]
+
+[rare(1)]
+	2 Black Swan, Memokeeper
+	2 Aeon's Gaze
+	1 The Astral Express
+	2 All In!
+	2 Zero Skill, All Grind
+	2 Penacony
+	2 Jarilo-VI
+	2 The Xianzhou Luofu
+	2 Amphoreus
+	2 Herta Space Station
+	2 Planarcadia
+	2 Bronya, Supreme Guardian
+	2 Robin, Charmony's Headliner
+	1 Kafka, Stellaron Hunter
+	2 As I've Written
+	2 Path of Trailblaze
+	1 Phainon
+	1 Cyrene
+	2 The Swarm
+	1 The Herta
+	2 Acheron
+	2 Firefly
+	2 Castorice
+	2 Horizon of Existence
+	2 Trailblazer, Nameless Hero
+	1 Trailblazer, Akivili's Proxy
+	2 Evernight
+	2 Topaz and Numby, Stoneheart
+	2 Feixiao, Arbiter General
+	2 Phantylia, Lord Ravager
+	1 Phantasmoon Games
+	1 Nihilux
+	1 Jing Yuan, Divine Foresight
+	2 Dan Heng, Cloud Piercing Spear
+[uncommon(3)]
+	4 March 7th of the Astral Express
+	4 Dan Heng of the Astral Express
+	4 Bailu
+	4 Himeko of the Astral Express
+	4 Blade, Stellaron Hunter
+	4 Sunday of the Astral Express
+	4 Welt of the Astral Express
+	4 Sparkle, Masked Fool
+	4 The Simulated Universe
+	4 Seele, Butterfly of Tempest
+	4 Aha Instant
+	4 Trailblazer of the Astral Express
+	4 Path of the Hunt
+	4 Path of Elation
+	4 Path of Abundance
+	4 Path of Harmony
+	4 Path of Nihility
+	4 Path of Remembrance
+	4 Path of Destruction
+	4 Path of Propagation
+	4 Path of Preservation
+	4 Path of Erudition
+	4 Himeko's Coffee
+	4 Hard Chip of Nihility
+	4 Goodnight
+	4 Star Rail Warp
+	4 Sampo, Mr. Cold Feet
+	4 Banana Outrage
+	4 Sparxie, Fool Masked
+	4 Spirit Whisper
+	4 Weakness Break
+	4 Asta, Head Researcher
+	4 Clara
+	4 Warp Trotter
+	4 Awake From a Winter Dream
+[common(6)]
+	8 Herta Puppet
+	8 Iron Cavalry
+	8 You Suck, Bro
+	8 Fight With Me
+	8 The Galactic Baseballer
+	8 Time to Twirl
+	8 Charmony Dove
+	8 Hop In
+	8 Mara-Struck Soldier
+	8 Livestream
+	8 Romantic Rendezvous
+	8 Wubbaboo
+	8 Negotiation Starts
+	8 Silvermane Guards
+	8 Transactional Recovery
+	8 Cosmic Reversal
+	8 When Geniuses Meet
+	8 Lesser Sting
+	8 Silvermane Lieutenant
+	8 Lordly Trashcan
+	8 Automaton Beetle
+	8 Ternary Assimilation Unit
+	8 Sableclaw Wolftrooper
+	8 Howling Casket
+	8 Luminary Wardance
+	8 Make Your Move
+[common | masterpiece(1)]
+	8 Herta Puppet
+	8 Iron Cavalry
+	8 You Suck, Bro
+	8 Fight With Me
+	8 The Galactic Baseballer
+	8 Time to Twirl
+	8 Charmony Dove
+	8 Hop In
+	8 Mara-Struck Soldier
+	8 Livestream
+	8 Romantic Rendezvous
+	8 Wubbaboo
+	8 Negotiation Starts
+	8 Silvermane Guards
+	8 Transactional Recovery
+	8 Cosmic Reversal
+	8 When Geniuses Meet
+	8 Lesser Sting
+	8 Silvermane Lieutenant
+	8 Lordly Trashcan
+	8 Automaton Beetle
+	8 Ternary Assimilation Unit
+	8 Sableclaw Wolftrooper
+	8 Howling Casket
+	8 Luminary Wardance
+	8 Make Your Move
+[foil(1)]
+	12 Herta Puppet
+	6 March 7th of the Astral Express
+	6 Dan Heng of the Astral Express
+	6 Bailu
+	6 Himeko of the Astral Express
+	6 Blade, Stellaron Hunter
+	6 Sunday of the Astral Express
+	6 Welt of the Astral Express
+	12 Iron Cavalry
+	2 Black Swan, Memokeeper
+	6 Sparkle, Masked Fool
+	6 The Simulated Universe
+	2 Aeon's Gaze
+	1 The Astral Express
+	12 You Suck, Bro
+	2 All In!
+	12 Fight With Me
+	2 Zero Skill, All Grind
+	2 Penacony
+	2 Jarilo-VI
+	2 The Xianzhou Luofu
+	2 Amphoreus
+	2 Herta Space Station
+	2 Planarcadia
+	2 Bronya, Supreme Guardian
+	2 Robin, Charmony's Headliner
+	6 Seele, Butterfly of Tempest
+	6 Aha Instant
+	1 Kafka, Stellaron Hunter
+	6 Trailblazer of the Astral Express
+	2 As I've Written
+	12 The Galactic Baseballer
+	6 Path of the Hunt
+	6 Path of Elation
+	6 Path of Abundance
+	6 Path of Harmony
+	6 Path of Nihility
+	6 Path of Remembrance
+	6 Path of Destruction
+	6 Path of Propagation
+	6 Path of Preservation
+	2 Path of Trailblaze
+	6 Path of Erudition
+	12 Time to Twirl
+	12 Charmony Dove
+	6 Himeko's Coffee
+	6 Hard Chip of Nihility
+	6 Goodnight
+	1 Phainon
+	1 Cyrene
+	12 Hop In
+	6 Star Rail Warp
+	2 The Swarm
+	1 The Herta
+	6 Sampo, Mr. Cold Feet
+	12 Mara-Struck Soldier
+	6 Banana Outrage
+	2 Acheron
+	12 Livestream
+	6 Sparxie, Fool Masked
+	6 Spirit Whisper
+	12 Romantic Rendezvous
+	2 Firefly
+	2 Castorice
+	12 Wubbaboo
+	12 Negotiation Starts
+	12 Silvermane Guards
+	2 Horizon of Existence
+	12 Transactional Recovery
+	12 Cosmic Reversal
+	12 When Geniuses Meet
+	6 Weakness Break
+	2 Trailblazer, Nameless Hero
+	1 Trailblazer, Akivili's Proxy
+	6 Asta, Head Researcher
+	6 Clara
+	12 Lesser Sting
+	12 Silvermane Lieutenant
+	6 Warp Trotter
+	12 Lordly Trashcan
+	12 Automaton Beetle
+	12 Ternary Assimilation Unit
+	2 Evernight
+	2 Topaz and Numby, Stoneheart
+	2 Feixiao, Arbiter General
+	2 Phantylia, Lord Ravager
+	1 Phantasmoon Games
+	1 Nihilux
+	12 Sableclaw Wolftrooper
+	12 Howling Casket
+	1 Jing Yuan, Divine Foresight
+	12 Luminary Wardance
+	6 Awake From a Winter Dream
+	12 Make Your Move
+	2 Dan Heng, Cloud Piercing Spear
+[wildcard(1)]
+	6 Herta Puppet
+	15 March 7th of the Astral Express
+	15 Dan Heng of the Astral Express
+	15 Bailu
+	15 Himeko of the Astral Express
+	15 Blade, Stellaron Hunter
+	15 Sunday of the Astral Express
+	15 Welt of the Astral Express
+	6 Iron Cavalry
+	7 Black Swan, Memokeeper
+	15 Sparkle, Masked Fool
+	15 The Simulated Universe
+	7 Aeon's Gaze
+	4 The Astral Express
+	6 You Suck, Bro
+	7 All In!
+	6 Fight With Me
+	7 Zero Skill, All Grind
+	7 Penacony
+	7 Jarilo-VI
+	7 The Xianzhou Luofu
+	7 Amphoreus
+	7 Herta Space Station
+	7 Planarcadia
+	7 Bronya, Supreme Guardian
+	7 Robin, Charmony's Headliner
+	15 Seele, Butterfly of Tempest
+	15 Aha Instant
+	4 Kafka, Stellaron Hunter
+	15 Trailblazer of the Astral Express
+	7 As I've Written
+	6 The Galactic Baseballer
+	15 Path of the Hunt
+	15 Path of Elation
+	15 Path of Abundance
+	15 Path of Harmony
+	15 Path of Nihility
+	15 Path of Remembrance
+	15 Path of Destruction
+	15 Path of Propagation
+	15 Path of Preservation
+	7 Path of Trailblaze
+	15 Path of Erudition
+	6 Time to Twirl
+	6 Charmony Dove
+	15 Himeko's Coffee
+	15 Hard Chip of Nihility
+	15 Goodnight
+	4 Phainon
+	4 Cyrene
+	6 Hop In
+	15 Star Rail Warp
+	7 The Swarm
+	4 The Herta
+	15 Sampo, Mr. Cold Feet
+	6 Mara-Struck Soldier
+	15 Banana Outrage
+	7 Acheron
+	6 Livestream
+	15 Sparxie, Fool Masked
+	15 Spirit Whisper
+	6 Romantic Rendezvous
+	7 Firefly
+	7 Castorice
+	6 Wubbaboo
+	6 Negotiation Starts
+	6 Silvermane Guards
+	7 Horizon of Existence
+	6 Transactional Recovery
+	6 Cosmic Reversal
+	6 When Geniuses Meet
+	15 Weakness Break
+	7 Trailblazer, Nameless Hero
+	4 Trailblazer, Akivili's Proxy
+	15 Asta, Head Researcher
+	15 Clara
+	6 Lesser Sting
+	6 Silvermane Lieutenant
+	15 Warp Trotter
+	6 Lordly Trashcan
+	6 Automaton Beetle
+	6 Ternary Assimilation Unit
+	7 Evernight
+	7 Topaz and Numby, Stoneheart
+	7 Feixiao, Arbiter General
+	7 Phantylia, Lord Ravager
+	4 Phantasmoon Games
+	4 Nihilux
+	6 Sableclaw Wolftrooper
+	6 Howling Casket
+	4 Jing Yuan, Divine Foresight
+	6 Luminary Wardance
+	15 Awake From a Winter Dream
+	6 Make Your Move
+	7 Dan Heng, Cloud Piercing Spear
