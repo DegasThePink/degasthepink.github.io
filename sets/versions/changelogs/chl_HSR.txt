@@ -1,4 +1,154 @@
-﻿VERSION 1 CHANGELOG
+﻿VERSION 2 CHANGELOG
+====================
+
+Unwelcome Guests added.
+Remnant of Comedy added.
+Celestial Maiden added.
+
+
+Sunday of the Astral Express
+rules_text: At the beginning of your postcombat main phase, if you lost and gained life this turn, proliferate.
+Pay 3 life: Put a lifelink counter on target creature you control. [i](Damage dealt by this this creature also causes you to gain that much life.)[/i] => At the beginning of your postcombat main phase, if you lost and gained life this turn, proliferate. [i](Choose any number of permanents and/or players, then give each another counter of each kind already there.)[/i]
+Pay 3 life: Put a lifelink counter on target creature you control.
+
+The Astral Express
+rules_text: 
+
+ => Whenever a creature stations The Astral Express, that creature becomes a Nameless in addition to its other types.
+Station [i](Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery. It's an artifact creature at 12+.)[/i]
+[level 12+] Flying
+Nameless creatures you control can't be blocked. [8/8]
+
+special_text: 
+
+ => Whenever a creature stations The Astral Express, that creature becomes a Nameless in addition to its other types.
+Station [i](Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery. It's an artifact creature at 12+.)[/i]
+[level 12+] Flying
+Nameless creatures you control can't be blocked. [8/8]
+
+
+Penacony
+rules_text: This land enters tapped.
+{T}: Add {B}.
+Station [i](Tap another creature you control: Put charge counters equal to its power on this Planet. Station only as a sorcery.)[/i]
+[level 4+] {B},{T}, Sacrifice another permanent: Create a Treasure token.
+ => This land enters tapped.
+{T}: Add {B}.
+Station [i](Tap another creature you control: Put charge counters equal to its power on this Planet. Station only as a sorcery.)[/i]
+[level 4+] {B}, {T}, Sacrifice another permanent: Create a Treasure token.
+
+special_text: This land enters tapped.
+{T}: Add {B}.
+Station [i](Tap another creature you control: Put charge counters equal to its power on this Planet. Station only as a sorcery.)[/i]
+[level 4+] {B},{T}, Sacrifice another permanent: Create a Treasure token.
+ => This land enters tapped.
+{T}: Add {B}.
+Station [i](Tap another creature you control: Put charge counters equal to its power on this Planet. Station only as a sorcery.)[/i]
+[level 4+] {B}, {T}, Sacrifice another permanent: Create a Treasure token.
+
+
+Robin, Charmony's Headliner
+rules_text: Lifelink [i](Damage dealt by this this creature also causes you to gain that much life.)[/i]
+If an ability of an Angel or a Nameless you control triggers, that ability triggers an additional time. => Lifelink
+If an ability of an Angel or a Nameless you control triggers, that ability triggers an additional time.
+
+Seele, Butterfly of Tempest
+rules_text: Haste [i](This creature can attack and {T} as soon as it comes under your control.)[/i]
+Whenever a blocking creature dealt combat damage by Seele this turn dies, if Seele is on the battlefield, untap her. After this phase, there is an additional combat phase. => Haste
+Whenever a blocking creature dealt combat damage by Seele this turn dies, if Seele is on the battlefield, untap her. After this phase, there is an additional combat phase.
+
+The Galactic Baseballer
+type: Legendary Creature — Human Nameless => Legendary Creature — Raccoon Nameless
+
+Path of Harmony
+rules_text: [i](Gain the next level as a sorcery to add its ability.)[/i]
+When this Class enters, put a lifelink counter on target creature you control.
+{W}{B} Level 2
+At the beginning of your end step, if you lost and gained life this turn, draw a card.
+{W}{B} Level 3
+Whenever you gain life, each opponent loses 1 life.
+ => [i](Gain the next level as a sorcery to add its ability.)[/i]
+When this Class enters, put a lifelink counter on target creature you control.
+{W}{B} Level 2
+At the beginning of your end step, if a player lost life and gained life this turn, draw a card.
+{W}{B} Level 3
+Whenever you gain life, each opponent loses 1 life.
+
+special_text: [i](Gain the next level as a sorcery to add its ability.)[/i]
+When this Class enters, put a lifelink counter on target creature you control.
+{W}{B} Level 2
+At the beginning of your end step, if you lost and gained life this turn, draw a card.
+{W}{B} Level 3
+Whenever you gain life, each opponent loses 1 life.
+ => [i](Gain the next level as a sorcery to add its ability.)[/i]
+When this Class enters, put a lifelink counter on target creature you control.
+{W}{B} Level 2
+At the beginning of your end step, if a player lost life and gained life this turn, draw a card.
+{W}{B} Level 3
+Whenever you gain life, each opponent loses 1 life.
+
+
+Path of Propagation
+rules_text: [i](Gain the next level as a sorcery to add its ability.)[/i]
+When this Class enters, put a deathtouch counter on target creature you control
+{1}{G}{G} Level 2
+At the beginning of your upkeep, create a black and green 1/1 Insect creature token.
+{1}{B}{B} Level 3
+Tokens you control have menace and haste. 
+ => [i](Gain the next level as a sorcery to add its ability.)[/i]
+When this Class enters, put a deathtouch counter on target creature you control.
+{1}{G}{G} Level 2
+At the beginning of your upkeep, create a black and green 1/1 Insect creature token.
+{1}{B}{B} Level 3
+Tokens you control have menace and haste. 
+
+special_text: [i](Gain the next level as a sorcery to add its ability.)[/i]
+When this Class enters, put a deathtouch counter on target creature you control
+{1}{G}{G} Level 2
+At the beginning of your upkeep, create a black and green 1/1 Insect creature token.
+{1}{B}{B} Level 3
+Tokens you control have menace and haste. 
+ => [i](Gain the next level as a sorcery to add its ability.)[/i]
+When this Class enters, put a deathtouch counter on target creature you control.
+{1}{G}{G} Level 2
+At the beginning of your upkeep, create a black and green 1/1 Insect creature token.
+{1}{B}{B} Level 3
+Tokens you control have menace and haste. 
+
+
+Sampo, Mr. Cold Feet
+rules_text: Whenever a player casts their first spell each turn from anywhere other than their hand, that player loses 1 life and you create a tapped Treasure token. [i](It's an artifact with “{T}, Sacrifice this token: Add one mana of any color.”)[/i] => Whenever a player casts their first spell each turn from anywhere other than their hand, that player loses 1 life and you create a tapped Treasure token.
+
+Spirit Whisper
+rules_text: Gain control of target creature until end of turn. Untap it, it gains haste until end of turn. At the beginning of the next upkeep, that creature deals 1 damage to each other creature its owner controls. [i](That creature can attack and {T} as soon as it comes under your control.)[/i] => Gain control of target creature until end of turn. Untap it, it gains haste until end of turn. At the beginning of the next upkeep, that creature deals 1 damage to each other creature its owner controls.
+
+Wubbaboo
+rules_text: Flying [i](This creature can't be blocked except by creatures with flying or reach.)[/i]
+When this creature enters, you may return another target nonland permanent you control to its owner's hand. => Flying
+When this creature enters, you may return another target nonland permanent you control to its owner's hand.
+
+Transactional Recovery
+rules_text: Return target creature card with mana value 3 or less from your graveyard to the battlefield. It enters with a lifelink counter on it. [i](Damage dealt by this spell also causes you to gain that much life.)[/i] => Return target creature card with mana value 3 or less from your graveyard to the battlefield. It enters with a lifelink counter on it.
+
+When Geniuses Meet
+rules_text: Choose one —
+• Draw two cards. Target creature can't be blocked this turn.
+• Draw two cards. Target creature gains hexproof until end of turn. [i](This instant can't be the target of spells or abilities your opponents control.)[/i] => Choose one —
+• Draw two cards. Target creature can't be blocked this turn.
+• Draw two cards. Target creature gains hexproof until end of turn.
+
+Warp Trotter
+rules_text: Haste [i](This creature can attack and {T} as soon as it comes under your control.)[/i]
+When this creature dies, create two Treasure tokens. [i](They're artifacts with “{T}, Sacrifice this token: Add one mana of any color.”)[/i] => Haste
+When this creature dies, create two Treasure tokens.
+
+Sableclaw Wolftrooper
+rules_text: Trample [i](This creature can deal excess combat damage to the player or planeswalker it's attacking.)[/i]
+When this creature deals combat damage to a player, put two bleed counters on that player. [i](At the beginning of your upkeep, if you have any bleed counters, remove a bleed counter and lose 1 life.)[/i] => Trample
+When this creature deals combat damage to a player, put two bleed counters on that player. [i](At the beginning of your upkeep, if you have any bleed counters, remove a bleed counter and lose 1 life.)[/i]
+
+
+VERSION 1 CHANGELOG
 ====================
 
 First version published.

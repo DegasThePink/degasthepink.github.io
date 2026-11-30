@@ -255,7 +255,7 @@
 			"rarity": "rare",
 			"mana_cost": "{2}{W}",
 			"type": "Legendary Creature — Angel Noble Performer",
-			"collector_number": "16",
+			"collector_number": "15",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/25.png"
 			}
@@ -314,7 +314,7 @@
 			"name": "The Galactic Baseballer",
 			"rarity": "common",
 			"mana_cost": "{2}",
-			"type": "Legendary Creature — Human Nameless",
+			"type": "Legendary Creature — Raccoon Nameless",
 			"collector_number": "2",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/31.png"
@@ -485,7 +485,7 @@
 			"rarity": "mythic",
 			"mana_cost": "{2}{W}{W}",
 			"type": "Legendary Creature — Demigod",
-			"collector_number": "15",
+			"collector_number": "14",
 			"back": {
 				"name": "",
 				"type": "",
@@ -686,6 +686,16 @@
 			}
 		},
 		{
+			"name": "Unwelcome Guests",
+			"rarity": "common",
+			"mana_cost": "{1}{W}",
+			"type": "Enchantment",
+			"collector_number": "19",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/70.png"
+			}
+		},
+		{
 			"name": "Negotiation Starts",
 			"rarity": "common",
 			"mana_cost": "{1}{U}",
@@ -700,7 +710,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{W}",
 			"type": "Creature — Human Soldier",
-			"collector_number": "17",
+			"collector_number": "16",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/72.png"
 			}
@@ -720,7 +730,7 @@
 			"rarity": "common",
 			"mana_cost": "{3}{W}",
 			"type": "Sorcery",
-			"collector_number": "19",
+			"collector_number": "18",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/74.png"
 			}
@@ -813,11 +823,21 @@
 			}
 		},
 		{
+			"name": "Remnant of Comedy",
+			"rarity": "common",
+			"mana_cost": "{2}{B}",
+			"type": "Creature — Horror",
+			"collector_number": "40",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/84.png"
+			}
+		},
+		{
 			"name": "Silvermane Lieutenant",
 			"rarity": "common",
 			"mana_cost": "{5}{W}",
 			"type": "Creature — Human Soldier",
-			"collector_number": "18",
+			"collector_number": "17",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/85.png"
 			}
@@ -947,6 +967,16 @@
 			}
 		},
 		{
+			"name": "Celestial Maiden",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{G}",
+			"type": "Creature — Human Druid",
+			"collector_number": "59",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/99.png"
+			}
+		},
+		{
 			"name": "Howling Casket",
 			"rarity": "common",
 			"mana_cost": "{G}",
@@ -991,7 +1021,7 @@
 			"rarity": "common",
 			"mana_cost": "{2}{W}",
 			"type": "Instant",
-			"collector_number": "14",
+			"collector_number": "13",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/104.png"
 			}
@@ -1078,6 +1108,7 @@
 	4 Asta, Head Researcher
 	4 Clara
 	4 Warp Trotter
+	4 Celestial Maiden
 	4 Awake From a Winter Dream
 [common(6)]
 	8 Herta Puppet
@@ -1092,12 +1123,14 @@
 	8 Livestream
 	8 Romantic Rendezvous
 	8 Wubbaboo
+	8 Unwelcome Guests
 	8 Negotiation Starts
 	8 Silvermane Guards
 	8 Transactional Recovery
 	8 Cosmic Reversal
 	8 When Geniuses Meet
 	8 Lesser Sting
+	8 Remnant of Comedy
 	8 Silvermane Lieutenant
 	8 Lordly Trashcan
 	8 Automaton Beetle
@@ -1119,12 +1152,14 @@
 	8 Livestream
 	8 Romantic Rendezvous
 	8 Wubbaboo
+	8 Unwelcome Guests
 	8 Negotiation Starts
 	8 Silvermane Guards
 	8 Transactional Recovery
 	8 Cosmic Reversal
 	8 When Geniuses Meet
 	8 Lesser Sting
+	8 Remnant of Comedy
 	8 Silvermane Lieutenant
 	8 Lordly Trashcan
 	8 Automaton Beetle
@@ -1199,6 +1234,7 @@
 	2 Firefly
 	2 Castorice
 	12 Wubbaboo
+	12 Unwelcome Guests
 	12 Negotiation Starts
 	12 Silvermane Guards
 	2 Horizon of Existence
@@ -1211,6 +1247,7 @@
 	6 Asta, Head Researcher
 	6 Clara
 	12 Lesser Sting
+	12 Remnant of Comedy
 	12 Silvermane Lieutenant
 	6 Warp Trotter
 	12 Lordly Trashcan
@@ -1223,6 +1260,7 @@
 	1 Phantasmoon Games
 	1 Nihilux
 	12 Sableclaw Wolftrooper
+	6 Celestial Maiden
 	12 Howling Casket
 	1 Jing Yuan, Divine Foresight
 	12 Luminary Wardance
@@ -1295,6 +1333,7 @@
 	7 Firefly
 	7 Castorice
 	6 Wubbaboo
+	6 Unwelcome Guests
 	6 Negotiation Starts
 	6 Silvermane Guards
 	7 Horizon of Existence
@@ -1307,6 +1346,7 @@
 	15 Asta, Head Researcher
 	15 Clara
 	6 Lesser Sting
+	6 Remnant of Comedy
 	6 Silvermane Lieutenant
 	15 Warp Trotter
 	6 Lordly Trashcan
@@ -1319,6 +1359,7 @@
 	4 Phantasmoon Games
 	4 Nihilux
 	6 Sableclaw Wolftrooper
+	15 Celestial Maiden
 	6 Howling Casket
 	4 Jing Yuan, Divine Foresight
 	6 Luminary Wardance
