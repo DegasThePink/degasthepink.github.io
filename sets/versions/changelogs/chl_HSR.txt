@@ -1,4 +1,62 @@
-﻿VERSION 2 CHANGELOG
+﻿VERSION 3 CHANGELOG
+====================
+
+Bailu, Healer Lady added.
+Topaz of Debt Retrieval added.
+Garden of Recollection added.
+Memosnatcher added.
+Trailblazer added.
+Past, Present, and Eternal Show added.
+Tribbie, Triplets of Fate added.
+Mortal Tenacity added.
+Aglaea, the Romance added.
+Dr. Ratio, Mundanite added.
+Ruan Mei, Life Architect added.
+Asat Pramad, Sentinel of Time added.
+Aventurine of Stratagems added.
+Cipher, the Trickery added.
+Argenti, Knight of Beauty added.
+Pom-Pom of the Astral Express added.
+Jade of Credits added.
+Luocha, Mysterious Merchant added.
+Fu Xuan, Master Diviner added.
+Yanqing, General's Retainer added.
+Pitch-Dark Hook the Great added.
+Gepard, Silvermane's Captain added.
+Zandar One Kuwabara added.
+Hyacine, the Sky added.
+Currency Wars added.
+Vibrant Cityscape added.
+Silver Wolf added.
+Palace of Astrum added.
+Tavern Lobby added.
+GW added.
+Storage Zone added.
+Grand Theater added.
+Slumbering Courtyard added.
+Malevolent Metropolis added.
+BF added.
+UW added.
+UB added.
+Fight Club added.
+Stellaron added.
+[OFF] Time to Get Up added.
+
+Bailu removed.
+The Xianzhou Luofu removed.
+Trailblazer, Nameless Hero removed.
+Trailblazer, Akivili's Proxy removed.
+Topaz and Numby, Stoneheart removed.
+
+Blade, Stellaron Hunter
+type: Legendary Creature — Human Warrior => Legendary Creature — Human Warrior Rogue
+
+Fight With Me
+flavor_text: [i][/i] => [i]“To guard and defend, crush them!”
+—Bronya[/i]
+
+
+VERSION 2 CHANGELOG
 ====================
 
 Unwelcome Guests added.
