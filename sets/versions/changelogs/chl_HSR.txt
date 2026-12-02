@@ -1,4 +1,143 @@
-﻿VERSION 3 CHANGELOG
+﻿VERSION 4 CHANGELOG
+====================
+
+Remnants of Comedy added.
+Feixiao, The Merlin's Claw added.
+Court of Tranquility added.
+Infested Wasteland added.
+Heritage Hall added.
+Dreamflux Reef added.
+Endless Rivalry added.
+Jiaoqiu, Gastropolitical Harmony added.
+The Xianzhou Luofu added.
+Voidranger: Reaver added.
+Voidranger: Trampler added.
+The Great Septimus added.
+Embryo of Philosophy added.
+Cocolia, Mother of Deception added.
+Aglaea's Wheelchair added.
+Little Ica added.
+Garmentmaker added.
+Treasure added.
+Construct added.
+Construct added.
+Construct added.
+Memosprite added.
+Aftertaste added.
+Denizens of Abundance added.
+Darting Arrow added.
+Graphia Academy Lecturer added.
+Heavenly Flare added.
+Synthetic Black Hole added.
+Rating Pistol added.
+Malefic Ape added.
+True Sting added.
+Shock added.
+Too Spicy For You added.
+Dramatic Display of Power added.
+Wishpower Overload added.
+Trailblazer's Boots added.
+Planar Cleansing added.
+
+Remnant of Comedy removed.
+Feixiao, Arbiter General removed.
+GW removed.
+BF removed.
+UW removed.
+UB removed.
+Fight Club removed.
+[OFF] Time to Get Up removed.
+
+March 7th of the Astral Express
+rules_text: Reach [i](This creature can block creatures with flying.)[/i]
+Whenever one or more other creatures you control leave the battlefield without dying, put a +1/+1 counter on target creature you control. => Reach
+Whenever one or more other creatures you control leave the battlefield without dying, put a +1/+1 counter on target creature you control.
+flavor_text: [i][/i] => [i]“I came up with my name myself, but some people just call me March...”[/i]
+
+Himeko of the Astral Express
+flavor_text: [i][/i] => [i]“I'm Himeko, navigator of the Astral Express. I'm sure we're about to embark on a fascinating journey together.”[/i]
+
+Welt of the Astral Express
+flavor_text: [i][/i] => [i]“As the protagonist of your own story, it's up to you to overcome and forge ahead.”[/i]
+
+Sparkle, Masked Fool
+rules_text: Menace [i](This creature can't be blocked except by two or more creatures.)[/i]
+Whenever Sparkle deals combat damage to a player, you may discard your hand. If you do, return target permanent card from your graveyard to your hand. => Menace
+Whenever Sparkle deals combat damage to a player, you may discard your hand. If you do, return target permanent card from your graveyard to your hand.
+
+You Suck, Bro
+rules_text: Target creature gets -1/-1 until end of turn.
+Draw a card. => Target creature gets -1/-1 until end
+of turn.
+Draw a card.
+
+Cyrene
+
+Acheron
+flavor_text: [i][/i] => [i]“When I awoke from that place, the sea's horizon still held faint thunder, and the falling blood rain was easing.”[/i]
+
+Sparxie, Fool Masked
+rules_text: Menace [i](This creature can't be blocked except by two or more creatures.)[/i]
+When Sparxie enters, you may have each player discard their hand, then draw that many cards. => Menace
+When Sparxie enters, you may have each player discard their hand, then draw that many cards.
+
+Firefly
+
+Castorice
+flavor_text: [i][/i] => [i]“All things cycle through life and death... The end is also the beginning.”[/i]
+
+Silvermane Guards
+flavor_text: [i][/i] => [i]Silvermane Guards are the organization that maintains peace and security in the city of Belobog.[/i]
+
+Clara
+rules_text: {T}: Put a +1/+1 counter on Clara. Activate only as a sorcery.
+Whenever you lose life, you may transform Clara. => {W}, {T}: Put a +1/+1 counter on Clara. Activate only as a sorcery.
+Whenever you lose life, you may transform Clara.
+
+Lesser Sting
+flavor_text: [i][/i] => [i]The youngling of a True Sting. Based on their growth stage, young True Stings can be further divided into Juvenile Stings and Lesser Stings.[/i]
+
+Silvermane Lieutenant
+flavor_text: [i][/i] => [i]Attacking a Silvermane Lieutenant with their shield raised will immediately result in a fierce counter.[/i]
+
+Warp Trotter
+flavor_text: [i][/i] => [i]An interdimensional creature lost in the stars. Docile in nature. Sweet in taste. Inedible.[/i]
+
+Awake From a Winter Dream
+flavor_text: [i][/i] => [i]The ice and snow of Jarilo-VI are melting. All signs of Belobog seem to point to a bright future.[/i]
+
+Aglaea, the Romance
+rules_text: Whenever Aglaea deals combat damage, put a +1/+1 counter on Aglaea and up to one target Construct you control. If you didn't put a counter on a Construct this way, create Garmentmaker, a legendary 2/2 Spirit Construct creature token. => Whenever Aglaea deals combat damage, put a +1/+1 counter on Aglaea and up to one target Construct you control. If you didn't put a counter on a Construct this way, create Garmentmaker, a legendary 2/2 Spirit Construct artifact creature token.
+
+Luocha, Mysterious Merchant
+cost: {G}{G} => {W}{W}
+
+Fu Xuan, Master Diviner
+flavor_text: [i][/i] => [i]“Allow me to make a divination.”[/i]
+
+Pitch-Dark Hook the Great
+rules_text: Trample, haste
+When Hook enters, destroy up to one target artifact. => Trample, haste
+When Pitch-Dark Hook the Great enters, destroy up to one target artifact.
+
+Zandar One Kuwabara
+cost:  => {U}{R}
+rules_text:  => Flying
+At the beginning of each upkeep, mill a card. If its mana value is greater than or equal to Zandar's power, put a +1/+1 counter on Zandar.
+As long as Zandar has seven or more +1/+1 counters on him, he has protection from creatures.
+pt:  => 0/1
+
+Hyacine, the Sky
+cost: {3}{G} => {2}{G}{W}
+
+Stellaron
+cost:  => {1}{B}
+rules_text:  => When this artifact enters, your maximum hand size is reduced by three for the rest of the game.
+Draw an additional card during your draw step.
+flavor_text: [i][/i] => [i]Born of Xipe, Aeon of Harmony, they received the nickname of Cancer of All Worlds.[/i]
+
+
+VERSION 3 CHANGELOG
 ====================
 
 Bailu, Healer Lady added.
