@@ -1,4 +1,144 @@
-﻿VERSION 4 CHANGELOG
+﻿VERSION 5 CHANGELOG
+====================
+
+Exploration Begins added.
+Food Stall Owner added.
+Food added.
+The Ambrosial Arbor added.
+Daybreak Squadron added.
+
+Hop In removed.
+Dramatic Display of Power removed.
+
+The Astral Express
+rules_text: Whenever a creature stations The Astral Express, that creature becomes a Nameless in addition to its other types.
+Station [i](Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery. It's an artifact creature at 12+.)[/i]
+[level 12+] Flying
+Nameless creatures you control can't be blocked. [8/8]
+ => Whenever a creature stations The Astral Express, that creature becomes a Nameless in addition to its other types.
+Station [i](Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery.)[/i]
+[level 12+] Flying
+Nameless creatures you control can't be blocked. [8/8]
+
+special_text: Whenever a creature stations The Astral Express, that creature becomes a Nameless in addition to its other types.
+Station [i](Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery. It's an artifact creature at 12+.)[/i]
+[level 12+] Flying
+Nameless creatures you control can't be blocked. [8/8]
+ => Whenever a creature stations The Astral Express, that creature becomes a Nameless in addition to its other types.
+Station [i](Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery.)[/i]
+[level 12+] Flying
+Nameless creatures you control can't be blocked. [8/8]
+
+
+Zero Skill, All Grind
+rules_text: Whenever you trailblaze, you get an experience counter. [i](Whenever one or more opponents lose life during combat on your turn, you trailblaze. This happens only once each combat.)[/i]
+Creatures you control get +1/+1 for each experience counter you have. => Whenever you trailblaze, you get an experience counter. [i](You trailblaze the first time an opponent loses life during each combat on your turn.)[/i]
+Creatures you control get +1/+1 for each experience counter you have.
+
+Herta Space Station
+rules_text: Whenever you draw a card, put a charge counter on this Spacecraft.
+Station [i](Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery. It's an artifact creature at 8+.)[/i]
+[level 8+] Flying, vigilance
+Whenever you trailblaze, draw a card. [i](Whenever one or more opponents lose life during combat on your turn, you trailblaze. This happens only once each combat.)[/i] [4/4]
+ => Whenever you draw a card, put a charge counter on this Spacecraft.
+Station [i](Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery.)[/i]
+[level 8+] Flying, vigilance
+Whenever you trailblaze, draw a card. [i](You trailblaze the first time an opponent loses life during each combat on your turn.)[/i] [4/4]
+
+special_text: Whenever you draw a card, put a charge counter on this Spacecraft.
+Station [i](Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery. It's an artifact creature at 8+.)[/i]
+[level 8+] Flying, vigilance
+Whenever you trailblaze, draw a card. [i](Whenever one or more opponents lose life during combat on your turn, you trailblaze. This happens only once each combat.)[/i] [4/4]
+ => Whenever you draw a card, put a charge counter on this Spacecraft.
+Station [i](Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery.)[/i]
+[level 8+] Flying, vigilance
+Whenever you trailblaze, draw a card. [i](You trailblaze the first time an opponent loses life during each combat on your turn.)[/i] [4/4]
+
+
+Trailblazer of the Astral Express
+rules_text: Whenever you trailblaze, put a +1/+1 counter on Trailblazer. [i](Whenever one or more opponents lose life during combat on your turn, you trailblaze. This happens only once each combat.)[/i] => Whenever you trailblaze, put a +1/+1 counter on Trailblazer. [i](You trailblaze the first time an opponent loses life during each combat on your turn.)[/i]
+
+Time to Twirl
+rules_text: Return target creature you don't control to its owner's hand. => Return target creature to its owner's hand.
+
+Phainon
+
+The Swarm
+rules_text: Squad {G} [i](As an additional cost to cast this spell, you may pay {G} any number of times. When this creature enters, create that many tokens that are copies of it.)[/i]
+When this creature enters, if it isn't a token, create a token copy of this creature for each creature named The Swarm you control. => Squad {BG} [i](As an additional cost to cast this spell, you may pay {BG} any number of times. When this creature enters, create that many tokens that are copies of it.)[/i]
+When this creature enters, if it isn't a token, create a token copy of this creature for each creature named The Swarm you control.
+
+Unwelcome Guests
+flavor_text: [i]“Get ready to be executed you two.”
+—Aglaea[/i] => [i]“Get ready to be executed, you two.”
+—Aglaea[/i]
+
+Negotiation Starts
+rules_text: Counter target spell unless its controller pays {X}, where X is the number of kind of counters among creatures you control. => Counter target spell unless its controller pays {X}, where X is the number of kinds of counters among creatures you control.
+
+Asta, Head Researcher
+rules_text: Whenever you trailblaze, create a Treasure token. [i](Whenever one or more opponents lose life during combat on your turn, you trailblaze. This happens only once each combat.)[/i] => Whenever you trailblaze, create a Treasure token. [i](You trailblaze the first time an opponent loses life during each combat on your turn.)[/i]
+
+Howling Casket
+rules_text: 1{G}, {T}: Put a bleed counter on target opponent. [i](At the beginning of your upkeep, if you have any bleed counters, remove a bleed counter and lose 1 life.)[/i] => {1}{G}, {T}: Put a bleed counter on target opponent. [i](At the beginning of your upkeep, if you have any bleed counters, remove a bleed counter and lose 1 life.)[/i]
+
+Dan Heng, Cloud Piercing Spear
+rules_text: Vigilance, first strike, trample
+You can trailblaze up to three times each combat instead of once. [i](Whenever one or more opponents lose life during combat on your turn, you trailblaze.)[/i] => Vigilance, first strike, trample
+You can trailblaze up to three times each combat instead of once. [i](You trailblaze the first three times an opponent loses life during each combat on your turn.)[/i]
+
+Asat Pramad, Sentinel of Time
+rules_text: Ward—Discard a card at random
+Whenever you trailblaze, choose two. Each mode must target a different player. [i](Whenever one or more opponents lose life during combat on your turn, you trailblaze. This happens only once each combat.)[/i]
+• Target player discards a card.
+• Target player exiles a creature they control.
+• Target player reveals the top card of their library and loses life equal to its mana value. => Ward—Discard a card at random
+Whenever you trailblaze, choose two. Each mode must target a different player. [i](You trailblaze the first time an opponent loses life during each combat on your turn.)[/i]
+• Target player discards a card.
+• Target player exiles a creature they control.
+• Target player reveals the top card of their library and loses life equal to its mana value.
+
+Jiaoqiu, Gastropolitical Harmony
+rules_text: When Jiaoqiu enters or attacks, create a Food token.
+Sacrifice a Food: Put a +1/+1 counter on target creature you control. It gains trample until end of turn. Activate only as a sorcery. => Whenever Jiaoqiu enters or attacks, create a Food token.
+Sacrifice a Food: Put a +1/+1 counter on target creature you control. It gains trample until end of turn. Activate only as a sorcery.
+
+The Xianzhou Luofu
+rules_text: This land enters tapped.
+{T}: Add {G}
+Station [i](Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery. It's an artifact creature at 4+.)[/i]
+[level 4+] Flying [2/3]
+ => This land enters tapped.
+{T}: Add {G}
+Station [i](Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery.)[/i]
+[level 4+] Flying [2/3]
+
+special_text: This land enters tapped.
+{T}: Add {G}
+Station [i](Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery. It's an artifact creature at 4+.)[/i]
+[level 4+] Flying [2/3]
+ => This land enters tapped.
+{T}: Add {G}
+Station [i](Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery.)[/i]
+[level 4+] Flying [2/3]
+
+
+Heavenly Flare
+rules_text: Heavenly Flare deals 2 damage to each creature you don't control. If you trailblazed this turn, draw a card. [i](Whenever one or more opponents lose life during combat on your turn, you trailblaze. This happens only once each combat.)[/i] => Heavenly Flare deals 2 damage to each creature you don't control. If you trailblazed this turn, draw a card. [i](You trailblaze the first time an opponent loses life during each combat on your turn.)[/i]
+
+Synthetic Black Hole
+rules_text: Target player discards a card. If you trailblazed this turn, draw a card. [i](Whenever one or more opponents lose life during combat on your turn, you trailblaze. This happens only once each combat.)[/i] => Target player discards a card. If you trailblazed this turn, draw a card. [i](You trailblaze the first time an opponent loses life during each combat on your turn.)[/i]
+
+Wishpower Overload
+flavor_text: [i]During the Games, the Phantasmoon amplifies the Wishpower it spreads across Planarcadia, allowing Supplicants to hoard Wishpower and perform extraordinary feats.[/i] => [i]The Phantasmoon Games amplify the Wishpower spread across Planarcadia, allowing Supplicants to hoard Wishpower and perform extraordinary feats.[/i]
+
+Trailblazer's Boots
+rules_text: Equipped creature has nonbasic landwalk. [i](That creature can't be blocked as long as defending player controls an equipped creature has nonbasic land.)[/i]
+Equip {2} => Equipped creature has nonbasic landwalk. [i](That creature can't be blocked as long as defending player controls a nonbasic land.)[/i]
+Equip {2}
+
+
+VERSION 4 CHANGELOG
 ====================
 
 Remnants of Comedy added.
