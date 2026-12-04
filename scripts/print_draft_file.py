@@ -52,7 +52,8 @@ def generateFile(code):
 				if ((card['rarity'] in ['common', 'masterpiece'] and slot_name == 'common | masterpiece') or (card['rarity'] == 'mythic' and slot_name == 'rare') or card['rarity'] == slot_name) and not filtered(card, filters) and not 'Basic' in card['type'] and not 'token' in card['shape']:
 					booster[slot_name].append(card)
 			else:
-				if ('!' + slot_name) in card['notes']:
+				# a "land" slot also picks up basic lands automatically (their rarity exports as common)
+				if ('!' + slot_name) in card['notes'] or (slot_name == 'land' and 'Basic' in card['type']):
 					booster[slot_name].append(card)
 
 		card_name = card['card_name'].replace('\n', '').replace('\r', '').strip()

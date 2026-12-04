@@ -1,4 +1,35 @@
-﻿VERSION 8 CHANGELOG
+﻿VERSION 9 CHANGELOG
+====================
+
+
+
+Amphoreus
+
+Automaton Beetle
+flavor_text: [i][/i] => [i]An automaton pieced together with Old World technology. The unit may have been used for mining or construction operations.[/i]
+
+Palace of Astrum
+
+Tavern Lobby
+
+Court of Tranquility
+
+Storage Zone
+
+Grand Theater
+
+Slumbering Courtyard
+
+Malevolent Metropolis
+
+Infested Wasteland
+
+Heritage Hall
+
+Dreamflux Reef
+
+
+VERSION 8 CHANGELOG
 ====================
 
 No changes.

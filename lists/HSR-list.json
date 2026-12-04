@@ -1455,7 +1455,7 @@
     "a->land",
     {
         "card_name": "Amphoreus",
-        "number": 163,
+        "number": 169,
         "shape": "leveler",
         "set": "HSR",
         "rotated": false,
@@ -1463,7 +1463,7 @@
     },
     {
         "card_name": "Jarilo-VI",
-        "number": 170,
+        "number": 164,
         "shape": "leveler",
         "set": "HSR",
         "rotated": false,
@@ -1471,7 +1471,7 @@
     },
     {
         "card_name": "Horizon of Existence",
-        "number": 168,
+        "number": 163,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1479,7 +1479,7 @@
     },
     {
         "card_name": "Planarcadia",
-        "number": 174,
+        "number": 166,
         "shape": "leveler",
         "set": "HSR",
         "rotated": false,
@@ -1501,7 +1501,7 @@
     },
     {
         "card_name": "Penacony",
-        "number": 173,
+        "number": 165,
         "shape": "leveler",
         "set": "HSR",
         "rotated": false,
@@ -1530,7 +1530,7 @@
     },
     {
         "card_name": "Heritage Hall",
-        "number": 167,
+        "number": 173,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1538,7 +1538,7 @@
     },
     {
         "card_name": "Dreamflux Reef",
-        "number": 165,
+        "number": 171,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1546,7 +1546,7 @@
     },
     {
         "card_name": "Tavern Lobby",
-        "number": 178,
+        "number": 179,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1554,7 +1554,7 @@
     },
     {
         "card_name": "Palace of Astrum",
-        "number": 172,
+        "number": 176,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1562,7 +1562,7 @@
     },
     {
         "card_name": "Court of Tranquility",
-        "number": 164,
+        "number": 170,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1585,7 +1585,7 @@
     },
     {
         "card_name": "Grand Theater",
-        "number": 166,
+        "number": 172,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1593,7 +1593,7 @@
     },
     {
         "card_name": "Storage Zone",
-        "number": 177,
+        "number": 178,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1601,7 +1601,7 @@
     },
     {
         "card_name": "Infested Wasteland",
-        "number": 169,
+        "number": 174,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1609,7 +1609,7 @@
     },
     {
         "card_name": "Malevolent Metropolis",
-        "number": 171,
+        "number": 175,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1617,7 +1617,7 @@
     },
     {
         "card_name": "Slumbering Courtyard",
-        "number": 176,
+        "number": 177,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1640,7 +1640,7 @@
     },
     {
         "card_name": "The Simulated Universe",
-        "number": 175,
+        "number": 167,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1648,7 +1648,7 @@
     },
     {
         "card_name": "Vibrant Cityscape",
-        "number": 179,
+        "number": 168,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1704,7 +1704,7 @@
     },
     {
         "card_name": "Swamp",
-        "number": 185,
+        "number": 184,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1720,7 +1720,7 @@
     },
     {
         "card_name": "Island",
-        "number": 183,
+        "number": 182,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1736,7 +1736,7 @@
     },
     {
         "card_name": "Swamp",
-        "number": 184,
+        "number": 185,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1744,7 +1744,7 @@
     },
     {
         "card_name": "Island",
-        "number": 182,
+        "number": 183,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,

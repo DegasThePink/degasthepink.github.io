@@ -210,7 +210,7 @@ Whenever Sparkle deals combat damage to a player, you may discard your hand. If 
 			<name>The Simulated Universe</name>
 			<text>{T}: Add {C}.
 {1}, {T}: Add two mana in any combination of colors. Spend this mana only to cast Class spells or to activate abilities of Classes.</text>
-			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/11.png" num="175">HSR</set>
+			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/11.png" num="167">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -326,7 +326,7 @@ Creatures you control get +1/+1 for each experience counter you have.</text>
 {T}: Add {B}.
 Station (Tap another creature you control: Put charge counters equal to its power on this Planet. Station only as a sorcery.)
 [level 4+] {B}, {T}, Sacrifice another permanent: Create a Treasure token.</text>
-			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/18.png" num="173">HSR</set>
+			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/18.png" num="165">HSR</set>
 			<prop>
 				<layout>leveler</layout>
 				<side>front</side>
@@ -344,7 +344,7 @@ Station (Tap another creature you control: Put charge counters equal to its powe
 {T}: Add {U}.
 Station (Tap another creature you control: Put charge counters equal to its power on this Planet. Station only as a sorcery.)
 [level 6+] {1}{U}, {T}: Put a stun counter on target creature. Activate only as a sorcery.</text>
-			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/19.png" num="170">HSR</set>
+			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/19.png" num="164">HSR</set>
 			<prop>
 				<layout>leveler</layout>
 				<side>front</side>
@@ -362,7 +362,7 @@ Station (Tap another creature you control: Put charge counters equal to its powe
 {T}: Add {W}.
 Station (Tap another creature you control: Put charge counters equal to its power on this Planet. Station only as a sorcery.)
 [level 12+] {2}{W}{W}, {T}: Return to the battlefield tapped all creature cards in your graveyard that were put there from the battlefield this turn. Activate only as a sorcery.</text>
-			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/20.png" num="163">HSR</set>
+			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/20.png" num="169">HSR</set>
 			<prop>
 				<layout>leveler</layout>
 				<side>front</side>
@@ -399,7 +399,7 @@ Whenever you trailblaze, draw a card. (You trailblaze the first time an opponent
 {T}: Add {R}.
 Station (Tap another creature you control: Put charge counters equal to its power on this Planet. Station only as a sorcery.)
 [level 6+] {2}{R}, {T}: Draw two cards, then discard a card at random.</text>
-			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/22.png" num="174">HSR</set>
+			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/22.png" num="166">HSR</set>
 			<prop>
 				<layout>leveler</layout>
 				<side>front</side>
@@ -1323,7 +1323,7 @@ When this creature enters, you may return another target nonland permanent you c
 			<text>When this land enters, exile target card from a graveyard.
 {T}: Add {C}.
 {2}{B}, {T}, Sacrifice this land: You may play the card exiled with this land this turn, and you may spend mana as though it were mana of any color to cast it.</text>
-			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/72.png" num="168">HSR</set>
+			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/72.png" num="163">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1925,7 +1925,7 @@ You can trailblaze up to three times each combat instead of once. (You trailblaz
 		<card>
 			<name>Swamp</name>
 			<text></text>
-			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/106.png" num="185">HSR</set>
+			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/106.png" num="184">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1955,7 +1955,7 @@ You can trailblaze up to three times each combat instead of once. (You trailblaz
 		<card>
 			<name>Island</name>
 			<text></text>
-			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/108.png" num="183">HSR</set>
+			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/108.png" num="182">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1985,7 +1985,7 @@ You can trailblaze up to three times each combat instead of once. (You trailblaz
 		<card>
 			<name>Swamp</name>
 			<text></text>
-			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/110.png" num="184">HSR</set>
+			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/110.png" num="185">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2000,7 +2000,7 @@ You can trailblaze up to three times each combat instead of once. (You trailblaz
 		<card>
 			<name>Island</name>
 			<text></text>
-			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/111.png" num="182">HSR</set>
+			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/111.png" num="183">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2462,7 +2462,7 @@ When the third plan counter is put on this enchantment, sacrifice it. When you d
 		<card>
 			<name>Vibrant Cityscape</name>
 			<text>Sacrifice this land: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle.</text>
-			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/137.png" num="179">HSR</set>
+			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/137.png" num="168">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2520,7 +2520,7 @@ At the beginning of your end step, transform Silver Wolf LV.999.
 			<name>Palace of Astrum</name>
 			<text>This land enters tapped.
 {T}: Add {R} or {G}.</text>
-			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/140.png" num="172">HSR</set>
+			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/140.png" num="176">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2536,7 +2536,7 @@ At the beginning of your end step, transform Silver Wolf LV.999.
 			<name>Tavern Lobby</name>
 			<text>This land enters tapped.
 {T}: Add {B} or {R}.</text>
-			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/141.png" num="178">HSR</set>
+			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/141.png" num="179">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2552,7 +2552,7 @@ At the beginning of your end step, transform Silver Wolf LV.999.
 			<name>Court of Tranquility</name>
 			<text>This land enters tapped.
 {T}: Add {G} or {W}.</text>
-			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/142.png" num="164">HSR</set>
+			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/142.png" num="170">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2568,7 +2568,7 @@ At the beginning of your end step, transform Silver Wolf LV.999.
 			<name>Storage Zone</name>
 			<text>This land enters tapped.
 {T}: Add {U} or {R}.</text>
-			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/143.png" num="177">HSR</set>
+			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/143.png" num="178">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2584,7 +2584,7 @@ At the beginning of your end step, transform Silver Wolf LV.999.
 			<name>Grand Theater</name>
 			<text>This land enters tapped.
 {T}: Add {W} or {B}.</text>
-			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/144.png" num="166">HSR</set>
+			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/144.png" num="172">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2600,7 +2600,7 @@ At the beginning of your end step, transform Silver Wolf LV.999.
 			<name>Slumbering Courtyard</name>
 			<text>This land enters tapped.
 {T}: Add {G} or {U}.</text>
-			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/145.png" num="176">HSR</set>
+			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/145.png" num="177">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2616,7 +2616,7 @@ At the beginning of your end step, transform Silver Wolf LV.999.
 			<name>Malevolent Metropolis</name>
 			<text>This land enters tapped.
 {T}: Add {R} or {W}.</text>
-			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/146.png" num="171">HSR</set>
+			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/146.png" num="175">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2632,7 +2632,7 @@ At the beginning of your end step, transform Silver Wolf LV.999.
 			<name>Infested Wasteland</name>
 			<text>This land enters tapped.
 {T}: Add {B} or {G}.</text>
-			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/147.png" num="169">HSR</set>
+			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/147.png" num="174">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2648,7 +2648,7 @@ At the beginning of your end step, transform Silver Wolf LV.999.
 			<name>Heritage Hall</name>
 			<text>This land enters tapped.
 {T}: Add {W} or {U}.</text>
-			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/148.png" num="167">HSR</set>
+			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/148.png" num="173">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2664,7 +2664,7 @@ At the beginning of your end step, transform Silver Wolf LV.999.
 			<name>Dreamflux Reef</name>
 			<text>This land enters tapped.
 {T}: Add {U} or {B}.</text>
-			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/149.png" num="165">HSR</set>
+			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/149.png" num="171">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>

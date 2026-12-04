@@ -115,7 +115,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "175",
+			"collector_number": "167",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/11.png"
 			}
@@ -185,7 +185,7 @@
 			"rarity": "rare",
 			"mana_cost": "",
 			"type": "Land — Planet",
-			"collector_number": "173",
+			"collector_number": "165",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/18.png"
 			}
@@ -195,17 +195,17 @@
 			"rarity": "rare",
 			"mana_cost": "",
 			"type": "Land — Planet",
-			"collector_number": "170",
+			"collector_number": "164",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/19.png"
 			}
 		},
 		{
 			"name": "Amphoreus",
-			"rarity": "rare",
+			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land — Planet",
-			"collector_number": "163",
+			"collector_number": "169",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/20.png"
 			}
@@ -225,7 +225,7 @@
 			"rarity": "rare",
 			"mana_cost": "",
 			"type": "Land — Planet",
-			"collector_number": "174",
+			"collector_number": "166",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/22.png"
 			}
@@ -710,7 +710,7 @@
 			"rarity": "rare",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "168",
+			"collector_number": "163",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/72.png"
 			}
@@ -1041,7 +1041,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Basic Land — Swamp",
-			"collector_number": "185",
+			"collector_number": "184",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/106.png"
 			}
@@ -1061,7 +1061,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Basic Land — Island",
-			"collector_number": "183",
+			"collector_number": "182",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/108.png"
 			}
@@ -1081,7 +1081,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Basic Land — Swamp",
-			"collector_number": "184",
+			"collector_number": "185",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/110.png"
 			}
@@ -1091,7 +1091,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Basic Land — Island",
-			"collector_number": "182",
+			"collector_number": "183",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/111.png"
 			}
@@ -1348,7 +1348,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "179",
+			"collector_number": "168",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/137.png"
 			}
@@ -1375,7 +1375,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land — Mountain Forest",
-			"collector_number": "172",
+			"collector_number": "176",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/140.png"
 			}
@@ -1385,7 +1385,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land — Swamp Mountain",
-			"collector_number": "178",
+			"collector_number": "179",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/141.png"
 			}
@@ -1395,7 +1395,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land — Forest Plains",
-			"collector_number": "164",
+			"collector_number": "170",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/142.png"
 			}
@@ -1405,7 +1405,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land — Island Mountain",
-			"collector_number": "177",
+			"collector_number": "178",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/143.png"
 			}
@@ -1415,7 +1415,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land — Plains Swamp",
-			"collector_number": "166",
+			"collector_number": "172",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/144.png"
 			}
@@ -1425,7 +1425,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land — Forest Island",
-			"collector_number": "176",
+			"collector_number": "177",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/145.png"
 			}
@@ -1435,7 +1435,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land — Mountain Plains",
-			"collector_number": "171",
+			"collector_number": "175",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/146.png"
 			}
@@ -1445,7 +1445,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land — Swamp Forest",
-			"collector_number": "169",
+			"collector_number": "174",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/147.png"
 			}
@@ -1455,7 +1455,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land — Plains Island",
-			"collector_number": "167",
+			"collector_number": "173",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/148.png"
 			}
@@ -1465,7 +1465,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land — Island Swamp",
-			"collector_number": "165",
+			"collector_number": "171",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/149.png"
 			}
@@ -2110,7 +2110,6 @@
 	2 Zero Skill, All Grind
 	2 Penacony
 	2 Jarilo-VI
-	2 Amphoreus
 	2 Herta Space Station
 	2 Planarcadia
 	2 Bronya, Supreme Guardian
@@ -2227,6 +2226,7 @@
 	8 Iron Cavalry
 	8 You Suck, Bro
 	8 Fight With Me
+	8 Amphoreus
 	8 Fluffy, the Galactic Baseballer
 	8 Time to Twirl
 	8 Charmony Dove
@@ -2288,6 +2288,7 @@
 	8 Iron Cavalry
 	8 You Suck, Bro
 	8 Fight With Me
+	8 Amphoreus
 	8 Fluffy, the Galactic Baseballer
 	8 Time to Twirl
 	8 Charmony Dove
@@ -2369,7 +2370,7 @@
 	2 Zero Skill, All Grind
 	2 Penacony
 	2 Jarilo-VI
-	2 Amphoreus
+	12 Amphoreus
 	2 Herta Space Station
 	2 Planarcadia
 	2 Bronya, Supreme Guardian
@@ -2548,7 +2549,7 @@
 	7 Zero Skill, All Grind
 	7 Penacony
 	7 Jarilo-VI
-	7 Amphoreus
+	6 Amphoreus
 	7 Herta Space Station
 	7 Planarcadia
 	7 Bronya, Supreme Guardian
