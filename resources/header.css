@@ -62,6 +62,11 @@ html body .search-grid input {
 	border-radius: 8px;
 }
 
+/* Header logo: 20% smaller than the default 50px */
+html body .search-grid .sg-logo {
+	height: 40px;
+}
+
 /* Set / card page bar: thinner, softer grey */
 html body .banner {
 	background-color: #d7d9de;
@@ -74,7 +79,14 @@ html body .set-banner {
 }
 html body .set-banner img {
 	width: 40px;
-	padding-right: 10px;
+	padding-right: 0;
+	margin-right: 20px; /* breathing room between the set icon and the title */
+}
+html body .banner-text .set-title {
+	margin-bottom: -4px; /* pull the links slightly closer to the title */
+}
+html body .extras-container {
+	padding-left: 0; /* line the links up with the title */
 }
 
 /* P1P1 popup: stays centred on screen, dims the page, image fits inside */
@@ -142,6 +154,85 @@ html body .canvas {
 	max-width: 100%;
 	max-height: none;
 	height: auto;
+}
+
+/* Preview gallery pages (only they have the set #dropdown) */
+html body:has(> #dropdown) .banner {
+	display: none; /* big set logo: not needed */
+}
+html body:has(> #dropdown) .main-content {
+	padding-top: 92px; /* room for the set button above the cards */
+}
+html body:has(> #dropdown) .dropdown {
+	/* line up with the left edge of the card grid */
+	left: max(5%, calc((100% - 1200px) / 2));
+}
+html body .dropdown {
+	padding: 0;
+	overflow: hidden; /* hover fills the button up to its rounded corners */
+}
+html body .dropdown .set-bar {
+	margin: 0;
+	padding: 10px 17px; /* same size as before, now inside the highlight */
+	transition: background 0.15s, color 0.15s;
+}
+html body .dropdown .set-bar:hover {
+	background: rgba(255, 255, 255, 0.1); /* soft lighten instead of a grey block */
+	color: #ffffff;
+}
+html body .dropdown:not(:has(.inactive)) {
+	/* hover switches to 3 columns for other sets; with only one set it just stretched */
+	grid-template-columns: 1fr !important;
+}
+html body:has(> #dropdown) .grid-container {
+	/* centre the cards, same width as the set pages */
+	box-sizing: border-box;
+	width: min(90%, 1200px);
+	max-width: none;
+	margin: 0 auto;
+	padding: 0 0 40px;
+	gap: 8px;
+}
+html body:has(> #dropdown) .addenda-container {
+	margin: 0 auto;
+}
+
+/* All sets page: one soft white card instead of a lined table */
+html body .set-table {
+	box-sizing: border-box;
+	width: min(90%, 1000px);
+	margin: 32px auto 0;
+	padding: 4px 0;
+	background: #ffffff;
+	border-radius: 14px;
+	box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+	overflow: hidden;
+}
+html body .set-header-row {
+	align-items: center;
+	padding: 14px 0 10px;
+	font-family: 'Poppins', sans-serif;
+	font-size: 12px;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	color: #3d4148;
+}
+html body .set-row,
+html body .set-row:nth-child(2n) {
+	height: 4.2em;
+	border-top: 1px solid #eceef1;
+	background-color: transparent;
+	transition: background-color 0.15s;
+}
+html body .set-row:hover,
+html body .set-row:nth-child(2n):hover {
+	background-color: #f4f5f7;
+}
+html body .set-row img {
+	width: 44px;
+}
+html body .set-row .set-title {
+	font-size: 22px;
 }
 
 /* Draft / P1P1 / Play / I'm Feeling Lucky links */
