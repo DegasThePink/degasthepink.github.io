@@ -2253,16 +2253,6 @@
 	8 Make Your Move
 	8 Memosnatcher
 	8 Vibrant Cityscape
-	8 Palace of Astrum
-	8 Tavern Lobby
-	8 Court of Tranquility
-	8 Storage Zone
-	8 Grand Theater
-	8 Slumbering Courtyard
-	8 Malevolent Metropolis
-	8 Infested Wasteland
-	8 Heritage Hall
-	8 Dreamflux Reef
 	8 Endless Rivalry
 	8 Voidranger: Reaver
 	8 Denizens of Abundance
@@ -2315,16 +2305,6 @@
 	8 Make Your Move
 	8 Memosnatcher
 	8 Vibrant Cityscape
-	8 Palace of Astrum
-	8 Tavern Lobby
-	8 Court of Tranquility
-	8 Storage Zone
-	8 Grand Theater
-	8 Slumbering Courtyard
-	8 Malevolent Metropolis
-	8 Infested Wasteland
-	8 Heritage Hall
-	8 Dreamflux Reef
 	8 Endless Rivalry
 	8 Voidranger: Reaver
 	3 Aglaea's Wheelchair
@@ -2470,16 +2450,6 @@
 	6 Currency Wars
 	12 Vibrant Cityscape
 	2 Silver Wolf
-	12 Palace of Astrum
-	12 Tavern Lobby
-	12 Court of Tranquility
-	12 Storage Zone
-	12 Grand Theater
-	12 Slumbering Courtyard
-	12 Malevolent Metropolis
-	12 Infested Wasteland
-	12 Heritage Hall
-	12 Dreamflux Reef
 	12 Endless Rivalry
 	1 Stellaron
 	2 Jiaoqiu, Gastropolitical Harmony
@@ -2649,16 +2619,6 @@
 	15 Currency Wars
 	6 Vibrant Cityscape
 	7 Silver Wolf
-	6 Palace of Astrum
-	6 Tavern Lobby
-	6 Court of Tranquility
-	6 Storage Zone
-	6 Grand Theater
-	6 Slumbering Courtyard
-	6 Malevolent Metropolis
-	6 Infested Wasteland
-	6 Heritage Hall
-	6 Dreamflux Reef
 	6 Endless Rivalry
 	4 Stellaron
 	7 Jiaoqiu, Gastropolitical Harmony
@@ -2707,3 +2667,24 @@
 	7 Screwllum, Mechanical Aristocrat
 	6 Think Twice
 	15 Happiness Surgery
+[land(1)]
+	1 Forest
+	1 Mountain
+	1 Plains
+	1 Swamp
+	1 Forest
+	1 Island
+	1 Mountain
+	1 Swamp
+	1 Island
+	1 Plains
+	1 Palace of Astrum
+	1 Tavern Lobby
+	1 Court of Tranquility
+	1 Storage Zone
+	1 Grand Theater
+	1 Slumbering Courtyard
+	1 Malevolent Metropolis
+	1 Infested Wasteland
+	1 Heritage Hall
+	1 Dreamflux Reef
