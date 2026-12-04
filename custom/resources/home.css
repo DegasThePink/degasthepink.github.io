@@ -1,0 +1,92 @@
+/* Home page restyle. Loaded by index.html (line added in scripts/print_html_for_index.py).
+   The page's own <style> comes after this file, so rules use "html body" to take priority. */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500;600&display=swap');
+
+/* Smaller logo */
+html body .item-container .banner {
+	max-width: 340px;
+	max-height: 136px;
+	padding: 24px 0 32px;
+}
+
+/* Gradient picker (top left) */
+html body select {
+	border: 1px solid rgba(0, 0, 0, 0.15);
+	border-radius: 6px;
+	padding: 2px 6px;
+	background-color: rgba(255, 255, 255, 0.8);
+}
+
+/* Search bar */
+html body input {
+	border: 1px solid transparent;
+	border-radius: 12px;
+	background-color: #ffffff;
+	font-size: 21.6px; /* 90% of the default 24px */
+	padding-left: 16px;
+	padding-right: 16px;
+	box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+html body input:focus {
+	outline: none;
+	border-color: rgba(0, 0, 0, 0.25);
+}
+
+/* Buttons: no border jump on hover */
+html body .button-grid {
+	padding-top: 14px;
+	padding-bottom: 28px;
+}
+html body .button-grid button {
+	font-family: 'Poppins', sans-serif;
+	font-weight: 500;
+	font-size: 12.6px; /* 90% of the default 14px */
+	border: 1px solid transparent;
+	border-radius: 10px;
+}
+html body .button-grid button:hover {
+	background-color: #000000;
+	border-color: transparent;
+}
+
+/* Two panels: same soft white cards, no heavy black lines */
+html body .two-part-grid {
+	align-items: start;
+}
+html body .container,
+html body .card-container {
+	background: rgba(255, 255, 255, 0.65);
+	border: none;
+	border-radius: 14px;
+	box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+	width: 100%;
+	box-sizing: border-box;
+	padding: 4px 16px 20px;
+	align-self: start;
+}
+html body .two-part-grid p,
+html body .container p {
+	font-family: 'Poppins', sans-serif;
+	font-weight: 600;
+	font-size: 20px;
+	padding: 12px 0 10px;
+	border-bottom: 1px solid rgba(0, 0, 0, 0.12);
+}
+/* Same space above the content as below it (20px) */
+html body .card-container {
+	gap: 20px;
+}
+html body .set-group {
+	border-bottom: none;
+	margin: 0;
+}
+html body .preview-container {
+	padding: 20px 0 0;
+}
+html body .set-icon-name:empty {
+	display: none;
+}
+html body .card-container img {
+	box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
+}

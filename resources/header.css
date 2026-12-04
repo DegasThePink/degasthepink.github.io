@@ -1,3 +1,10 @@
+/* Custom copy of resources/header.css: the build copies it over the default.
+   The original rules come first; the restyle follows. Pages put their own
+   <style> after this file, so the restyle uses "html body" to take priority. */
+
+/* Font for the set bar links (must stay first in the file) */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@600&display=swap');
+
 .header {
 	background-color: #171717;
 	height: 60px;
@@ -46,4 +53,32 @@
 }
 .search-grid .sg-icon {
 	height: 24px;
+}
+
+/* ---------- Restyle ---------- */
+
+/* Rounded search bar */
+html body .search-grid input {
+	border-radius: 8px;
+}
+
+/* Set / card page bar: thinner, softer grey */
+html body .banner {
+	background-color: #d7d9de;
+	background-image: linear-gradient(to bottom, #e6e8ec, #c9ccd3);
+	border-bottom: 1px solid #b9bdc5;
+}
+html body .set-banner {
+	padding-top: 9px;
+	padding-bottom: 9px;
+}
+html body .set-banner img {
+	width: 40px;
+	padding-right: 10px;
+}
+
+/* Draft / P1P1 / Play / I'm Feeling Lucky links */
+html body .extras-container a {
+	font-family: 'Poppins', sans-serif;
+	font-size: 14.4px; /* 80% of the default 18px */
 }

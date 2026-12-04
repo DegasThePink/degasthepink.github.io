@@ -10,6 +10,7 @@ def generateHTML():
 	<head>
 		<title>MSE Set Hub</title>
 		<link rel="icon" type="image/x-icon" href="./img/favicon.png">
+		<link rel="stylesheet" href="./resources/home.css">
 		<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	</head>
 	<script title="root">
