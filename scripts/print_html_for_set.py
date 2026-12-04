@@ -672,14 +672,22 @@ def generateHTML(code):
 			const canvas = document.getElementById("canvas");
 			const ctx = canvas.getContext('2d');
 
-			canvas.width = 1883;
-			canvas.height = 1573;
+			// 375x523 cards in a 5x3 grid with a 19px gap and 19px outer margin
+			canvas.width = 1989;
+			canvas.height = 1645;
+
+			// Subtle white gradient background, so the copied image isn't transparent
+			const bg = ctx.createLinearGradient(0, 0, 0, canvas.height);
+			bg.addColorStop(0, '#ffffff');
+			bg.addColorStop(1, '#e8eaee');
+			ctx.fillStyle = bg;
+			ctx.fillRect(0, 0, canvas.width, canvas.height);
 
 			for (let i = 0; i < img_list.length; i++)
 			{
 				img_list[i].onload = function() {
-					x_offset = 377 * (i % 5);
-					y_offset = 525 * Math.floor(i / 5);
+					x_offset = 19 + 394 * (i % 5);
+					y_offset = 19 + 542 * Math.floor(i / 5);
 					ctx.drawImage(img_list[i], x_offset, y_offset, 375, 523);
 				};
 			}
