@@ -301,7 +301,7 @@
 			}
 		},
 		{
-			"name": "Fluffy, The Galactic Baseballer",
+			"name": "Fluffy, the Galactic Baseballer",
 			"rarity": "common",
 			"mana_cost": "{2}",
 			"type": "Legendary Creature — Raccoon Nameless",
@@ -880,7 +880,7 @@
 			}
 		},
 		{
-			"name": "Feixiao, The Merlin's Claw",
+			"name": "Feixiao, the Lacking General",
 			"rarity": "rare",
 			"mana_cost": "{4}{R}{G}",
 			"type": "Legendary Creature — Fox Incarnation Soldier",
@@ -2031,7 +2031,7 @@
 			}
 		},
 		{
-			"name": "Vision of Finality",
+			"name": "Visions of Finality",
 			"rarity": "rare",
 			"mana_cost": "{2}{W}{W}",
 			"type": "Enchantment",
@@ -2128,7 +2128,7 @@
 	2 Horizon of Existence
 	2 Evernight
 	2 Topaz of Debt Retrieval
-	2 Feixiao, The Merlin's Claw
+	2 Feixiao, the Lacking General
 	2 Phantylia, Lord Ravager
 	1 Phantasmoon Games
 	1 Nihilux
@@ -2157,7 +2157,7 @@
 	2 Great Heliobus
 	2 Flame Reaver
 	2 Abundant Ebon Deer
-	2 Vision of Finality
+	2 Visions of Finality
 	2 Screwllum, Mechanical Aristocrat
 [uncommon(3)]
 	4 March 7th of the Astral Express
@@ -2227,7 +2227,7 @@
 	8 Iron Cavalry
 	8 You Suck, Bro
 	8 Fight With Me
-	8 Fluffy, The Galactic Baseballer
+	8 Fluffy, the Galactic Baseballer
 	8 Time to Twirl
 	8 Charmony Dove
 	8 Exploration Begins
@@ -2288,7 +2288,7 @@
 	8 Iron Cavalry
 	8 You Suck, Bro
 	8 Fight With Me
-	8 Fluffy, The Galactic Baseballer
+	8 Fluffy, the Galactic Baseballer
 	8 Time to Twirl
 	8 Charmony Dove
 	8 Exploration Begins
@@ -2379,7 +2379,7 @@
 	1 Kafka, Stellaron Hunter
 	6 Trailblazer of the Astral Express
 	2 As I've Written
-	12 Fluffy, The Galactic Baseballer
+	12 Fluffy, the Galactic Baseballer
 	6 Path of the Hunt
 	6 Path of Elation
 	6 Path of Abundance
@@ -2432,7 +2432,7 @@
 	12 Ternary Assimilation Unit
 	2 Evernight
 	2 Topaz of Debt Retrieval
-	2 Feixiao, The Merlin's Claw
+	2 Feixiao, the Lacking General
 	2 Phantylia, Lord Ravager
 	1 Phantasmoon Games
 	1 Nihilux
@@ -2522,7 +2522,7 @@
 	2 Flame Reaver
 	2 Abundant Ebon Deer
 	6 Something Unto Death
-	2 Vision of Finality
+	2 Visions of Finality
 	6 Swordplay Training
 	2 Screwllum, Mechanical Aristocrat
 	12 Think Twice
@@ -2558,7 +2558,7 @@
 	4 Kafka, Stellaron Hunter
 	15 Trailblazer of the Astral Express
 	7 As I've Written
-	6 Fluffy, The Galactic Baseballer
+	6 Fluffy, the Galactic Baseballer
 	15 Path of the Hunt
 	15 Path of Elation
 	15 Path of Abundance
@@ -2611,7 +2611,7 @@
 	6 Ternary Assimilation Unit
 	7 Evernight
 	7 Topaz of Debt Retrieval
-	7 Feixiao, The Merlin's Claw
+	7 Feixiao, the Lacking General
 	7 Phantylia, Lord Ravager
 	4 Phantasmoon Games
 	4 Nihilux
@@ -2701,7 +2701,7 @@
 	7 Flame Reaver
 	7 Abundant Ebon Deer
 	15 Something Unto Death
-	7 Vision of Finality
+	7 Visions of Finality
 	15 Swordplay Training
 	7 Screwllum, Mechanical Aristocrat
 	6 Think Twice

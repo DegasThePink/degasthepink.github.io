@@ -11,7 +11,7 @@
 	<cards>
 		<card>
 			<name>Herta Puppet</name>
-			<text>When Herta Puppet enters, surveil X, where X is the number of creatures you control named Herta Puppet or The Herta.
+			<text>When this creature enters, surveil X, where X is the number of creatures you control named Herta Puppet or The Herta.
 A deck can have any number of cards named Herta Puppet.</text>
 			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/0.png" num="36">HSR</set>
 			<prop>
@@ -119,7 +119,7 @@ As long as your life total is less than half your starting life total, Blade has
 		</card>
 		<card>
 			<name>Sunday of the Astral Express</name>
-			<text>At the beginning of your postcombat main phase, if you lost and gained life this turn, proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)
+			<text>At the beginning of your second main phase, if you lost and gained life this turn, proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)
 Pay 3 life: Put a lifelink counter on target creature you control.</text>
 			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/6.png" num="154">HSR</set>
 			<prop>
@@ -256,8 +256,7 @@ Nameless creatures you control can&apos;t be blocked. [8/8]</text>
 		</card>
 		<card>
 			<name>You Suck, Bro</name>
-			<text>Target creature gets -1/-1 until end
-of turn.
+			<text>Target creature gets -1/-1 until end of turn.
 Draw a card.</text>
 			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/14.png" num="70">HSR</set>
 			<prop>
@@ -530,9 +529,9 @@ Whenever Kafka deals combat damage to a player, put two bleed counters on that p
 			<tablerow>1</tablerow>
 		</card>
 		<card>
-			<name>Fluffy, The Galactic Baseballer</name>
+			<name>Fluffy, the Galactic Baseballer</name>
 			<text>{1}, {T}: Add one mana of any color.
-Grandeur — Discard another card named Fluffy, The Galactic Baseballer: Move a counter from target creature you control onto another target creature you control. Activate only as a sorcery.</text>
+Grandeur — Discard another card named Fluffy, the Galactic Baseballer: Move a counter from target creature you control onto another target creature you control. Activate only as a sorcery.</text>
 			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/30.png" num="2">HSR</set>
 			<prop>
 				<layout>normal</layout>
@@ -1137,7 +1136,7 @@ When Sparxie enters, you may have each player discard their hand, then draw that
 		</card>
 		<card>
 			<name>Spirit Whisper</name>
-			<text>Gain control of target creature until end of turn. Untap it, it gains haste until end of turn. At the beginning of the next upkeep, that creature deals 1 damage to each other creature its owner controls.</text>
+			<text>Gain control of target creature until end of turn. Untap that creature. It gains haste until end of turn. At the beginning of the next upkeep, that creature deals 1 damage to each other creature its owner controls.</text>
 			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/62.png" num="88">HSR</set>
 			<prop>
 				<layout>normal</layout>
@@ -1646,7 +1645,7 @@ Sacrifice a Memosprite: Put a +1/+1 counter on target creature you control. Draw
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>Feixiao, The Merlin&apos;s Claw</name>
+			<name>Feixiao, the Lacking General</name>
 			<text>Double strike, trample
 Whenever Feixiao deals combat damage to a player, put a +1/+1 counter on Feixiao.</text>
 			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/90.png" num="133">HSR</set>
@@ -1830,8 +1829,7 @@ Whenever you cast a noncreature spell, Jing Yuan deals 2 damage divided as you c
 		</card>
 		<card>
 			<name>Awake From a Winter Dream</name>
-			<text>Choose a kind of counter. Remove
-all counters of that kind from permanents you control, then untap each creature you control.</text>
+			<text>Choose a kind of counter. Remove all counters of that kind from permanents you control, then untap each creature you control.</text>
 			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/100.png" num="9">HSR</set>
 			<prop>
 				<layout>normal</layout>
@@ -2521,7 +2519,7 @@ At the beginning of your end step, transform Silver Wolf LV.999.
 		<card>
 			<name>Palace of Astrum</name>
 			<text>This land enters tapped.
-{T}: Add {R} or {G}</text>
+{T}: Add {R} or {G}.</text>
 			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/140.png" num="172">HSR</set>
 			<prop>
 				<layout>normal</layout>
@@ -2537,7 +2535,7 @@ At the beginning of your end step, transform Silver Wolf LV.999.
 		<card>
 			<name>Tavern Lobby</name>
 			<text>This land enters tapped.
-{T}: Add {B} or {R}</text>
+{T}: Add {B} or {R}.</text>
 			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/141.png" num="178">HSR</set>
 			<prop>
 				<layout>normal</layout>
@@ -2553,7 +2551,7 @@ At the beginning of your end step, transform Silver Wolf LV.999.
 		<card>
 			<name>Court of Tranquility</name>
 			<text>This land enters tapped.
-{T}: Add {G} or {W}</text>
+{T}: Add {G} or {W}.</text>
 			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/142.png" num="164">HSR</set>
 			<prop>
 				<layout>normal</layout>
@@ -2569,7 +2567,7 @@ At the beginning of your end step, transform Silver Wolf LV.999.
 		<card>
 			<name>Storage Zone</name>
 			<text>This land enters tapped.
-{T}: Add {U} or {R}</text>
+{T}: Add {U} or {R}.</text>
 			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/143.png" num="177">HSR</set>
 			<prop>
 				<layout>normal</layout>
@@ -2585,7 +2583,7 @@ At the beginning of your end step, transform Silver Wolf LV.999.
 		<card>
 			<name>Grand Theater</name>
 			<text>This land enters tapped.
-{T}: Add {W} or {B}</text>
+{T}: Add {W} or {B}.</text>
 			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/144.png" num="166">HSR</set>
 			<prop>
 				<layout>normal</layout>
@@ -2601,7 +2599,7 @@ At the beginning of your end step, transform Silver Wolf LV.999.
 		<card>
 			<name>Slumbering Courtyard</name>
 			<text>This land enters tapped.
-{T}: Add {G} or {U}</text>
+{T}: Add {G} or {U}.</text>
 			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/145.png" num="176">HSR</set>
 			<prop>
 				<layout>normal</layout>
@@ -2617,7 +2615,7 @@ At the beginning of your end step, transform Silver Wolf LV.999.
 		<card>
 			<name>Malevolent Metropolis</name>
 			<text>This land enters tapped.
-{T}: Add {R} or {W}</text>
+{T}: Add {R} or {W}.</text>
 			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/146.png" num="171">HSR</set>
 			<prop>
 				<layout>normal</layout>
@@ -2633,7 +2631,7 @@ At the beginning of your end step, transform Silver Wolf LV.999.
 		<card>
 			<name>Infested Wasteland</name>
 			<text>This land enters tapped.
-{T}: Add {B} or {G}</text>
+{T}: Add {B} or {G}.</text>
 			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/147.png" num="169">HSR</set>
 			<prop>
 				<layout>normal</layout>
@@ -2649,7 +2647,7 @@ At the beginning of your end step, transform Silver Wolf LV.999.
 		<card>
 			<name>Heritage Hall</name>
 			<text>This land enters tapped.
-{T}: Add {W} or {U}</text>
+{T}: Add {W} or {U}.</text>
 			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/148.png" num="167">HSR</set>
 			<prop>
 				<layout>normal</layout>
@@ -2665,7 +2663,7 @@ At the beginning of your end step, transform Silver Wolf LV.999.
 		<card>
 			<name>Dreamflux Reef</name>
 			<text>This land enters tapped.
-{T}: Add {U} or {B}</text>
+{T}: Add {U} or {B}.</text>
 			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/149.png" num="165">HSR</set>
 			<prop>
 				<layout>normal</layout>
@@ -2732,8 +2730,8 @@ Sacrifice a Food: Put a +1/+1 counter on target creature you control. It gains t
 		<card>
 			<name>The Xianzhou Luofu</name>
 			<text>This land enters tapped.
-{T}: Add {G}
-Station (Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery.)
+{T}: Add {G}.
+Station (Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery. It&apos;s an artifact creature at 4+.)
 [level 4+] Flying [2/3]</text>
 			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/153.png" num="121">HSR</set>
 			<prop>
@@ -3142,7 +3140,7 @@ When this creature enters, you may move a counter from target creature onto anot
 		<card>
 			<name>Malefic Ape</name>
 			<text>Defender
-Whenever Malefic Ape blocks, it loses defender and gains trample.</text>
+Whenever this creature blocks, it loses defender and gains trample.</text>
 			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/178.png" num="111">HSR</set>
 			<prop>
 				<layout>normal</layout>
@@ -3579,7 +3577,7 @@ Creatures you control with first strike have double strike.</text>
 		<card>
 			<name>Flame Reaver</name>
 			<text>Flash
-Whenever a creature an opponent controls dies, if Flame Reaver is on the battlefield, put a +1/+1 counter on it and surveil X, where X is that creature&apos;s power.</text>
+Whenever a creature an opponent controls dies, if this creature is on the battlefield, put a +1/+1 counter on it and surveil X, where X is that creature&apos;s power.</text>
 			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/204.png" num="53">HSR</set>
 			<prop>
 				<layout>normal</layout>
@@ -3631,7 +3629,7 @@ If a creature card an opponent owns would be put into a graveyard from anywhere,
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>Vision of Finality</name>
+			<name>Visions of Finality</name>
 			<text>At the beginning of your upkeep, if you control no creatures, exile this enchantment. If you do, exile all creatures.</text>
 			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/207.png" num="26">HSR</set>
 			<prop>

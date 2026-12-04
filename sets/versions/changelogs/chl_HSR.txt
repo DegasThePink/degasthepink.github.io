@@ -1,4 +1,131 @@
-﻿VERSION 6 CHANGELOG
+﻿VERSION 7 CHANGELOG
+====================
+
+Fluffy, the Galactic Baseballer added.
+Feixiao, the Lacking General added.
+Visions of Finality added.
+
+Fluffy, The Galactic Baseballer removed.
+Feixiao, The Merlin's Claw removed.
+Vision of Finality removed.
+
+Herta Puppet
+rules_text: When Herta Puppet enters, surveil X, where X is the number of creatures you control named Herta Puppet or The Herta.
+A deck can have any number of cards named Herta Puppet. => When this creature enters, surveil X, where X is the number of creatures you control named Herta Puppet or The Herta.
+A deck can have any number of cards named Herta Puppet.
+
+Sunday of the Astral Express
+rules_text: At the beginning of your postcombat main phase, if you lost and gained life this turn, proliferate. [i](Choose any number of permanents and/or players, then give each another counter of each kind already there.)[/i]
+Pay 3 life: Put a lifelink counter on target creature you control. => At the beginning of your second main phase, if you lost and gained life this turn, proliferate. [i](Choose any number of permanents and/or players, then give each another counter of each kind already there.)[/i]
+Pay 3 life: Put a lifelink counter on target creature you control.
+
+You Suck, Bro
+rules_text: Target creature gets -1/-1 until end
+of turn.
+Draw a card. => Target creature gets -1/-1 until end of turn.
+Draw a card.
+
+Spirit Whisper
+rules_text: Gain control of target creature until end of turn. Untap it, it gains haste until end of turn. At the beginning of the next upkeep, that creature deals 1 damage to each other creature its owner controls. => Gain control of target creature until end of turn. Untap that creature. It gains haste until end of turn. At the beginning of the next upkeep, that creature deals 1 damage to each other creature its owner controls.
+
+Romantic Rendezvous
+flavor_text: [i]You and the girl witness the meteor shower in the fantastical dream together.You've never felt so happy in the material world.[/i] => [i]You and the girl witness the meteor shower in the fantastical dream together. You've never felt so happy in the material world.[/i]
+
+Negotiation Starts
+flavor_text: [i]“You are truly despicable.You have my respect.”
+—Skott[/i] => [i]“You are truly despicable. You have my respect.”
+—Skott[/i]
+
+Awake From a Winter Dream
+rules_text: Choose a kind of counter. Remove
+all counters of that kind from permanents you control, then untap each creature you control. => Choose a kind of counter. Remove all counters of that kind from permanents you control, then untap each creature you control.
+
+Palace of Astrum
+rules_text: This land enters tapped.
+{T}: Add {R} or {G} => This land enters tapped.
+{T}: Add {R} or {G}.
+
+Tavern Lobby
+rules_text: This land enters tapped.
+{T}: Add {B} or {R} => This land enters tapped.
+{T}: Add {B} or {R}.
+
+Court of Tranquility
+rules_text: This land enters tapped.
+{T}: Add {G} or {W} => This land enters tapped.
+{T}: Add {G} or {W}.
+
+Storage Zone
+rules_text: This land enters tapped.
+{T}: Add {U} or {R} => This land enters tapped.
+{T}: Add {U} or {R}.
+
+Grand Theater
+rules_text: This land enters tapped.
+{T}: Add {W} or {B} => This land enters tapped.
+{T}: Add {W} or {B}.
+
+Slumbering Courtyard
+rules_text: This land enters tapped.
+{T}: Add {G} or {U} => This land enters tapped.
+{T}: Add {G} or {U}.
+
+Malevolent Metropolis
+rules_text: This land enters tapped.
+{T}: Add {R} or {W} => This land enters tapped.
+{T}: Add {R} or {W}.
+
+Infested Wasteland
+rules_text: This land enters tapped.
+{T}: Add {B} or {G} => This land enters tapped.
+{T}: Add {B} or {G}.
+
+Heritage Hall
+rules_text: This land enters tapped.
+{T}: Add {W} or {U} => This land enters tapped.
+{T}: Add {W} or {U}.
+
+Dreamflux Reef
+rules_text: This land enters tapped.
+{T}: Add {U} or {B} => This land enters tapped.
+{T}: Add {U} or {B}.
+flavor_text: [i]Dark Zone are like black holes within the Aether. They harbor every possibility, yet they possess an instinct to devour everything.[/i] => [i]Dark Zones are like black holes within the Aether. They harbor every possibility, yet they possess an instinct to devour everything.[/i]
+
+The Xianzhou Luofu
+rules_text: This land enters tapped.
+{T}: Add {G}
+Station [i](Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery.)[/i]
+[level 4+] Flying [2/3]
+ => This land enters tapped.
+{T}: Add {G}.
+Station [i](Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery. It's an artifact creature at 4+.)[/i]
+[level 4+] Flying [2/3]
+
+special_text: This land enters tapped.
+{T}: Add {G}
+Station [i](Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery.)[/i]
+[level 4+] Flying [2/3]
+ => This land enters tapped.
+{T}: Add {G}.
+Station [i](Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery. It's an artifact creature at 4+.)[/i]
+[level 4+] Flying [2/3]
+
+
+Malefic Ape
+rules_text: Defender
+Whenever Malefic Ape blocks, it loses defender and gains trample. => Defender
+Whenever this creature blocks, it loses defender and gains trample.
+
+Borisin Warhead
+flavor_text: [i]Defeated 700 hundred years ago, Hoolay has been held in the Shackling Prison, condemned to eternal torment.[/i] => [i]Defeated 700 years ago, Hoolay has been held in the Shackling Prison, condemned to eternal torment.[/i]
+
+Flame Reaver
+rules_text: Flash
+Whenever a creature an opponent controls dies, if Flame Reaver is on the battlefield, put a +1/+1 counter on it and surveil X, where X is that creature's power. => Flash
+Whenever a creature an opponent controls dies, if this creature is on the battlefield, put a +1/+1 counter on it and surveil X, where X is that creature's power.
+
+
+VERSION 6 CHANGELOG
 ====================
 
 Fluffy, The Galactic Baseballer added.
