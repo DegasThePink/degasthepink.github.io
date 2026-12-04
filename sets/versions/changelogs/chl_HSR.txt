@@ -1,4 +1,65 @@
-﻿VERSION 5 CHANGELOG
+﻿VERSION 6 CHANGELOG
+====================
+
+Fluffy, The Galactic Baseballer added.
+Aggressive Reading Material added.
+IPC Grunt: Field Personnel added.
+Thundercoil added.
+Copy added.
+Anti-Destruction Alliance added.
+Remains of Voracity added.
+Giant Growth added.
+Pearl of Appraisal added.
+Indelible Promise added.
+Borisin Warhead added.
+Shadow Guard added.
+This World Does Not Welcome You added.
+Return to Darkness added.
+Judgment of the Fallen added.
+See You Tomorrow added.
+Fluffy Across the Blue added.
+Analyzing Potential Futures added.
+Great Heliobus added.
+Flame Reaver added.
+Abundant Ebon Deer added.
+Something Unto Death added.
+Vision of Finality added.
+Swordplay Training added.
+Screwllum, Mechanical Aristocrat added.
+Plant added.
+Think Twice added.
+Happiness Surgery added.
+Horror added.
+
+The Galactic Baseballer removed.
+
+Phainon
+type: Legendary Creature — Demigod => Legendary Creature — Demigod Warrior
+
+Evernight
+
+Phantasmoon Games
+rules_text: Whenever you discard one or more cards, put a plan counter on this enchantment and draw a card.
+When the seventh plan counter is put on this enchantment, sacrifice it. When you do, choose one —
+• Search your library for a permanent card, put it onto the battlefield, then shuffle.
+• Put target permanent card from a graveyard onto the battlefield under your control. => Whenever you discard one or more cards, put a plan counter on this enchantment and draw a card.
+When the seventh plan counter is put on this enchantment, sacrifice it. When you do, choose one —
+• Search your library for a card, exile it, then shuffle. You may play it until the end of your next turn without paying its mana cost.
+• Put target permanent card from a graveyard onto the battlefield under your control.
+
+Pitch-Dark Hook the Great
+rules_text: Trample, haste
+When Pitch-Dark Hook the Great enters, destroy up to one target artifact. => Haste
+When Pitch-Dark Hook the Great enters, destroy up to one target artifact.
+
+Aglaea's Wheelchair
+cost:  => {2}
+
+Food Stall Owner
+flavor_text: [i]Be sure to participate in the Xianzhou Luofu Competitive Eater Championship.[/i] => [i]“Be sure to participate in the Xianzhou Luofu Competitive Eater Championship.”[/i]
+
+
+VERSION 5 CHANGELOG
 ====================
 
 Exploration Begins added.
