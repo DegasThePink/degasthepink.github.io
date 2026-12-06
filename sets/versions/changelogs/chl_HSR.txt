@@ -1,4 +1,26 @@
-﻿VERSION 13 CHANGELOG
+﻿VERSION 14 CHANGELOG
+====================
+
+Thoughtful Bellboy added.
+
+Thoughful Bellboy removed.
+
+Sableclaw Wolftrooper
+rules_text: Trample
+When this creature deals combat damage to a player, that player gets two bleed counters. [i](At the beginning of your upkeep, if you have any bleed counters, remove a bleed counter and lose 1 life.)[/i] => Trample
+Whenever this creature deals combat damage to a player, that player gets two bleed counters. [i](At the beginning of your upkeep, if you have any bleed counters, remove a bleed counter and lose 1 life.)[/i]
+
+Shadow Guard
+rules_text: As long as an opponent has three or more counters, this creature gets +2/+2 and hexproof. => As long as an opponent has three or more counters, this creature gets +2/+2 and has hexproof.
+
+@SparxiConOfficial
+pt: 1/3 => 1/2
+
+God-Devourer Offspring
+pt: 1/2 => 1/3
+
+
+VERSION 13 CHANGELOG
 ====================
 
 Cloud Knights added.

@@ -1938,7 +1938,7 @@
             "number": 113,
             "color_identity": "R",
             "cost": "{3}{R}",
-            "rules_text": "Trample\nWhen this creature deals combat damage to a player, that player gets two bleed counters. [i](At the beginning of your upkeep, if you have any bleed counters, remove a bleed counter and lose 1 life.)[/i]",
+            "rules_text": "Trample\nWhenever this creature deals combat damage to a player, that player gets two bleed counters. [i](At the beginning of your upkeep, if you have any bleed counters, remove a bleed counter and lose 1 life.)[/i]",
             "flavor_text": "[i][/i]",
             "pt": "4/4",
             "special_text": "",
@@ -4041,7 +4041,7 @@
             "number": 146,
             "color_identity": "G",
             "cost": "{2}{G}",
-            "rules_text": "As long as an opponent has three or more counters, this creature gets +2/+2 and hexproof.",
+            "rules_text": "As long as an opponent has three or more counters, this creature gets +2/+2 and has hexproof.",
             "flavor_text": "[i]The moment he shows his true abilities is usually the moment for his enemies to face death.[/i]",
             "pt": "3/3",
             "special_text": "",
@@ -4988,7 +4988,7 @@
             "cost": "{1}{R}",
             "rules_text": "Flying, haste\nWhenever you discard a card, this creature gets +2/+0 until end of turn.",
             "flavor_text": "[i]\u201cYou'll have to see how adorable Lady Sparxie looks when she makes her entrance!\u201d[/i]",
-            "pt": "1/3",
+            "pt": "1/2",
             "special_text": "",
             "shape": "normal",
             "set": "HSR",
@@ -5009,7 +5009,7 @@
             "cost": "{1}{B}",
             "rules_text": "Discard a card: Put a +1/+1 counter on this creature.",
             "flavor_text": "[i]A monstrous legion created from Asat Pramad's split \u201cVoracity\u201d power.[/i]",
-            "pt": "1/2",
+            "pt": "1/3",
             "special_text": "",
             "shape": "normal",
             "set": "HSR",
@@ -5021,7 +5021,7 @@
             "notes": ""
         },
         {
-            "card_name": "Thoughful Bellboy",
+            "card_name": "Thoughtful Bellboy",
             "color": "W",
             "rarity": "uncommon",
             "type": "Creature \u2014 Illusion Citizen",
@@ -5126,5 +5126,5 @@
             "notes": ""
         }
     ],
-    "version": 13
+    "version": 14
 }

@@ -1743,7 +1743,7 @@ At the beginning of combat on your turn, creatures you control gain first strike
 		<card>
 			<name>Sableclaw Wolftrooper</name>
 			<text>Trample
-When this creature deals combat damage to a player, that player gets two bleed counters. (At the beginning of your upkeep, if you have any bleed counters, remove a bleed counter and lose 1 life.)</text>
+Whenever this creature deals combat damage to a player, that player gets two bleed counters. (At the beginning of your upkeep, if you have any bleed counters, remove a bleed counter and lose 1 life.)</text>
 			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/95.png" num="113">HSR</set>
 			<prop>
 				<layout>normal</layout>
@@ -3454,7 +3454,7 @@ This creature gets +1/+0 for each counter your opponents have.</text>
 		</card>
 		<card>
 			<name>Shadow Guard</name>
-			<text>As long as an opponent has three or more counters, this creature gets +2/+2 and hexproof.</text>
+			<text>As long as an opponent has three or more counters, this creature gets +2/+2 and has hexproof.</text>
 			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/196.png" num="146">HSR</set>
 			<prop>
 				<layout>normal</layout>
@@ -4239,7 +4239,7 @@ Whenever you discard a card, this creature gets +2/+0 until end of turn.</text>
 				<cmc>2</cmc>
 				<colors>R</colors>
 				<coloridentity>R</coloridentity>
-				<pt>1/3</pt>
+				<pt>1/2</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
@@ -4256,12 +4256,12 @@ Whenever you discard a card, this creature gets +2/+0 until end of turn.</text>
 				<cmc>2</cmc>
 				<colors>B</colors>
 				<coloridentity>B</coloridentity>
-				<pt>1/2</pt>
+				<pt>1/3</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>Thoughful Bellboy</name>
+			<name>Thoughtful Bellboy</name>
 			<text>When this creature enters, create a Food token.
 Whenever you gain life, put a +1/+1 counter on target creature. This ability triggers only once each turn.</text>
 			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/243.png" num="31">HSR</set>

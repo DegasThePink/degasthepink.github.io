@@ -2401,7 +2401,7 @@
 			}
 		},
 		{
-			"name": "Thoughful Bellboy",
+			"name": "Thoughtful Bellboy",
 			"rarity": "uncommon",
 			"mana_cost": "{2}{W}",
 			"type": "Creature — Illusion Citizen",
@@ -2595,7 +2595,7 @@
 	4 The Long-Suffering Conductor
 	4 @SparxiConOfficial
 	4 God-Devourer Offspring
-	4 Thoughful Bellboy
+	4 Thoughtful Bellboy
 	4 Daydream
 	4 Cloud Knight Apprentice
 	4 Fashion Street Performer
@@ -2915,7 +2915,7 @@
 	6 The Long-Suffering Conductor
 	6 @SparxiConOfficial
 	6 God-Devourer Offspring
-	6 Thoughful Bellboy
+	6 Thoughtful Bellboy
 	6 Daydream
 	6 Cloud Knight Apprentice
 	6 Fashion Street Performer
@@ -3117,7 +3117,7 @@
 	15 The Long-Suffering Conductor
 	15 @SparxiConOfficial
 	15 God-Devourer Offspring
-	15 Thoughful Bellboy
+	15 Thoughtful Bellboy
 	15 Daydream
 	15 Cloud Knight Apprentice
 	15 Fashion Street Performer
