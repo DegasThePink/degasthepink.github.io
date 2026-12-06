@@ -1,4 +1,91 @@
-﻿VERSION 9 CHANGELOG
+﻿VERSION 10 CHANGELOG
+====================
+
+Arbiter of the Lost Abyss added.
+Where My Journey Ends added.
+Gallagher, Memory of Penacony added.
+Honor the Fallen added.
+Dream Bubble added.
+Sky-Faring Helm Master added.
+Star Rail added.
+Wrath of the Lightning Lord added.
+Furbo Journalist added.
+Dreamchaser added.
+Roll Credits? added.
+Cloud Knight added.
+Illumination Dragonfish added.
+
+
+March 7th of the Astral Express
+flavor_text: [i]“I came up with my name myself, but some people just call me March...”[/i] => [i]“I came up with my name myself, but some people just call me March.”[/i]
+
+The Astral Express
+rules_text: Whenever a creature stations The Astral Express, that creature becomes a Nameless in addition to its other types.
+Station [i](Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery.)[/i]
+[level 12+] Flying
+Nameless creatures you control can't be blocked. [8/8]
+ => Whenever a creature stations The Astral Express, that creature becomes a Nameless in addition to its other types.
+Station [i](Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery. It's an artifact creature at 12+.)[/i]
+[level 12+] Flying
+Nameless creatures you control can't be blocked. [8/8]
+
+special_text: Whenever a creature stations The Astral Express, that creature becomes a Nameless in addition to its other types.
+Station [i](Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery.)[/i]
+[level 12+] Flying
+Nameless creatures you control can't be blocked. [8/8]
+ => Whenever a creature stations The Astral Express, that creature becomes a Nameless in addition to its other types.
+Station [i](Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery. It's an artifact creature at 12+.)[/i]
+[level 12+] Flying
+Nameless creatures you control can't be blocked. [8/8]
+
+
+Amphoreus
+
+Herta Space Station
+rules_text: Whenever you draw a card, put a charge counter on this Spacecraft.
+Station [i](Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery.)[/i]
+[level 8+] Flying, vigilance
+Whenever you trailblaze, draw a card. [i](You trailblaze the first time an opponent loses life during each combat on your turn.)[/i] [4/4]
+ => Whenever you draw a card, put a charge counter on this Spacecraft.
+Station [i](Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery. It's an artifact creature at 8+.)[/i]
+[level 8+] Flying, vigilance
+Whenever you trailblaze, draw a card. [i](You trailblaze the first time an opponent loses life during each combat on your turn.)[/i] [4/4]
+
+special_text: Whenever you draw a card, put a charge counter on this Spacecraft.
+Station [i](Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery.)[/i]
+[level 8+] Flying, vigilance
+Whenever you trailblaze, draw a card. [i](You trailblaze the first time an opponent loses life during each combat on your turn.)[/i] [4/4]
+ => Whenever you draw a card, put a charge counter on this Spacecraft.
+Station [i](Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery. It's an artifact creature at 8+.)[/i]
+[level 8+] Flying, vigilance
+Whenever you trailblaze, draw a card. [i](You trailblaze the first time an opponent loses life during each combat on your turn.)[/i] [4/4]
+
+
+Seele, Butterfly of Tempest
+rules_text: Haste
+Whenever a blocking creature dealt combat damage by Seele this turn dies, if Seele is on the battlefield, untap her. After this phase, there is an additional combat phase. => Haste
+Whenever a blocking creature dealt combat damage by Seele this turn dies, if Seele is on the battlefield, untap Seele. After this phase, there is an additional combat phase.
+
+Remnants of Comedy
+cost: {2}{B} => {3}{B}
+
+Zandar One Kuwabara
+rules_text: Flying
+At the beginning of each upkeep, mill a card. If its mana value is greater than or equal to Zandar's power, put a +1/+1 counter on Zandar.
+As long as Zandar has seven or more +1/+1 counters on him, he has protection from creatures. => Flying
+At the beginning of each upkeep, mill a card. If its mana value is greater than or equal to Zandar's power, put a +1/+1 counter on Zandar.
+As long as Zandar has seven or more +1/+1 counters on Zandar, he has protection from creatures.
+
+Abundant Ebon Deer
+rules_text: Creature tokens you control get +2/+2.
+At the beginning of each upkeep, create a 1/1 green Plant token. => Creature tokens you control get +2/+2.
+At the beginning of each upkeep, create a 1/1 green Plant creature token.
+
+Something Unto Death
+type: Creature — Dragon => Creature — Dragon Illusion
+
+
+VERSION 9 CHANGELOG
 ====================
 
 
