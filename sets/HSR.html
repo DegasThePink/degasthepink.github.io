@@ -271,7 +271,7 @@
 	.overlay-header {
 		display: grid;
 		height: 7%;
-		grid-template-columns: 2fr 18fr 1fr 1fr;
+		grid-template-columns: 3fr 18fr 1fr 1fr 1fr;
 		gap: 10px;
 		padding: 1%;
 		justify-self: center;
@@ -382,11 +382,15 @@
 		<div class="overlay-header">
 			<div></div> <!-- empty div for spacing -->
 			<div class="overlay-title">Pack 1, Pick 1</div>
+			<button class="reset-btn" onclick="resetP1P1()" title="Reset draft"></button>
 			<button class="copy-btn" onclick="copyP1P1()"></button>
 			<button class="close-btn" onclick="closeP1P1()"></button>
 		</div>
 		<div class="canvas-container">
-			<canvas id="canvas" class="canvas"></canvas>
+			<div class="p1p1-pack">
+				<canvas id="canvas" class="canvas"></canvas>
+				<div class="p1p1-layer" id="p1p1-layer"></div> <!-- one clickable card per canvas card -->
+			</div>
 		</div>
 	</div>
 
@@ -776,21 +780,50 @@
 			bg.addColorStop(1, '#e8eaee');
 			ctx.fillStyle = bg;
 			ctx.fillRect(0, 0, canvas.width, canvas.height);
+			// (cards are shown by the layer below and drawn on the canvas only when copying)
 
-			for (let i = 0; i < img_list.length; i++)
-			{
-				img_list[i].onload = function() {
-					x_offset = 19 + 394 * (i % 5);
-					y_offset = 19 + 542 * Math.floor(i / 5);
-					ctx.drawImage(img_list[i], x_offset, y_offset, 375, 523);
-				};
-			}
+			// Card layer: one real image per card over the canvas, same positions
+			// (percentages of the 1989x1645 canvas), with the site's flip button on DFCs
+			const layer = document.getElementById("p1p1-layer");
+			layer.innerHTML = "";
+			used_cards.forEach((c, i) => {
+				const box = document.createElement("div");
+				box.className = "img-container p1p1-card";
+				box.style.left = (19 + 394 * (i % 5)) / 19.89 + "%";
+				box.style.top = (19 + 542 * Math.floor(i / 5)) / 16.45 + "%";
+
+				const img = document.createElement("img");
+				img.id = "p1p1-card-" + i;
+				img.src = c.url;
+				box.appendChild(img);
+
+				if (c.url.includes("_front"))
+				{
+					const flip = document.createElement("button");
+					flip.className = "btn";
+					flip.onclick = () => imgFlip(img.id);
+					box.appendChild(flip);
+				}
+
+				layer.appendChild(box);
+			});
 
 			document.getElementById("p1p1").style.display = "block";
 		}
 
 		async function copyP1P1() {
 			const canvas = document.getElementById("canvas");
+
+			// redraw from the card layer, so flipped cards are copied as shown
+			const ctx = canvas.getContext('2d');
+			const bg = ctx.createLinearGradient(0, 0, 0, canvas.height);
+			bg.addColorStop(0, '#ffffff');
+			bg.addColorStop(1, '#e8eaee');
+			ctx.fillStyle = bg;
+			ctx.fillRect(0, 0, canvas.width, canvas.height);
+			document.querySelectorAll("#p1p1-layer img").forEach((img, i) => {
+				ctx.drawImage(img, 19 + 394 * (i % 5), 19 + 542 * Math.floor(i / 5), 375, 523);
+			});
 
 			canvas.toBlob(async (blob) => {
 				if (!blob) {
@@ -805,6 +838,12 @@
 					console.error('Failed to copy canvas image:', err);
 				}
 			}, 'image/png');
+		}
+
+		// new pack, back to the first pick
+		function resetP1P1() {
+			document.querySelector("#p1p1 .overlay-title").textContent = "Pack 1, Pick 1";
+			packOnePickOne();
 		}
 
 		function closeP1P1() {
