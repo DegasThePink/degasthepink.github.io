@@ -477,8 +477,8 @@
 			"type": "Legendary Creature — Demigod Warrior",
 			"collector_number": "20",
 			"back": {
-				"name": "",
-				"type": "",
+				"name": "Khaslana, Beginning of the End",
+				"type": "Legendary Creature — Demigod Incarnation",
 				"image_uris": {
 					"en": "https://degasthepink.github.io/sets/HSR-files/img/47_back.png"
 				}
@@ -494,8 +494,8 @@
 			"type": "Legendary Creature — Illusion Priestess",
 			"collector_number": "111",
 			"back": {
-				"name": "",
-				"type": "",
+				"name": "Cyrene, Heart of Amphoreus",
+				"type": "Legendary Creature — Demigod Incarnation",
 				"image_uris": {
 					"en": "https://degasthepink.github.io/sets/HSR-files/img/49_back.png"
 				}
@@ -581,8 +581,8 @@
 			"type": "Legendary Creature — Human Ranger",
 			"collector_number": "30",
 			"back": {
-				"name": "",
-				"type": "",
+				"name": "Acheron, Guardian of Nihility",
+				"type": "Legendary Creature — Human Incarnation Ranger",
 				"image_uris": {
 					"en": "https://degasthepink.github.io/sets/HSR-files/img/58_back.png"
 				}
@@ -638,8 +638,8 @@
 			"type": "Legendary Creature — Human Rogue",
 			"collector_number": "85",
 			"back": {
-				"name": "",
-				"type": "",
+				"name": "SAM, Stellaron Hunter",
+				"type": "Legendary Artifact Creature — Human Rogue",
 				"image_uris": {
 					"en": "https://degasthepink.github.io/sets/HSR-files/img/64_back.png"
 				}
@@ -655,8 +655,8 @@
 			"type": "Legendary Creature — Demigod",
 			"collector_number": "56",
 			"back": {
-				"name": "",
-				"type": "",
+				"name": "Pollux, Netherwing Husk",
+				"type": "Legendary Creature — Dragon Demigod",
 				"image_uris": {
 					"en": "https://degasthepink.github.io/sets/HSR-files/img/66_back.png"
 				}
@@ -772,8 +772,8 @@
 			"type": "Legendary Creature — Human Artificer",
 			"collector_number": "12",
 			"back": {
-				"name": "",
-				"type": "",
+				"name": "Clara and Mr. Svarog",
+				"type": "Legendary Artifact Creature — Human Robot",
 				"image_uris": {
 					"en": "https://degasthepink.github.io/sets/HSR-files/img/78_back.png"
 				}
@@ -859,8 +859,8 @@
 			"type": "Legendary Creature — Demigod",
 			"collector_number": "36",
 			"back": {
-				"name": "",
-				"type": "",
+				"name": "March 7th and Evernight",
+				"type": "Legendary Creature — Demigod Incarnation Nameless",
 				"image_uris": {
 					"en": "https://degasthepink.github.io/sets/HSR-files/img/87_back.png"
 				}
@@ -916,8 +916,8 @@
 			"type": "Legendary Creature — Avatar",
 			"collector_number": "150",
 			"back": {
-				"name": "",
-				"type": "",
+				"name": "Aha, Aeon of Elation",
+				"type": "Legendary Creature — Avatar",
 				"image_uris": {
 					"en": "https://degasthepink.github.io/sets/HSR-files/img/93_back.png"
 				}
@@ -1133,8 +1133,8 @@
 			"type": "Legendary Creature — Human Incarnation Nameless",
 			"collector_number": "4",
 			"back": {
-				"name": "",
-				"type": "",
+				"name": "Trailblazer, Will of Akivili",
+				"type": "Legendary Creature — Human Avatar Nameless",
 				"image_uris": {
 					"en": "https://degasthepink.github.io/sets/HSR-files/img/115_back.png"
 				}
@@ -1360,8 +1360,8 @@
 			"type": "Legendary Creature — Human Rogue",
 			"collector_number": "70",
 			"back": {
-				"name": "",
-				"type": "",
+				"name": "Silver Wolf LV.999",
+				"type": "Legendary Creature — Human Incarnation Rogue",
 				"image_uris": {
 					"en": "https://degasthepink.github.io/sets/HSR-files/img/138_back.png"
 				}

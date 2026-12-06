@@ -76,8 +76,8 @@ def generateFile(code):
 		card_file_name = (str(card['number']) + '_' + card_name) if ('position' not in card) else card['position']
 		if 'double' in card['shape']:
 			draft_string += '''		"back": {
-				"name": "",
-				"type": "",
+				"name": "''' + card.get('card_name2', '').replace('\n', '').replace('\r', '').strip() + '''",
+				"type": "''' + card.get('type2', '') + '''",
 				"image_uris": {
 					"en": "''' + utils.get_picurl(set_data, card, True) + '''"
 				}
