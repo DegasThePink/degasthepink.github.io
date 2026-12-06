@@ -1,4 +1,26 @@
-﻿VERSION 12 CHANGELOG
+﻿VERSION 13 CHANGELOG
+====================
+
+Cloud Knights added.
+The Long-Suffering Conductor added.
+@SparxiConOfficial added.
+God-Devourer Offspring added.
+Thoughful Bellboy added.
+Daydream added.
+Cloud Knight Apprentice added.
+Fashion Street Performer added.
+Peppy's Gift added.
+
+Cloud Knight removed.
+
+Pom-Pom of the Astral Express
+rules_text: Whenever a permanent you control enters tapped, you may tap another untapped permanent you control. If you do, untap the entering permanent. Trailblaze. => Whenever a permanent you control enters tapped, you may tap another untapped permanent you control. If you do, untap the entering permanent.
+
+Finality Arrives
+cost: {1}{B} => {B}
+
+
+VERSION 12 CHANGELOG
 ====================
 
 Jingliu, Traitor of the Xianzhou added.
