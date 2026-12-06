@@ -1,4 +1,113 @@
-﻿VERSION 11 CHANGELOG
+﻿VERSION 12 CHANGELOG
+====================
+
+Jingliu, Traitor of the Xianzhou added.
+Finality Arrives added.
+Cerydra's Gambit added.
+Blood added.
+The Imaginary Tree added.
+
+
+Kafka, Stellaron Hunter
+rules_text: Menace
+Whenever Kafka deals combat damage to a player, put two bleed counters on that player, then each opponent loses life equal to the number of counters they have. [i](At the beginning of your upkeep, if you have any bleed counters, remove a bleed counter and lose 1 life.)[/i] => Menace
+Whenever Kafka deals combat damage to a player, that player gets two bleed counters, then each opponent loses life equal to the number of counters they have. [i](At the beginning of your upkeep, if you have any bleed counters, remove a bleed counter and lose 1 life.)[/i]
+
+Path of the Hunt
+rules_text: [i](Gain the next level as a sorcery to add its ability.)[/i]
+When this Class enters, put a trample counter on target creature you control.
+{1}{G} Level 2
+Whenever a creature you control deals combat damage to a player, put a bleed counter on that player. [i](At the beginning of your upkeep, if you have any bleed counters, remove a bleed counter and lose 1 life.)[/i]
+{2}{R} Level 3
+If a source you control would deal damage to a player who has a bleed counter, it deals double that damage instead.
+ => [i](Gain the next level as a sorcery to add its ability.)[/i]
+When this Class enters, put a trample counter on target creature you control.
+{1}{G} Level 2
+Whenever a creature you control deals combat damage to a player, that player gets a bleed counter. [i](At the beginning of your upkeep, if you have any bleed counters, remove a bleed counter and lose 1 life.)[/i]
+{2}{R} Level 3
+If a source you control would deal damage to a player who has a bleed counter, it deals double that damage instead.
+
+special_text: [i](Gain the next level as a sorcery to add its ability.)[/i]
+When this Class enters, put a trample counter on target creature you control.
+{1}{G} Level 2
+Whenever a creature you control deals combat damage to a player, put a bleed counter on that player. [i](At the beginning of your upkeep, if you have any bleed counters, remove a bleed counter and lose 1 life.)[/i]
+{2}{R} Level 3
+If a source you control would deal damage to a player who has a bleed counter, it deals double that damage instead.
+ => [i](Gain the next level as a sorcery to add its ability.)[/i]
+When this Class enters, put a trample counter on target creature you control.
+{1}{G} Level 2
+Whenever a creature you control deals combat damage to a player, that player gets a bleed counter. [i](At the beginning of your upkeep, if you have any bleed counters, remove a bleed counter and lose 1 life.)[/i]
+{2}{R} Level 3
+If a source you control would deal damage to a player who has a bleed counter, it deals double that damage instead.
+
+
+Path of Abundance
+rules_text: [i](Gain the next level as a sorcery to add its ability.)[/i]
+When this Class enters, put a vigilance counter on target creature you control.
+{2}{G} Level 2
+When this Class becomes level 2, return target permanent card with mana value 2 or less from your graveyard to your hand.
+{3}{W} Level 3
+When this Class becomes level 3, return target permanent card with mana value 3 or less from your graveyard to the battlefield.
+ => [i](Gain the next level as a sorcery to add its ability.)[/i]
+When this Class enters, put a vigilance counter on target creature you control.
+{2}{G} Level 2
+When this Class becomes level 2, return target permanent card with mana value 3 or less from your graveyard to your hand.
+{3}{W} Level 3
+When this Class becomes level 3, return target permanent card with mana value 3 or less from your graveyard to the battlefield.
+
+special_text: [i](Gain the next level as a sorcery to add its ability.)[/i]
+When this Class enters, put a vigilance counter on target creature you control.
+{2}{G} Level 2
+When this Class becomes level 2, return target permanent card with mana value 2 or less from your graveyard to your hand.
+{3}{W} Level 3
+When this Class becomes level 3, return target permanent card with mana value 3 or less from your graveyard to the battlefield.
+ => [i](Gain the next level as a sorcery to add its ability.)[/i]
+When this Class enters, put a vigilance counter on target creature you control.
+{2}{G} Level 2
+When this Class becomes level 2, return target permanent card with mana value 3 or less from your graveyard to your hand.
+{3}{W} Level 3
+When this Class becomes level 3, return target permanent card with mana value 3 or less from your graveyard to the battlefield.
+
+
+Sableclaw Wolftrooper
+rules_text: Trample
+When this creature deals combat damage to a player, put two bleed counters on that player. [i](At the beginning of your upkeep, if you have any bleed counters, remove a bleed counter and lose 1 life.)[/i] => Trample
+When this creature deals combat damage to a player, that player gets two bleed counters. [i](At the beginning of your upkeep, if you have any bleed counters, remove a bleed counter and lose 1 life.)[/i]
+
+Celestial Maiden
+rules_text: Reach
+Whenever a creature an opponent controls deals combat damage to you, put a bleed counter on that player. [i](At the beginning of your upkeep, if you have any bleed counters, remove a bleed counter and lose 1 life.)[/i] => Reach
+Whenever a creature an opponent controls deals combat damage to you, that player gets a bleed counter. [i](At the beginning of your upkeep, if you have any bleed counters, remove a bleed counter and lose 1 life.)[/i]
+
+Howling Casket
+rules_text: {1}{G}, {T}: Put a bleed counter on target opponent. [i](At the beginning of your upkeep, if you have any bleed counters, remove a bleed counter and lose 1 life.)[/i] => {1}{G}, {T}: Each opponent gets a bleed counter. [i](At the beginning of your upkeep, if you have any bleed counters, remove a bleed counter and lose 1 life.)[/i]
+
+Luminary Wardance
+rules_text: Target creature you control fights target creature you don't control. If excess damage was dealt to the creature you don't control this way, put that many bleed counters on its controller. [i](At the beginning of your upkeep, if you have any bleed counters, remove a bleed counter and lose 1 life.)[/i] => Target creature you control fights target creature you don't control. If excess damage was dealt to the creature you don't control this way, its controller gets that many bleed counters. [i](At the beginning of your upkeep, if you have any bleed counters, remove a bleed counter and lose 1 life.)[/i]
+
+Pom-Pom of the Astral Express
+rules_text: Whenever a permanent you control enters tapped, you may tap another untapped permanent you control. If you do, untap the entering permanent. => Whenever a permanent you control enters tapped, you may tap another untapped permanent you control. If you do, untap the entering permanent. Trailblaze.
+
+Zandar One Kuwabara
+rules_text: Flying
+At the beginning of each upkeep, mill a card. If its mana value is greater than or equal to Zandar's power, put a +1/+1 counter on Zandar.
+As long as Zandar has seven or more +1/+1 counters on Zandar, he has protection from creatures. => Flying
+At the beginning of each upkeep, mill a card. If its mana value is greater than or equal to Zandar's power, put a +1/+1 counter on Zandar.
+As long as Zandar has seven or more +1/+1 counters, Zandar has protection from creatures.
+
+Jiaoqiu, Gastropolitical Harmony
+rules_text: Whenever Jiaoqiu enters or attacks, create a Food token.
+Sacrifice a Food: Put a +1/+1 counter on target creature you control. It gains trample until end of turn. Activate only as a sorcery. => Whenever Jiaoqiu enters or attacks, create a Food token.
+{1}, Sacrifice a Food: Put a +1/+1 counter on target creature you control. It gains trample until end of turn. Activate only as a sorcery.
+
+Too Spicy For You
+rules_text: Until end of turn, target creature you control gets +2/+0 and gains trample and “Whenever this creature deals combat damage to a player, put a bleed counter on that player.” [i](At the beginning of your upkeep, if you have any bleed counters, remove a bleed counter and lose 1 life.)[/i] => Until end of turn, target creature you control gets +2/+0 and gains trample and “Whenever this creature deals combat damage to a player, that player gets that many bleed counters.” [i](At the beginning of your upkeep, if you have any bleed counters, remove a bleed counter and lose 1 life.)[/i]
+
+Masked Fools
+rules_text: You may have this creature enter as a copy of a legendary creature you control or a legendary creature card in your graveyard with mana value 4 or less except it isn't legendary. => You may have this creature enter as a copy of a legendary creature you control or a legendary creature card in your graveyard with mana value 4 or less, except it isn't legendary.
+
+
+VERSION 11 CHANGELOG
 ====================
 
 Divergent Universe added.
