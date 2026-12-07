@@ -1,4 +1,104 @@
-﻿VERSION 14 CHANGELOG
+﻿VERSION 15 CHANGELOG
+====================
+
+Belobog added.
+Reject Imperfection added.
+The Flame-Chase Journey added.
+Strategic Assault Mech added.
+Galactic Baseball Bat added.
+
+Anti-Destruction Alliance removed.
+
+Sunday of the Astral Express
+rules_text: At the beginning of your second main phase, if you lost and gained life this turn, proliferate. [i](Choose any number of permanents and/or players, then give each another counter of each kind already there.)[/i]
+Pay 3 life: Put a lifelink counter on target creature you control. => At the beginning of your second main phase, if you lost and gained life this turn, proliferate. [i](Choose any number of permanents and/or players, then give each another counter of each kind already there.)[/i]
+Pay 3 life: Put a lifelink counter on target creature you control. Activate only as a sorcery.
+
+Kafka, Stellaron Hunter
+rules_text: Menace
+Whenever Kafka deals combat damage to a player, that player gets two bleed counters, then each opponent loses life equal to the number of counters they have. [i](At the beginning of your upkeep, if you have any bleed counters, remove a bleed counter and lose 1 life.)[/i] => Menace
+Whenever Kafka deals combat damage to a player, that player gets two bleed counters, then each opponent loses life equal to the number of counters they have. [i](At the beginning of your upkeep, remove half your bleed counters, rounded up, and lose 1 life for each counter removed this way.)[/i]
+
+Path of the Hunt
+rules_text: [i](Gain the next level as a sorcery to add its ability.)[/i]
+When this Class enters, put a trample counter on target creature you control.
+{1}{G} Level 2
+Whenever a creature you control deals combat damage to a player, that player gets a bleed counter. [i](At the beginning of your upkeep, if you have any bleed counters, remove a bleed counter and lose 1 life.)[/i]
+{2}{R} Level 3
+If a source you control would deal damage to a player who has a bleed counter, it deals double that damage instead.
+ => [i](Gain the next level as a sorcery to add its ability.)[/i]
+When this Class enters, put a trample counter on target creature you control.
+{1}{G} Level 2
+Whenever a creature you control deals combat damage to a player, that player gets a bleed counter. [i](At the beginning of your upkeep, remove half your bleed counters, rounded up, and lose 1 life for each counter removed this way.)[/i]
+{2}{R} Level 3
+If a source you control would deal damage to a player who has a bleed counter, it deals double that damage instead.
+
+special_text: [i](Gain the next level as a sorcery to add its ability.)[/i]
+When this Class enters, put a trample counter on target creature you control.
+{1}{G} Level 2
+Whenever a creature you control deals combat damage to a player, that player gets a bleed counter. [i](At the beginning of your upkeep, if you have any bleed counters, remove a bleed counter and lose 1 life.)[/i]
+{2}{R} Level 3
+If a source you control would deal damage to a player who has a bleed counter, it deals double that damage instead.
+ => [i](Gain the next level as a sorcery to add its ability.)[/i]
+When this Class enters, put a trample counter on target creature you control.
+{1}{G} Level 2
+Whenever a creature you control deals combat damage to a player, that player gets a bleed counter. [i](At the beginning of your upkeep, remove half your bleed counters, rounded up, and lose 1 life for each counter removed this way.)[/i]
+{2}{R} Level 3
+If a source you control would deal damage to a player who has a bleed counter, it deals double that damage instead.
+
+
+Wubbaboo
+flavor_text: [i]“Wooo... help...”[/i] => [i]“Wooo. . . help. . .”[/i]
+
+Sableclaw Wolftrooper
+rules_text: Trample
+Whenever this creature deals combat damage to a player, that player gets two bleed counters. [i](At the beginning of your upkeep, if you have any bleed counters, remove a bleed counter and lose 1 life.)[/i] => Trample
+Whenever this creature deals combat damage to a player, that player gets two bleed counters. [i](At the beginning of your upkeep, remove half your bleed counters, rounded up, and lose 1 life for each counter removed this way.)[/i]
+
+Celestial Maiden
+rules_text: Reach
+Whenever a creature an opponent controls deals combat damage to you, that player gets a bleed counter. [i](At the beginning of your upkeep, if you have any bleed counters, remove a bleed counter and lose 1 life.)[/i] => Reach
+Whenever a creature an opponent controls deals combat damage to you, that player gets a bleed counter. [i](At the beginning of your upkeep, remove half your bleed counters, rounded up, and lose 1 life for each counter removed this way.)[/i]
+
+Howling Casket
+rules_text: {1}{G}, {T}: Each opponent gets a bleed counter. [i](At the beginning of your upkeep, if you have any bleed counters, remove a bleed counter and lose 1 life.)[/i] => {1}{G}, {T}: Each opponent gets a bleed counter. [i](At the beginning of your upkeep, remove half your bleed counters, rounded up, and lose 1 life for each counter removed this way.)[/i]
+
+Jing Yuan, Divine Foresight
+flavor_text: [i][/i] => [i]“A sword without a sheath is nothing more than a lethal weapon. The Ten-Lords Commission is the sheath that reigns in our long lives.”[/i]
+
+Luminary Wardance
+rules_text: Target creature you control fights target creature you don't control. If excess damage was dealt to the creature you don't control this way, its controller gets that many bleed counters. [i](At the beginning of your upkeep, if you have any bleed counters, remove a bleed counter and lose 1 life.)[/i] => Target creature you control fights target creature you don't control. If excess damage was dealt to the creature you don't control this way, its controller gets that many bleed counters. [i](At the beginning of your upkeep, remove half your bleed counters, rounded up, and lose 1 life for each counter removed this way.)[/i]
+
+Too Spicy For You
+rules_text: Until end of turn, target creature you control gets +2/+0 and gains trample and “Whenever this creature deals combat damage to a player, that player gets that many bleed counters.” [i](At the beginning of your upkeep, if you have any bleed counters, remove a bleed counter and lose 1 life.)[/i] => Until end of turn, target creature you control gets +2/+0 and gains trample and “Whenever this creature deals combat damage to a player, that player gets two bleed counters.” [i](At the beginning of your upkeep, remove half your bleed counters, rounded up, and lose 1 life for each counter removed this way.)[/i]
+
+Where My Journey Ends
+flavor_text: [i]Shortly after Mikhail's passing, his trailblazing summoned a child's dream, Micha.[/i] => [i]Shortly after Mikhail's passing, his trailblazing summoned a child's dream, Misha.[/i]
+
+Cloud Knights
+rules_text: Reach [i](This creature can block creatures with flying.)[/i] => Deathtouch, reach
+flavor_text: [i][/i] => [i]Cloud Knights use various weapons, including devastator glaives, thunder crossbows, recurve bows, rifles, shields, spears, guillotine blades, and swords.[/i]
+pt: 1/4 => 1/3
+
+Jingliu, Traitor of the Xianzhou
+rules_text: Menace
+Whenever Jingliu deals combat damage to a player, you may have that player get that many bleed counters. If you don't, create a Blood token. => Menace
+Whenever Jingliu deals combat damage to a player, you may have that player get that many bleed counters. If you don't, create a Blood token. [i](At the beginning of your upkeep, remove half your bleed counters, rounded up, and lose 1 life for each counter removed this way.)[/i]
+
+Finality Arrives
+rules_text: Whenever you trailblaze, each opponent gets a bleed counter. [i](You trailblaze the first time an opponent loses life during each combat on your turn. [i]At the beginning of your upkeep, if you have any bleed counters, remove a bleed counter and lose 1 life.)[/i][/i]
+Spells you cast cost {1} less to cast if an opponent has three or more counters. => Whenever you trailblaze, each opponent gets a bleed counter. [i](You trailblaze the first time an opponent loses life during each combat on your turn. [i]At the beginning of your upkeep, remove half your bleed counters, rounded up, and lose 1 life for each counter removed this way.)[/i][/i]
+Spells you cast cost {1} less to cast if an opponent has three or more counters.
+
+Fashion Street Performer
+rules_text: Haste
+When this creature enters, each opponent gets a bleed counter. [i](At the beginning of your upkeep, if you have any bleed counters, remove a bleed counter and lose 1 life.)[/i]
+Whenever this creature deals combat damage to a player, you may return it to your hand. => Haste
+When this creature enters, each opponent gets a bleed counter. [i](At the beginning of your upkeep, remove half your bleed counters, rounded up, and lose 1 life for each counter removed this way.)[/i]
+Whenever this creature deals combat damage to a player, you may return it to your hand.
+
+
+VERSION 14 CHANGELOG
 ====================
 
 Thoughtful Bellboy added.
