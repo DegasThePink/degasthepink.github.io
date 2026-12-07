@@ -1,4 +1,52 @@
-﻿VERSION 15 CHANGELOG
+﻿VERSION 16 CHANGELOG
+====================
+
+Gnaw Sting added.
+The Swarm Disaster added.
+Harbinger of Death added.
+Ecology Researcher added.
+
+
+Path of Propagation
+rules_text: [i](Gain the next level as a sorcery to add its ability.)[/i]
+When this Class enters, put a deathtouch counter on target creature you control.
+{1}{G}{G} Level 2
+At the beginning of your upkeep, create a black and green 1/1 Insect creature token.
+{1}{B}{B} Level 3
+Tokens you control have menace and haste. 
+ => [i](Gain the next level as a sorcery to add its ability.)[/i]
+When this Class enters, put a deathtouch counter on target creature you control.
+{1}{G}{G} Level 2
+At the beginning of your upkeep, create a black 1/1 Insect creature token with flying.
+{1}{B}{B} Level 3
+Tokens you control have menace and haste. 
+
+special_text: [i](Gain the next level as a sorcery to add its ability.)[/i]
+When this Class enters, put a deathtouch counter on target creature you control.
+{1}{G}{G} Level 2
+At the beginning of your upkeep, create a black and green 1/1 Insect creature token.
+{1}{B}{B} Level 3
+Tokens you control have menace and haste. 
+ => [i](Gain the next level as a sorcery to add its ability.)[/i]
+When this Class enters, put a deathtouch counter on target creature you control.
+{1}{G}{G} Level 2
+At the beginning of your upkeep, create a black 1/1 Insect creature token with flying.
+{1}{B}{B} Level 3
+Tokens you control have menace and haste. 
+
+
+Transactional Recovery
+rules_text: Return target creature card with mana value 3 or less from your graveyard to the battlefield. It enters with a lifelink counter on it. => Return target creature card with mana value 3 or less from your graveyard to the battlefield.You gain life equal to its toughness.
+
+The Flame-Chase Journey
+rules_text: Choose one — 
+• Destroy target attacking or blocking creature.
+• Return up to two target creatures you control to their owners' hands. => Choose one — 
+• Destroy target attacking creature.
+• Return up to two target creatures you control to their owners' hands.
+
+
+VERSION 15 CHANGELOG
 ====================
 
 Belobog added.
