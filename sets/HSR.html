@@ -812,9 +812,11 @@
 		}
 
 		async function copyP1P1() {
-			const canvas = document.getElementById("canvas");
-
-			// redraw from the card layer, so flipped cards are copied as shown
+			// draw the copy on a separate canvas (from the card layer, so flipped cards are
+			// copied as shown); the visible one stays card-free, or cards would show behind the layer
+			const canvas = document.createElement("canvas");
+			canvas.width = 1989;
+			canvas.height = 1645;
 			const ctx = canvas.getContext('2d');
 			const bg = ctx.createLinearGradient(0, 0, 0, canvas.height);
 			bg.addColorStop(0, '#ffffff');
