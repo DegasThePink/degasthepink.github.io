@@ -1,4 +1,61 @@
-﻿VERSION 16 CHANGELOG
+﻿VERSION 17 CHANGELOG
+====================
+
+Peppy Found Something added.
+Cauldron Master added.
+Annihilation Gang's Scheme added.
+Suffer a Thousand Deaths added.
+Tonal Resonance added.
+Bud of Memory added.
+
+Peppy's Gift removed.
+
+All In!
+cost: {R} => {2}{R}
+rules_text: Until end of turn, lands you control gain “Sacrifice this land: Create a Treasure token.” => Choose an opponent and reveal your hand to that player. That player chooses a nonland card from it. You may cast it without paying its mana cost.
+
+Transactional Recovery
+rules_text: Return target creature card with mana value 3 or less from your graveyard to the battlefield.You gain life equal to its toughness. => Return target creature card with mana value 3 or less from your graveyard to the battlefield. You gain life equal to its toughness.
+
+Warp Trotter
+cost: {1}{R} => {1}{G}
+rules_text: Haste
+When this creature dies, create two Treasure tokens. => When this creature dies, create two Treasure tokens.
+pt: 1/1 => 2/1
+
+Aventurine of Stratagems
+flavor_text: [i][/i] => [i]“Feeling lucky?”[/i]
+
+Zandar One Kuwabara
+rules_text: Flying
+At the beginning of each upkeep, mill a card. If its mana value is greater than or equal to Zandar's power, put a +1/+1 counter on Zandar.
+As long as Zandar has seven or more +1/+1 counters, Zandar has protection from creatures. => Flying
+At the beginning of each upkeep, you may mill a card. If its mana value is greater than or equal to Zandar's power, put a +1/+1 counter on Zandar.
+As long as Zandar has seven or more +1/+1 counters, Zandar has protection from creatures.
+
+Voidranger: Trampler
+
+The Ambrosial Arbor
+cost: {3}{G}{G} => {2}{G}{G}
+
+Abundant Ebon Deer
+rules_text: Creature tokens you control get +2/+2.
+At the beginning of each upkeep, create a 1/1 green Plant creature token. => Creature tokens you control get +2/+2.
+At the beginning of each upkeep, create a 0/1 green Plant creature token with “{T}: Add {G}.”
+
+Plant
+rules_text:  => {T}: Add {G}.
+pt: 1/1 => 0/1
+
+Strategic Assault Mech
+rules_text: Equipped creature has flying.
+Whenever equipped creature attacks, double its power until end of turn.
+Equip {R}{R} => Equipped creature has flying.
+Whenever equipped creature attacks, double its power until end of turn.
+Equip {1}{R}{R}
+
+
+VERSION 16 CHANGELOG
 ====================
 
 Gnaw Sting added.
