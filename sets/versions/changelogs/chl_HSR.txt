@@ -1,4 +1,57 @@
-﻿VERSION 17 CHANGELOG
+﻿VERSION 18 CHANGELOG
+====================
+
+Anaxa, the Reason added.
+Light Cone added.
+Enlightened Tutor added.
+You're Not Welcome to My World Anymore added.
+Maintaining the Agenda . . . added.
+See the Unwritten added.
+Initiate Clean-Up added.
+
+
+Black Swan, Memokeeper
+rules_text: {T}: The next time an instant or sorcery card would be put into a graveyard, exile it with a memory counter instead.
+{T}: Choose target card in exile with a memory counter on it. You may play it this turn. If that card would be put into a graveyard this turn, exile it instead. => {T}: The next time an instant or sorcery card would be put into a graveyard, exile it with a memory counter instead.
+{T}: Choose target card in exile with a memory counter on it. You may play it this turn.
+
+Seele, Butterfly of Tempest
+cost: {2}{R}{R} => {1}{R}{R}
+rules_text: Haste
+Whenever a blocking creature dealt combat damage by Seele this turn dies, if Seele is on the battlefield, untap Seele. After this phase, there is an additional combat phase. => Haste
+Whenever a blocking creature dies during your turn, put a +1/+1 counter on Seele. Untap Seele.
+
+Cyrene
+
+Castorice
+rules_text: Deathtouch
+At the beginning of each end step, if you lost life this turn, transform Castorice. => Flying, deathtouch [i](This creature can't be blocked except by creatures with flying or reach.)[/i]
+At the beginning of each end step, if you lost life this turn, transform Castorice.
+
+Ternary Assimilation Unit
+type: Artifact Creature — Robot => Artifact Creature — Illusion Robot
+rules_text: Madness {1}{R} [i](If you discard this card, discard it into exile. When you do, cast it for its madness cost or put it into your graveyard.)[/i] => This creature enters with a +1/+1 counter on it if it wasn't cast from your hand.
+Madness {1}{R} [i](If you discard this card, discard it into exile. When you do, cast it for its madness cost or put it into your graveyard.)[/i]
+
+Jade of Credits
+cost: {5}{B} => {4}{B}
+
+Zandar One Kuwabara
+pt: 0/1 => 1/1
+
+Hyacine, the Sky
+rules_text: Lifelink
+When Hyacine enters, create Little Ica, a legendary 2/2 white Pegasus Spirit creature token with flying.
+Whenever you gain life for the first time each turn, if you control Little Ica, put a +1/+1 counter on it. Otherwise, create Little Ica. => Lifelink
+When Hyacine enters, create Little Ica, a legendary 2/2 white Pegasus Spirit creature token with flying.
+Whenever you gain life, if you control Little Ica, put a +1/+1 counter on it. Otherwise, create Little Ica.
+pt: 2/3 => 3/3
+
+Illumination Dragonfish
+flavor_text: [i][/i] => [i]It was originally an inanimate illuminator used for casting light upon darkness, given life due to mutations.[/i]
+
+
+VERSION 17 CHANGELOG
 ====================
 
 Peppy Found Something added.
