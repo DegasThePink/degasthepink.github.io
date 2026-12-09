@@ -1,4 +1,96 @@
-﻿VERSION 18 CHANGELOG
+﻿VERSION 19 CHANGELOG
+====================
+
+Founding Artist added.
+Illusion added.
+Attentive Mixologist added.
+Unwavering Resolve added.
+Eidolon Resonance added.
+
+
+Herta Puppet
+rules_text: When this creature enters, surveil X, where X is the number of creatures you control named Herta Puppet or The Herta.
+A deck can have any number of cards named Herta Puppet. => When this creature enters, put a +1/+1 counter on each other creature you control named Herta Puppet or The Herta.
+A deck can have any number of cards named Herta Puppet.
+
+March 7th of the Astral Express
+cost: {2}{U} => {2}{W}
+rules_text: Reach
+Whenever one or more other creatures you control leave the battlefield without dying, put a +1/+1 counter on target creature you control. => Reach
+Whenever one or more counters are removed from a permanent during your turn, you may put a stun counter on target creature.
+
+Dan Heng of the Astral Express
+rules_text: Trample
+Whenever Dan Heng becomes the target of a spell or ability you control, put a +1/+1 counter on Dan Heng. This ability triggers only once each turn. => Vigilance, trample
+Whenever Dan Heng becomes the target of a spell or ability, put a +1/+1 counter on Dan Heng. This ability triggers only once each turn.
+
+Himeko of the Astral Express
+rules_text: Prowess
+As long as you control two or more Nameless, other Nameless creatures you control get +1/+1. => Whenever a Nameless you control enters or a Class you control gains a level, put a +1/+1 counter on target creature you control.
+flavor_text: [i]“I'm Himeko, navigator of the Astral Express. I'm sure we're about to embark on a fascinating journey together.”[/i] => [i]“I'm sure we're about to embark on a fascinating journey together.”[/i]
+
+Time to Twirl
+rules_text: Return target creature to its owner's hand. => Return target creature to its owner's hand. Proliferate. [i](Choose any number of permanents and/or players, then give each another counter of each kind already there.)[/i]
+Flashback {3}{U}{U} [i](You may cast this card from your graveyard for its flashback cost. Then exile it.)[/i]
+
+Sparxie, Fool Masked
+flavor_text: [i]“What can I say? I'm a dedicated streamer. To keep my fans engaged, I have to attract attention every single time...”[/i] => [i]“What can I say? I'm a dedicated streamer. To keep my fans engaged, I have to attract attention every single time. . .”[/i]
+
+Castorice
+rules_text: Flying, deathtouch [i](This creature can't be blocked except by creatures with flying or reach.)[/i]
+At the beginning of each end step, if you lost life this turn, transform Castorice. => Deathtouch
+At the beginning of each end step, if you lost life this turn, transform Castorice.
+flavor_text: [i]“All things cycle through life and death... The end is also the beginning.”[/i] => [i]“All things cycle through life and death. . . The end is also the beginning.”[/i]
+
+Endless Rivalry
+flavor_text: [i]“Tch... It's just another duel where I claim victory.”
+—Mydei[/i] => [i]“Tch. . . It's just another duel where I claim victory.”
+—Mydei[/i]
+
+Arbiter of the Lost Abyss
+rules_text: Trample, haste => Trample, haste
+This creature enters with two +1/+1 counters on it.
+pt: 5/3 => 3/1
+
+True Sting
+cost: {3}{B} => {2}{B}
+
+Great Heliobus
+cost: {2}{R}{R} => {3}{B}
+rules_text: Defender, haste
+{1}{R}, {T}: Target creature you control gains first strike until end of turn.
+Creatures you control with first strike have double strike. => Flying, defender
+When this creature enters, create a white 1/1 Illusion creature token.
+Whenever a creature token you control dies, you lose 1 life and draw a card.
+pt: 3/4 => 1/4
+
+Jingliu, Traitor of the Xianzhou
+rules_text: Menace
+Whenever Jingliu deals combat damage to a player, you may have that player get that many bleed counters. If you don't, create a Blood token. [i](At the beginning of your upkeep, remove half your bleed counters, rounded up, and lose 1 life for each counter removed this way.)[/i] => Menace
+Whenever Jingliu deals combat damage to a player, you may have that player get that many bleed counters. If you don't, put a +1/+1 counter on Jingliu and create a Blood token. [i](At the beginning of your upkeep, remove half your bleed counters, rounded up, and lose 1 life for each counter removed this way.)[/i]
+
+Tonal Resonance
+rules_text: Up to two target creatures each get +2/+2 until end of turn. Untap them. => Put a +1/+1 counter on each of two target creatures. Untap them.
+
+Maintaining the Agenda . . .
+type:  => Enchantment
+cost:  => {3}{G}{G}
+rules_text:  => Creatures you control have hexproof.
+{1}{G}: Regenerate target creature. [i](The next time that creature would be destroyed this turn, it isn't. Instead tap it, remove all damage from it, and remove it from combat.)[/i]
+
+Initiate Clean-Up
+rules_text: Initiate Clean-Up deals 3 damage to target creature. Choose one —
+• Initiate Clean-Up deals 1 damage to that creature's controller.
+• Put a +1/+1 counter on up to one target creature you control. => Choose one —
+• Initiate Clean-Up deals 3 damage to target creature and 1 damage to that creature's controller.
+• Initiate Clean-Up deals 3 damage to target creature. Put a +1/+1 counter on up to one target creature you control.
+
+Negotiation Starts
+rules_text: Counter target spell unless its controller pays {X}, where X is the number of kinds of counters among creatures you control. => As an additional cost to cast this spell, you may remove a counter from a permanent you control.
+Counter target spell unless its controller pays {2}. Counter that spell unless its controller pays {4} instead if the additional cost was paid.
+
+
+VERSION 18 CHANGELOG
 ====================
 
 Anaxa, the Reason added.
