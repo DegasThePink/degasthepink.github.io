@@ -85,7 +85,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{B}{B}",
 			"type": "Creature — Human Knight",
-			"collector_number": "87",
+			"collector_number": "86",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/8.png"
 			}
@@ -164,7 +164,7 @@
 			"name": "Fight With Me",
 			"rarity": "common",
 			"mana_cost": "{2}{W}",
-			"type": "Sorcery",
+			"type": "Instant",
 			"collector_number": "15",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/16.png"
@@ -275,7 +275,7 @@
 			"rarity": "mythic",
 			"mana_cost": "{2}{B}",
 			"type": "Legendary Creature — Human Rogue",
-			"collector_number": "91",
+			"collector_number": "90",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/27.png"
 			}
@@ -1248,7 +1248,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{4}{B}",
 			"type": "Legendary Creature — Human Advisor",
-			"collector_number": "88",
+			"collector_number": "87",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/127.png"
 			}
@@ -1955,7 +1955,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{B}",
 			"type": "Instant",
-			"collector_number": "90",
+			"collector_number": "89",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/198.png"
 			}
@@ -1995,7 +1995,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{3}{B}",
 			"type": "Creature — Spirit Rogue",
-			"collector_number": "86",
+			"collector_number": "85",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/202.png"
 			}
@@ -2005,7 +2005,7 @@
 			"rarity": "rare",
 			"mana_cost": "{3}{B}{B}",
 			"type": "Creature — Warrior Warlock",
-			"collector_number": "82",
+			"collector_number": "81",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/203.png"
 			}
@@ -2115,7 +2115,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{1}{B}",
 			"type": "Legendary Creature — Illusion Citizen",
-			"collector_number": "83",
+			"collector_number": "82",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/214.png"
 			}
@@ -2173,7 +2173,7 @@
 		{
 			"name": "Furbo Journalist",
 			"rarity": "common",
-			"mana_cost": "{2}{R}",
+			"mana_cost": "{1}{R}",
 			"type": "Creature — Raccoon Citizen",
 			"collector_number": "122",
 			"image_uris": {
@@ -2315,7 +2315,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{1}{B}",
 			"type": "Legendary Creature — Human Warrior Rogue",
-			"collector_number": "89",
+			"collector_number": "88",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/234.png"
 			}
@@ -2325,7 +2325,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{B}",
 			"type": "Enchantment",
-			"collector_number": "81",
+			"collector_number": "80",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/235.png"
 			}
@@ -2375,7 +2375,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{1}{B}",
 			"type": "Creature — Illusion Horror",
-			"collector_number": "85",
+			"collector_number": "84",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/240.png"
 			}
@@ -2475,7 +2475,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{B}",
 			"type": "Creature — Insect",
-			"collector_number": "84",
+			"collector_number": "83",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/250.png"
 			}
@@ -2721,11 +2721,11 @@
 			}
 		},
 		{
-			"name": "Feel Fear",
+			"name": "Learn Fear",
 			"rarity": "common",
-			"mana_cost": "{B}",
+			"mana_cost": "{1}{B}",
 			"type": "Enchantment — Aura",
-			"collector_number": "80",
+			"collector_number": "91",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/275.png"
 			}
@@ -3001,7 +3001,7 @@
 	8 Negotiation Starts
 	8 Attentive Mixologist
 	8 Watchful Cat
-	8 Feel Fear
+	8 Learn Fear
 	8 Ashen Detective
 [common | masterpiece(1)]
 	8 Herta Puppet
@@ -3079,7 +3079,7 @@
 	8 Negotiation Starts
 	8 Attentive Mixologist
 	8 Watchful Cat
-	8 Feel Fear
+	8 Learn Fear
 	8 Ashen Detective
 [foil(1)]
 	12 Herta Puppet
@@ -3305,7 +3305,7 @@
 	6 Song of the Sea Siren
 	2 Divination's Toll
 	12 Watchful Cat
-	12 Feel Fear
+	12 Learn Fear
 	12 Ashen Detective
 	6 Voracious Officer
 	6 Talisman: Protection
@@ -3534,7 +3534,7 @@
 	15 Song of the Sea Siren
 	7 Divination's Toll
 	6 Watchful Cat
-	6 Feel Fear
+	6 Learn Fear
 	6 Ashen Detective
 	15 Voracious Officer
 	15 Talisman: Protection

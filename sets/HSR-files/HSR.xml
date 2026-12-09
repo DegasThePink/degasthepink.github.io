@@ -83,7 +83,8 @@ Sacrifice Bailu: Put a lifelink counter on target creature you control. Until en
 		</card>
 		<card>
 			<name>Himeko of the Astral Express</name>
-			<text>Whenever a Nameless you control enters or a Class you control gains a level, put a +1/+1 counter on target creature you control.</text>
+			<text>First strike
+Trailblaze — Whenever you trailblaze, creatures you control get +1/+0 until end of turn. (You trailblaze the first time an opponent loses life during each combat on your turn.)</text>
 			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/4.png" num="124">HSR</set>
 			<prop>
 				<layout>normal</layout>
@@ -155,7 +156,7 @@ As long as you control two or more Nameless, Nameless spells and noncreature spe
 		<card>
 			<name>Iron Cavalry</name>
 			<text>Squad {2} (As an additional cost to cast this spell, you may pay {2} any number of times. When this creature enters, create that many tokens that are copies of it.)</text>
-			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/8.png" num="87">HSR</set>
+			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/8.png" num="86">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -288,13 +289,13 @@ Draw a card.</text>
 		</card>
 		<card>
 			<name>Fight With Me</name>
-			<text>Put a +1/+1 counter on each creature you control.</text>
+			<text>Trailblaze — Put a +1/+1 counter on each creature you control. If an opponent lost life during combat this turn, proliferate.</text>
 			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/16.png" num="15">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Sorcery</type>
-				<maintype>Sorcery</maintype>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
 				<manacost>2W</manacost>
 				<cmc>3</cmc>
 				<colors>W</colors>
@@ -304,7 +305,7 @@ Draw a card.</text>
 		</card>
 		<card>
 			<name>Zero Skill, All Grind</name>
-			<text>Whenever you trailblaze, you get an experience counter. (You trailblaze the first time an opponent loses life during each combat on your turn.)
+			<text>Trailblaze — Whenever you trailblaze, you get an experience counter. (You trailblaze the first time an opponent loses life during each combat on your turn.)
 Creatures you control get +1/+1 for each experience counter you have.</text>
 			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/17.png" num="143">HSR</set>
 			<prop>
@@ -378,7 +379,7 @@ Station (Tap another creature you control: Put charge counters equal to its powe
 			<text>Whenever you draw a card, put a charge counter on this Spacecraft.
 Station (Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery.)
 [level 8+] Flying, vigilance
-Whenever you trailblaze, draw a card. (You trailblaze the first time an opponent loses life during each combat on your turn.) [4/4]</text>
+Trailblaze — Whenever you trailblaze, draw a card. (You trailblaze the first time an opponent loses life during each combat on your turn.) [4/4]</text>
 			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/21.png" num="56">HSR</set>
 			<prop>
 				<layout>leveler</layout>
@@ -484,7 +485,7 @@ Whenever a blocking creature dies during your turn, put a +1/+1 counter on Seele
 			<name>Kafka, Stellaron Hunter</name>
 			<text>Menace
 Whenever Kafka deals combat damage to a player, that player gets two bleed counters, then each opponent loses life equal to the number of counters they have. (At the beginning of your upkeep, remove half your bleed counters, rounded up, and lose 1 life for each counter removed this way.)</text>
-			<set rarity="mythic" picurl="https://degasthepink.github.io/sets/HSR-files/img/27.png" num="91">HSR</set>
+			<set rarity="mythic" picurl="https://degasthepink.github.io/sets/HSR-files/img/27.png" num="90">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -500,7 +501,7 @@ Whenever Kafka deals combat damage to a player, that player gets two bleed count
 		</card>
 		<card>
 			<name>Trailblazer of the Astral Express</name>
-			<text>Whenever you trailblaze, put a +1/+1 counter on Trailblazer. (You trailblaze the first time an opponent loses life during each combat on your turn.)</text>
+			<text>Trailblaze — Whenever you trailblaze, put a +1/+1 counter on Trailblazer. (You trailblaze the first time an opponent loses life during each combat on your turn.)</text>
 			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/28.png" num="5">HSR</set>
 			<prop>
 				<layout>normal</layout>
@@ -509,7 +510,7 @@ Whenever Kafka deals combat damage to a player, that player gets two bleed count
 				<maintype>Creature</maintype>
 				<manacost>3</manacost>
 				<cmc>3</cmc>
-				<pt>2/2</pt>
+				<pt>3/3</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
@@ -809,7 +810,8 @@ When this creature enters or dies, you gain 1 life.</text>
 		</card>
 		<card>
 			<name>Himeko&apos;s Coffee</name>
-			<text>When this artifact enters, it deals 3 damage to target player and 3 damage to you.
+			<text>Flash
+When this artifact enters, it deals 3 damage to target opponent and 3 damage to you.
 {2}, {T}, Sacrifice this artifact: You gain 3 life.</text>
 			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/44.png" num="125">HSR</set>
 			<prop>
@@ -943,7 +945,7 @@ Whenever Cyrene attacks, you may choose a kind of counter among creatures you co
 		</card>
 		<card>
 			<name>Exploration Begins</name>
-			<text>Search your library for a basic land card or a Planet card, reveal it, put it into your hand, then shuffle.</text>
+			<text>Search your library for a land card with a basic land type or a Planet card, reveal it, put it into your hand, then shuffle.</text>
 			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/51.png" num="156">HSR</set>
 			<prop>
 				<layout>normal</layout>
@@ -1388,7 +1390,7 @@ Each creature gets -2/-2 until end of turn. If you paid the additional cost, cre
 		</card>
 		<card>
 			<name>Asta, Head Researcher</name>
-			<text>Whenever you trailblaze, create a Treasure token. (You trailblaze the first time an opponent loses life during each combat on your turn.)</text>
+			<text>Trailblaze — Whenever you trailblaze, create a Treasure token. (You trailblaze the first time an opponent loses life during each combat on your turn.)</text>
 			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/76.png" num="116">HSR</set>
 			<prop>
 				<layout>normal</layout>
@@ -1494,7 +1496,7 @@ Whenever this creature enters or dies, you lose 1 life and each opponent gains 1
 				<cmc>6</cmc>
 				<colors>W</colors>
 				<coloridentity>W</coloridentity>
-				<pt>3/3</pt>
+				<pt>4/4</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
@@ -2061,14 +2063,14 @@ When you control a level 3 Class enchantment, transform Trailblazer.
 				<manacost>4</manacost>
 				<cmc>4</cmc>
 				<coloridentity>WUBRG</coloridentity>
-				<pt>3/3</pt>
+				<pt>4/4</pt>
 			</prop>
 			<tablerow>2</tablerow>
 			<related attach="transform">Trailblazer, Will of Akivili</related>
 		</card>
 		<card>
 			<name>Trailblazer, Will of Akivili</name>
-			<text>Whenever Trailblazer attacks, target Class you control gains a level. Then, you may pay {1}{W}{U}{B}{R}{G}. If you do, you win the game.
+			<text>Trailblaze — Whenever you trailblaze, target Class you control gains a level. Then, you may pay {1}{W}{U}{B}{R}{G}. If you do, you win the game. (You trailblaze the first time an opponent loses life during each combat on your turn.)
 ---
 (Front): Trailblazer</text>
 			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/114_back.png" num="4b">HSR</set>
@@ -2189,7 +2191,7 @@ When you control a level 3 Class enchantment, transform Trailblazer.
 		<card>
 			<name>Asat Pramad, Sentinel of Time</name>
 			<text>Ward—Discard a card at random
-Whenever you trailblaze, choose two. Each mode must target a different player. (You trailblaze the first time an opponent loses life during each combat on your turn.)
+Trailblaze — Whenever you trailblaze, choose two. Each mode must target a different player. (You trailblaze the first time an opponent loses life during each combat on your turn.)
 • Target player discards a card.
 • Target player exiles a creature they control.
 • Target player reveals the top card of their library and loses life equal to its mana value.</text>
@@ -2283,7 +2285,7 @@ When Argenti enters, Argenti and up to one other target permanent you control ga
 			<name>Jade of Credits</name>
 			<text>When Jade enters, you may sacrifice a permanent. If you do, create Treasure tokens equal to its mana value.
 Sacrifice X Treasures: Target creature&apos;s controller sacrifices it unless they pay life equal to twice X. Activate only as a sorcery and only once each turn.</text>
-			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/127.png" num="88">HSR</set>
+			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/127.png" num="87">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3041,7 +3043,7 @@ Darting Arrow deals 5 damage to target creature. If that creature would die this
 		</card>
 		<card>
 			<name>Heavenly Flare</name>
-			<text>Heavenly Flare deals 2 damage to each creature you don&apos;t control. If you trailblazed this turn, draw a card. (You trailblaze the first time an opponent loses life during each combat on your turn.)</text>
+			<text>Trailblaze — Heavenly Flare deals 2 damage to each creature you don&apos;t control. If an opponent lost life during combat this turn, draw a card.</text>
 			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/171.png" num="123">HSR</set>
 			<prop>
 				<layout>normal</layout>
@@ -3057,7 +3059,7 @@ Darting Arrow deals 5 damage to target creature. If that creature would die this
 		</card>
 		<card>
 			<name>Synthetic Black Hole</name>
-			<text>Target player discards a card. If you trailblazed this turn, draw a card. (You trailblaze the first time an opponent loses life during each combat on your turn.)</text>
+			<text>Trailblaze — Target player discards a card. If an opponent lost life during combat this turn, draw a card.</text>
 			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/172.png" num="103">HSR</set>
 			<prop>
 				<layout>normal</layout>
@@ -3494,7 +3496,7 @@ Destroy target creature.</text>
 			<text>Choose one or both —
  • Return target creature card from your graveyard to your hand.
 • Exile target creature card from a graveyard.</text>
-			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/198.png" num="90">HSR</set>
+			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/198.png" num="89">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3543,7 +3545,7 @@ Whenever you cast a historic spell, create a Treasure token.</text>
 		</card>
 		<card>
 			<name>Analyzing Potential Futures</name>
-			<text>Draw three cards. Then discard a card unless you trailblazed this turn. (You trailblaze the first time an opponent loses life during each combat on your turn.)</text>
+			<text>Trailblaze — Draw three cards. Then discard a card unless an opponent lost life during combat this turn.</text>
 			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/201.png" num="41">HSR</set>
 			<prop>
 				<layout>normal</layout>
@@ -3562,7 +3564,7 @@ Whenever you cast a historic spell, create a Treasure token.</text>
 			<text>Flying, defender
 When this creature enters, create a white 1/1 Illusion creature token.
 Whenever a creature token you control dies, you lose 1 life and draw a card.</text>
-			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/202.png" num="86">HSR</set>
+			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/202.png" num="85">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3580,7 +3582,7 @@ Whenever a creature token you control dies, you lose 1 life and draw a card.</te
 			<name>Flame Reaver</name>
 			<text>Flash
 Whenever a creature an opponent controls dies, if this creature is on the battlefield, put a +1/+1 counter on it and surveil X, where X is that creature&apos;s power.</text>
-			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/203.png" num="82">HSR</set>
+			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/203.png" num="81">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3771,7 +3773,7 @@ Target player loses life equal to the sacrificed creature&apos;s power, and you 
 			<name>Gallagher, Memory of Penacony</name>
 			<text>Lifelink
 Whenever Gallagher attacks, Gallagher deals 1 damage to each opponent and you gain 1 life.</text>
-			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/214.png" num="83">HSR</set>
+			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/214.png" num="82">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3837,7 +3839,7 @@ Whenever this creature attacks, another target attacking creature gains flying u
 		</card>
 		<card>
 			<name>Star Rail</name>
-			<text>Whenever you trailblaze, put a +1/+1 counter on each Nameless you control. (You trailblaze the first time an opponent loses life during each combat on your turn.)</text>
+			<text>Trailblaze — Whenever you trailblaze, put a +1/+1 counter on each Nameless you control. (You trailblaze the first time an opponent loses life during each combat on your turn.)</text>
 			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/218.png" num="33">HSR</set>
 			<prop>
 				<layout>normal</layout>
@@ -3872,18 +3874,19 @@ Whenever this creature attacks, another target attacking creature gains flying u
 		</card>
 		<card>
 			<name>Furbo Journalist</name>
-			<text>Whenever this creature attacks, it deals 1 damage to defending player.</text>
+			<text>First strike
+Whenever this creature attacks, it deals 1 damage to defending player.</text>
 			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/220.png" num="122">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
 				<type>Creature — Raccoon Citizen</type>
 				<maintype>Creature</maintype>
-				<manacost>2R</manacost>
-				<cmc>3</cmc>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
 				<colors>R</colors>
 				<coloridentity>R</coloridentity>
-				<pt>2/2</pt>
+				<pt>2/1</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
@@ -4115,7 +4118,7 @@ Creatures attacking you get -1/-0.</text>
 			<name>Jingliu, Traitor of the Xianzhou</name>
 			<text>Menace
 Whenever Jingliu deals combat damage to a player, you may have that player get that many bleed counters. If you don&apos;t, put a +1/+1 counter on Jingliu. (At the beginning of your upkeep, remove half your bleed counters, rounded up, and lose 1 life for each counter removed this way.)</text>
-			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/234.png" num="89">HSR</set>
+			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/234.png" num="88">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4131,9 +4134,9 @@ Whenever Jingliu deals combat damage to a player, you may have that player get t
 		</card>
 		<card>
 			<name>Finality Arrives</name>
-			<text>Whenever you trailblaze, each opponent gets a bleed counter. (You trailblaze the first time an opponent loses life during each combat on your turn. At the beginning of your upkeep, remove half your bleed counters, rounded up, and lose 1 life for each counter removed this way.)
+			<text>Trailblaze — Whenever you trailblaze, each opponent gets a bleed counter. (You trailblaze the first time an opponent loses life during each combat on your turn. At the beginning of your upkeep, remove half your bleed counters, rounded up, and lose 1 life for each counter removed this way.)
 Spells you cast cost {1} less to cast if an opponent has three or more counters.</text>
-			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/235.png" num="81">HSR</set>
+			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/235.png" num="80">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4216,7 +4219,7 @@ Whenever you discard a card, this creature gets +2/+0 until end of turn.</text>
 		<card>
 			<name>God-Devourer Offspring</name>
 			<text>Discard a card: Put a +1/+1 counter on this creature.</text>
-			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/240.png" num="85">HSR</set>
+			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/240.png" num="84">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4391,7 +4394,7 @@ Equip {2}</text>
 			<text>Squad {1}{B} (As an additional cost to cast this spell, you may pay {1}{B} any number of times. When this creature enters, create that many tokens that are copies of it.)
 Flying
 Sacrifice another creature: Each opponent loses 1 life.</text>
-			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/250.png" num="84">HSR</set>
+			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/250.png" num="83">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4712,7 +4715,7 @@ Counter target spell unless its controller pays {2}. Counter that spell unless i
 		</card>
 		<card>
 			<name>Attentive Mixologist</name>
-			<text>At the beginning of your end step, if you trailblazed this turn, draw a card, then discard a card. (You trailblaze the first time an opponent loses life during each combat on your turn.)</text>
+			<text>Trailblaze — At the beginning of your end step, if an opponent lost life during combat this turn, draw a card, then discard a card.</text>
 			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/269.png" num="43">HSR</set>
 			<prop>
 				<layout>normal</layout>
@@ -4813,17 +4816,18 @@ This creature can&apos;t be blocked by creatures with greater power.</text>
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>Feel Fear</name>
+			<name>Learn Fear</name>
 			<text>Enchant creature
+Enchanted creature can&apos;t be blocked except by artifact creatures and/or black creatures.
 Whenever enchanted creature deals combat damage to a player, that player gets two bleed counters. (At the beginning of your upkeep, remove half your bleed counters, rounded up, and lose 1 life for each counter removed this way.)</text>
-			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/275.png" num="80">HSR</set>
+			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/275.png" num="91">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
 				<type>Enchantment — Aura</type>
 				<maintype>Enchantment</maintype>
-				<manacost>B</manacost>
-				<cmc>1</cmc>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
 				<colors>B</colors>
 				<coloridentity>B</coloridentity>
 			</prop>
@@ -4831,7 +4835,7 @@ Whenever enchanted creature deals combat damage to a player, that player gets tw
 		</card>
 		<card>
 			<name>Ashen Detective</name>
-			<text>{3}{B}, {T}: Draw a card and lose 1 life. This ability costs {1} less for each tapped creature your opponents control.</text>
+			<text>{3}{B}, {T}: Draw a card and lose 1 life. This ability costs {1} less to activate for each tapped creature your opponents control.</text>
 			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/276.png" num="74">HSR</set>
 			<prop>
 				<layout>normal</layout>

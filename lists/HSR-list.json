@@ -17,7 +17,7 @@
     },
     {
         "card_name": "Kafka, Stellaron Hunter",
-        "number": 91,
+        "number": 90,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -217,7 +217,7 @@
     },
     {
         "card_name": "Flame Reaver",
-        "number": 82,
+        "number": 81,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -417,7 +417,7 @@
     },
     {
         "card_name": "Finality Arrives",
-        "number": 81,
+        "number": 80,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -457,7 +457,7 @@
     },
     {
         "card_name": "Gallagher, Memory of Penacony",
-        "number": 83,
+        "number": 82,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -497,7 +497,7 @@
     },
     {
         "card_name": "God-Devourer Offspring",
-        "number": 85,
+        "number": 84,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -537,7 +537,7 @@
     },
     {
         "card_name": "Great Heliobus",
-        "number": 86,
+        "number": 85,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -577,7 +577,7 @@
     },
     {
         "card_name": "Jade of Credits",
-        "number": 88,
+        "number": 87,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -617,7 +617,7 @@
     },
     {
         "card_name": "Jingliu, Traitor of the Xianzhou",
-        "number": 89,
+        "number": 88,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1096,12 +1096,12 @@
         "position": "266"
     },
     {
-        "card_name": "Feel Fear",
-        "number": 80,
+        "card_name": "Gnaw Sting",
+        "number": 83,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
-        "position": "275"
+        "position": "250"
     },
     {
         "card_name": "Sableclaw Wolftrooper",
@@ -1136,12 +1136,12 @@
         "position": "210"
     },
     {
-        "card_name": "Gnaw Sting",
-        "number": 84,
+        "card_name": "Iron Cavalry",
+        "number": 86,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
-        "position": "250"
+        "position": "8"
     },
     {
         "card_name": "Shock",
@@ -1176,12 +1176,12 @@
         "position": "196"
     },
     {
-        "card_name": "Iron Cavalry",
-        "number": 87,
+        "card_name": "Judgment of the Fallen",
+        "number": 89,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
-        "position": "8"
+        "position": "198"
     },
     {
         "card_name": "Ternary Assimilation Unit",
@@ -1216,12 +1216,12 @@
         "position": "42"
     },
     {
-        "card_name": "Judgment of the Fallen",
-        "number": 90,
+        "card_name": "Learn Fear",
+        "number": 91,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
-        "position": "198"
+        "position": "275"
     },
     {
         "card_name": "Too Spicy For You",
