@@ -1,4 +1,49 @@
-﻿VERSION 19 CHANGELOG
+﻿VERSION 20 CHANGELOG
+====================
+
+Tonal Harmony added.
+Asceticism added.
+Song of the Sea Siren added.
+Divination's Toll added.
+Watchful Cat added.
+Feel Fear added.
+Ashen Detective added.
+Voracious Officer added.
+Talisman: Protection added.
+Songs of the Cremated added.
+
+Blood removed.
+Tonal Resonance removed.
+Maintaining the Agenda . . . removed.
+
+Castorice
+cost: {2}{B}{B} => {1}{B}{B}{B}
+
+Sky-Faring Helm Master
+
+Underworld Doctor
+
+Jingliu, Traitor of the Xianzhou
+rules_text: Menace
+Whenever Jingliu deals combat damage to a player, you may have that player get that many bleed counters. If you don't, put a +1/+1 counter on Jingliu and create a Blood token. [i](At the beginning of your upkeep, remove half your bleed counters, rounded up, and lose 1 life for each counter removed this way.)[/i] => Menace
+Whenever Jingliu deals combat damage to a player, you may have that player get that many bleed counters. If you don't, put a +1/+1 counter on Jingliu. [i](At the beginning of your upkeep, remove half your bleed counters, rounded up, and lose 1 life for each counter removed this way.)[/i]
+
+You're Not Welcome to My World Anymore
+flavor_text: [i][/i] => [i]“Until our next meeting. May my songs gift you with pleasant dreams.”[/i]
+
+See the Unwritten
+rules_text: Reveal the top eight cards of your library. You may put a creature card from among them onto the battlefield. Put the rest into your graveyard.
+[i]Ferocious[/i] — If you control a creature with power 4 or greater, you may put two creature cards onto the battlefield instead of one => Reveal the top eight cards of your library. You may put a creature card from among them onto the battlefield. Put the rest into your graveyard.
+[i]Ferocious[/i] — If you control a creature with power 4 or greater, you may put two creature cards onto the battlefield instead of one.
+flavor_text: [i]I see. . . [/i] => [i]“I see. . .” [/i]
+
+Eidolon Resonance
+rules_text: {T}, Discard a legendary creature card: Put X +1/+1 counters on target legendary creature you control with the same name as the discarded card, where X is its mana value. Activate only as a sorcery.
+If one or more +1/+1 counters would be put on a creature you control, that many plus one +1/+1 counters are put on it instead. => {T}, Discard a legendary creature card: Put X +1/+1 counters on target legendary creature you control with the same name as the discarded card, where X is the discarded card's mana value. Activate only as a sorcery.
+If one or more +1/+1 counters would be put on a creature you control, that many plus one +1/+1 counters are put on it instead.
+
+
+VERSION 19 CHANGELOG
 ====================
 
 Founding Artist added.
