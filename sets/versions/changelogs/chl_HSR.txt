@@ -1,4 +1,24 @@
-﻿VERSION 23 CHANGELOG
+﻿VERSION 24 CHANGELOG
+====================
+
+Impulse Draw added.
+Borrowed Face added.
+
+
+Exploration Begins
+cost: {G} => {1}{G}
+rules_text: Search your library for a land card with a basic land type or a Planet card, reveal it, put it into your hand, then shuffle. => [i]Trailblaze[/i] — Search your library for a land card with a basic land type or a Planet card, reveal it, then shuffle. If an opponent lost life during combat this turn, put that card onto the battlefield tapped. Otherwise, put it into your hand.”
+
+Analyzing Potential Futures
+cost: {3}{U} => {1}{U}
+rules_text: [i]Trailblaze[/i] — Draw three cards. Then discard a card unless an opponent lost life during combat this turn. => [i]Trailblaze[/i] — Look at the top five cards of your library, then put them back in any order. If an opponent lost life during combat this turn, surveil 5 instead.
+Flashback {2}{U} [i](You may cast this card from your graveyard for its flashback cost. Then exile it.)[/i]
+
+Star Rail
+cost: {1}{W} => {W}
+
+
+VERSION 23 CHANGELOG
 ====================
 
 
