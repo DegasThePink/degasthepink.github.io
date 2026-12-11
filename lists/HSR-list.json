@@ -1,7 +1,7 @@
 ﻿[
     {
         "card_name": "The Flame-Chase Journey",
-        "number": 21,
+        "number": 20,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -25,7 +25,7 @@
     },
     {
         "card_name": "Jing Yuan, Divine Foresight",
-        "number": 142,
+        "number": 143,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -33,7 +33,7 @@
     },
     {
         "card_name": "The Ambrosial Arbor",
-        "number": 160,
+        "number": 161,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -41,7 +41,7 @@
     },
     {
         "card_name": "Phainon",
-        "number": 31,
+        "number": 30,
         "shape": "transform double faced",
         "set": "HSR",
         "rotated": false,
@@ -65,7 +65,7 @@
     },
     {
         "card_name": "All In!",
-        "number": 125,
+        "number": 126,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -73,7 +73,7 @@
     },
     {
         "card_name": "Cyrene",
-        "number": 165,
+        "number": 166,
         "shape": "transform double faced",
         "set": "HSR",
         "rotated": false,
@@ -105,7 +105,7 @@
     },
     {
         "card_name": "Annihilation Gang's Scheme",
-        "number": 126,
+        "number": 127,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -113,7 +113,7 @@
     },
     {
         "card_name": "Abundant Ebon Deer",
-        "number": 158,
+        "number": 159,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -145,7 +145,7 @@
     },
     {
         "card_name": "Firefly",
-        "number": 134,
+        "number": 135,
         "shape": "transform double faced",
         "set": "HSR",
         "rotated": false,
@@ -153,7 +153,7 @@
     },
     {
         "card_name": "Divergent Universe",
-        "number": 168,
+        "number": 169,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -185,7 +185,7 @@
     },
     {
         "card_name": "Qingque, Average Diviner",
-        "number": 144,
+        "number": 145,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -193,7 +193,7 @@
     },
     {
         "card_name": "Eidolon Resonance",
-        "number": 169,
+        "number": 170,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -201,7 +201,7 @@
     },
     {
         "card_name": "Pearl of Appraisal",
-        "number": 29,
+        "number": 28,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -225,7 +225,7 @@
     },
     {
         "card_name": "Strategic Assault Mech",
-        "number": 150,
+        "number": 151,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -233,7 +233,7 @@
     },
     {
         "card_name": "Jiaoqiu, Gastropolitical Harmony",
-        "number": 177,
+        "number": 178,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -241,7 +241,7 @@
     },
     {
         "card_name": "Robin, Charmony's Headliner",
-        "number": 32,
+        "number": 31,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -265,7 +265,7 @@
     },
     {
         "card_name": "Topaz of Debt Retrieval",
-        "number": 154,
+        "number": 155,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -273,7 +273,7 @@
     },
     {
         "card_name": "Punchline",
-        "number": 183,
+        "number": 184,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -281,7 +281,7 @@
     },
     {
         "card_name": "Ruan Mei, Life Architect",
-        "number": 33,
+        "number": 32,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -305,7 +305,7 @@
     },
     {
         "card_name": "Zero Skill, All Grind",
-        "number": 157,
+        "number": 158,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -313,7 +313,7 @@
     },
     {
         "card_name": "Sword Hunter",
-        "number": 187,
+        "number": 188,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -345,7 +345,7 @@
     },
     {
         "card_name": "@SparxiConOfficial",
-        "number": 122,
+        "number": 123,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -353,7 +353,7 @@
     },
     {
         "card_name": "Wrath of the Lightning Lord",
-        "number": 193,
+        "number": 194,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -385,7 +385,7 @@
     },
     {
         "card_name": "Aha Instant",
-        "number": 124,
+        "number": 125,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -393,7 +393,7 @@
     },
     {
         "card_name": "Aftertaste",
-        "number": 159,
+        "number": 160,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -425,7 +425,7 @@
     },
     {
         "card_name": "Asta, Head Researcher",
-        "number": 128,
+        "number": 129,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -433,19 +433,19 @@
     },
     {
         "card_name": "Cauldron Master",
-        "number": 161,
+        "number": 162,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
         "position": "254"
     },
     {
-        "card_name": "Careerist Opportunist",
-        "number": 12,
-        "shape": "normal",
+        "card_name": "Clara",
+        "number": 13,
+        "shape": "transform double faced",
         "set": "HSR",
         "rotated": false,
-        "position": "290"
+        "position": "77"
     },
     {
         "card_name": "Banana Outrage",
@@ -465,7 +465,7 @@
     },
     {
         "card_name": "Borisin Warhead",
-        "number": 129,
+        "number": 130,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -473,19 +473,19 @@
     },
     {
         "card_name": "Celestial Maiden",
-        "number": 162,
+        "number": 163,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
         "position": "95"
     },
     {
-        "card_name": "Clara",
+        "card_name": "Cloud Knight Apprentice",
         "number": 14,
-        "shape": "transform double faced",
+        "shape": "normal",
         "set": "HSR",
         "rotated": false,
-        "position": "77"
+        "position": "243"
     },
     {
         "card_name": "Borrowed Face",
@@ -505,7 +505,7 @@
     },
     {
         "card_name": "Darting Arrow",
-        "number": 130,
+        "number": 131,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -513,19 +513,19 @@
     },
     {
         "card_name": "Cyborg Cowboy",
-        "number": 164,
+        "number": 165,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
         "position": "285"
     },
     {
-        "card_name": "Cloud Knight Apprentice",
+        "card_name": "Daydream",
         "number": 15,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
-        "position": "243"
+        "position": "242"
     },
     {
         "card_name": "Bud of Memory",
@@ -545,7 +545,7 @@
     },
     {
         "card_name": "Dazzling Ninja",
-        "number": 131,
+        "number": 132,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -553,19 +553,19 @@
     },
     {
         "card_name": "Dan Heng of the Astral Express",
-        "number": 166,
+        "number": 167,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
         "position": "2"
     },
     {
-        "card_name": "Daydream",
+        "card_name": "Delusional Theater",
         "number": 16,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
-        "position": "242"
+        "position": "291"
     },
     {
         "card_name": "Dream Bubble",
@@ -585,7 +585,7 @@
     },
     {
         "card_name": "Expansion Chips",
-        "number": 132,
+        "number": 133,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -593,19 +593,19 @@
     },
     {
         "card_name": "Happiness Surgery",
-        "number": 174,
+        "number": 175,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
         "position": "211"
     },
     {
-        "card_name": "Delusional Theater",
-        "number": 17,
+        "card_name": "First Battles",
+        "number": 19,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
-        "position": "291"
+        "position": "247"
     },
     {
         "card_name": "Forgotten Hall",
@@ -625,7 +625,7 @@
     },
     {
         "card_name": "Fashion Street Performer",
-        "number": 133,
+        "number": 134,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -633,19 +633,19 @@
     },
     {
         "card_name": "Harbinger of Death",
-        "number": 175,
+        "number": 176,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
         "position": "252"
     },
     {
-        "card_name": "First Battles",
-        "number": 20,
+        "card_name": "Founding Artist",
+        "number": 21,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
-        "position": "247"
+        "position": "267"
     },
     {
         "card_name": "Fu Xuan, Master Diviner",
@@ -665,7 +665,7 @@
     },
     {
         "card_name": "Heavenly Flare",
-        "number": 136,
+        "number": 137,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -673,19 +673,19 @@
     },
     {
         "card_name": "Malefic Ape",
-        "number": 179,
+        "number": 180,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
         "position": "177"
     },
     {
-        "card_name": "Founding Artist",
+        "card_name": "Gepard, Silvermane's Captain",
         "number": 22,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
-        "position": "267"
+        "position": "132"
     },
     {
         "card_name": "Goodnight",
@@ -705,7 +705,7 @@
     },
     {
         "card_name": "Himeko of the Astral Express",
-        "number": 137,
+        "number": 138,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -713,19 +713,19 @@
     },
     {
         "card_name": "Pom-Pom of the Astral Express",
-        "number": 182,
+        "number": 183,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
         "position": "126"
     },
     {
-        "card_name": "Gepard, Silvermane's Captain",
+        "card_name": "Honor the Fallen",
         "number": 23,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
-        "position": "132"
+        "position": "215"
     },
     {
         "card_name": "Hand of Zagreus",
@@ -745,7 +745,7 @@
     },
     {
         "card_name": "Himeko's Coffee",
-        "number": 138,
+        "number": 139,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -753,19 +753,19 @@
     },
     {
         "card_name": "Star Rail Warp",
-        "number": 186,
+        "number": 187,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
         "position": "52"
     },
     {
-        "card_name": "Honor the Fallen",
+        "card_name": "The Long-Suffering Conductor",
         "number": 24,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
-        "position": "215"
+        "position": "238"
     },
     {
         "card_name": "Intelligence Officer",
@@ -785,7 +785,7 @@
     },
     {
         "card_name": "Pitch-Dark Hook the Great",
-        "number": 143,
+        "number": 144,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -793,19 +793,19 @@
     },
     {
         "card_name": "Swordplay Training",
-        "number": 188,
+        "number": 189,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
         "position": "207"
     },
     {
-        "card_name": "The Long-Suffering Conductor",
+        "card_name": "Luocha, Mysterious Merchant",
         "number": 25,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
-        "position": "238"
+        "position": "128"
     },
     {
         "card_name": "Reject Imperfection",
@@ -825,7 +825,7 @@
     },
     {
         "card_name": "Seele, Butterfly of Tempest",
-        "number": 147,
+        "number": 148,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -833,27 +833,27 @@
     },
     {
         "card_name": "Talisman: Protection",
-        "number": 189,
+        "number": 190,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
         "position": "278"
     },
     {
-        "card_name": "Luocha, Mysterious Merchant",
-        "number": 26,
+        "card_name": "March 7th of the Astral Express",
+        "number": 27,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
-        "position": "128"
+        "position": "1"
     },
     {
-        "card_name": "Sky Titan",
+        "card_name": "Song of the Sea Siren",
         "number": 74,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
-        "position": "232"
+        "position": "272"
     },
     {
         "card_name": "True Sting",
@@ -865,7 +865,7 @@
     },
     {
         "card_name": "Spirit Whisper",
-        "number": 149,
+        "number": 150,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -873,27 +873,27 @@
     },
     {
         "card_name": "Warp Trotter",
-        "number": 191,
+        "number": 192,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
         "position": "82"
     },
     {
-        "card_name": "March 7th of the Astral Express",
-        "number": 28,
+        "card_name": "Silver Rails",
+        "number": 33,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
-        "position": "1"
+        "position": "218"
     },
     {
-        "card_name": "Song of the Sea Siren",
+        "card_name": "Soul Adrift",
         "number": 75,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
-        "position": "272"
+        "position": "289"
     },
     {
         "card_name": "Voracious Officer",
@@ -905,7 +905,7 @@
     },
     {
         "card_name": "Suffer a Thousand Deaths",
-        "number": 151,
+        "number": 152,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -913,27 +913,27 @@
     },
     {
         "card_name": "Yanqing, General's Retainer",
-        "number": 195,
+        "number": 196,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
         "position": "130"
     },
     {
-        "card_name": "Silver Rails",
-        "number": 34,
+        "card_name": "Splendid Opportunist",
+        "number": 37,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
-        "position": "218"
+        "position": "290"
     },
     {
-        "card_name": "Soul Adrift",
-        "number": 76,
+        "card_name": "Titan of the Sky",
+        "number": 79,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
-        "position": "289"
+        "position": "232"
     },
     {
         "card_name": "Weakness Break",
@@ -944,16 +944,16 @@
         "position": "75"
     },
     {
-        "card_name": "Abrade",
-        "number": 123,
+        "card_name": "All-Out Footlight Parade",
+        "number": 122,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
-        "position": "295"
+        "position": "300"
     },
     {
         "card_name": "Cloud Knights",
-        "number": 163,
+        "number": 164,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -984,16 +984,16 @@
         "position": "174"
     },
     {
-        "card_name": "Arbiter of the Lost Abyss",
-        "number": 127,
+        "card_name": "Abrade",
+        "number": 124,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
-        "position": "176"
+        "position": "295"
     },
     {
         "card_name": "Denizens of Abundance",
-        "number": 167,
+        "number": 168,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1024,16 +1024,16 @@
         "position": "276"
     },
     {
-        "card_name": "Furbo Journalist",
-        "number": 135,
+        "card_name": "Arbiter of the Lost Abyss",
+        "number": 128,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
-        "position": "220"
+        "position": "176"
     },
     {
         "card_name": "Endless Rivalry",
-        "number": 170,
+        "number": 171,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1041,7 +1041,7 @@
     },
     {
         "card_name": "Charmony Dove",
-        "number": 13,
+        "number": 12,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1064,16 +1064,16 @@
         "position": "73"
     },
     {
-        "card_name": "Illumination Dragonfish",
-        "number": 139,
+        "card_name": "Furbo Journalist",
+        "number": 136,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
-        "position": "224"
+        "position": "220"
     },
     {
         "card_name": "Exploration Begins",
-        "number": 171,
+        "number": 172,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1081,7 +1081,7 @@
     },
     {
         "card_name": "Essence of Clockwork",
-        "number": 18,
+        "number": 17,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1104,16 +1104,16 @@
         "position": "250"
     },
     {
-        "card_name": "Impulse Draw",
+        "card_name": "Illumination Dragonfish",
         "number": 140,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
-        "position": "286"
+        "position": "224"
     },
     {
         "card_name": "Giant Growth",
-        "number": 172,
+        "number": 173,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1121,7 +1121,7 @@
     },
     {
         "card_name": "Fight With Me",
-        "number": 19,
+        "number": 18,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1144,16 +1144,16 @@
         "position": "8"
     },
     {
-        "card_name": "Initiate Clean-Up",
+        "card_name": "Impulse Draw",
         "number": 141,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
-        "position": "265"
+        "position": "286"
     },
     {
         "card_name": "Graphia Academy Lecturer",
-        "number": 173,
+        "number": 174,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1161,7 +1161,7 @@
     },
     {
         "card_name": "Make Your Move",
-        "number": 27,
+        "number": 26,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1184,16 +1184,16 @@
         "position": "198"
     },
     {
-        "card_name": "Romantic Rendezvous",
-        "number": 145,
+        "card_name": "Initiate Clean-Up",
+        "number": 142,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
-        "position": "63"
+        "position": "265"
     },
     {
         "card_name": "Howling Casket",
-        "number": 176,
+        "number": 177,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1201,7 +1201,7 @@
     },
     {
         "card_name": "Peppy Found Something",
-        "number": 30,
+        "number": 29,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1224,16 +1224,16 @@
         "position": "275"
     },
     {
-        "card_name": "Sableclaw Wolftrooper",
+        "card_name": "Romantic Rendezvous",
         "number": 146,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
-        "position": "94"
+        "position": "63"
     },
     {
         "card_name": "Luminary Wardance",
-        "number": 178,
+        "number": 179,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1241,7 +1241,7 @@
     },
     {
         "card_name": "Silvermane Guards",
-        "number": 35,
+        "number": 34,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1264,16 +1264,16 @@
         "position": "79"
     },
     {
-        "card_name": "Shock",
-        "number": 148,
+        "card_name": "Sableclaw Wolftrooper",
+        "number": 147,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
-        "position": "180"
+        "position": "94"
     },
     {
         "card_name": "Mara-Struck Soldier",
-        "number": 180,
+        "number": 181,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1281,7 +1281,7 @@
     },
     {
         "card_name": "Silvermane Lieutenant",
-        "number": 36,
+        "number": 35,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1304,16 +1304,16 @@
         "position": "80"
     },
     {
-        "card_name": "Ternary Assimilation Unit",
-        "number": 152,
+        "card_name": "Shock",
+        "number": 149,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
-        "position": "85"
+        "position": "180"
     },
     {
         "card_name": "Memosnatcher",
-        "number": 181,
+        "number": 182,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1321,7 +1321,7 @@
     },
     {
         "card_name": "Sky-Faring Helm Master",
-        "number": 37,
+        "number": 36,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1329,7 +1329,7 @@
     },
     {
         "card_name": "Think Twice",
-        "number": 77,
+        "number": 76,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1344,16 +1344,16 @@
         "position": "197"
     },
     {
-        "card_name": "Too Spicy For You",
+        "card_name": "Ternary Assimilation Unit",
         "number": 153,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
-        "position": "181"
+        "position": "85"
     },
     {
         "card_name": "Remains of Voracity",
-        "number": 184,
+        "number": 185,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1369,7 +1369,7 @@
     },
     {
         "card_name": "This World Does Not Welcome You",
-        "number": 78,
+        "number": 77,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1384,16 +1384,16 @@
         "position": "172"
     },
     {
-        "card_name": "Voidranger: Reaver",
-        "number": 155,
+        "card_name": "Too Spicy For You",
+        "number": 154,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
-        "position": "153"
+        "position": "181"
     },
     {
         "card_name": "Shadow Guard",
-        "number": 185,
+        "number": 186,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1409,7 +1409,7 @@
     },
     {
         "card_name": "Time to Twirl",
-        "number": 79,
+        "number": 78,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1424,16 +1424,16 @@
         "position": "274"
     },
     {
-        "card_name": "Voidranger: Trampler",
+        "card_name": "Voidranger: Reaver",
         "number": 156,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
-        "position": "154"
+        "position": "153"
     },
     {
         "card_name": "Thundercoil",
-        "number": 190,
+        "number": 191,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1464,11 +1464,16 @@
         "position": "213"
     },
     {
-        "card_name": "e"
+        "card_name": "Voidranger: Trampler",
+        "number": 157,
+        "shape": "normal",
+        "set": "HSR",
+        "rotated": false,
+        "position": "154"
     },
     {
         "card_name": "Wishpower Overload",
-        "number": 192,
+        "number": 193,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1544,7 +1549,7 @@
     "a->gold",
     {
         "card_name": "Belobog",
-        "number": 199,
+        "number": 200,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1552,7 +1557,7 @@
     },
     {
         "card_name": "Cipher, the Trickery",
-        "number": 201,
+        "number": 202,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1560,7 +1565,7 @@
     },
     {
         "card_name": "Nihilux",
-        "number": 213,
+        "number": 214,
         "shape": "transform double faced",
         "set": "HSR",
         "rotated": false,
@@ -1568,7 +1573,7 @@
     },
     {
         "card_name": "Dan Heng, Cloud Piercing Spear",
-        "number": 204,
+        "number": 205,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1576,7 +1581,7 @@
     },
     {
         "card_name": "Hyacine, the Sky",
-        "number": 211,
+        "number": 212,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1584,7 +1589,7 @@
     },
     {
         "card_name": "Cocolia, Mother of Deception",
-        "number": 202,
+        "number": 203,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1592,7 +1597,7 @@
     },
     {
         "card_name": "Masked Fools",
-        "number": 212,
+        "number": 213,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1600,7 +1605,7 @@
     },
     {
         "card_name": "Phantasmoon Games",
-        "number": 225,
+        "number": 226,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1608,7 +1613,7 @@
     },
     {
         "card_name": "Feixiao, the Lacking General",
-        "number": 207,
+        "number": 208,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1616,7 +1621,7 @@
     },
     {
         "card_name": "Bailu, Healer Lady",
-        "number": 198,
+        "number": 199,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1624,7 +1629,7 @@
     },
     {
         "card_name": "Path of Preservation",
-        "number": 221,
+        "number": 222,
         "shape": "class",
         "set": "HSR",
         "rotated": false,
@@ -1632,7 +1637,7 @@
     },
     {
         "card_name": "Path of Nihility",
-        "number": 220,
+        "number": 221,
         "shape": "class",
         "set": "HSR",
         "rotated": false,
@@ -1640,7 +1645,7 @@
     },
     {
         "card_name": "Path of Elation",
-        "number": 217,
+        "number": 218,
         "shape": "class",
         "set": "HSR",
         "rotated": false,
@@ -1648,7 +1653,7 @@
     },
     {
         "card_name": "Path of the Hunt",
-        "number": 224,
+        "number": 225,
         "shape": "class",
         "set": "HSR",
         "rotated": false,
@@ -1656,7 +1661,7 @@
     },
     {
         "card_name": "Path of Abundance",
-        "number": 215,
+        "number": 216,
         "shape": "class",
         "set": "HSR",
         "rotated": false,
@@ -1670,7 +1675,7 @@
     },
     {
         "card_name": "Sparkle, Masked Fool",
-        "number": 227,
+        "number": 229,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1690,7 +1695,7 @@
     },
     {
         "card_name": "Sparxie, Fool Masked",
-        "number": 228,
+        "number": 230,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1719,7 +1724,7 @@
     },
     {
         "card_name": "The Great Septimus",
-        "number": 210,
+        "number": 211,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1727,7 +1732,7 @@
     },
     {
         "card_name": "Zandar One Kuwabara",
-        "number": 232,
+        "number": 235,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1735,7 +1740,7 @@
     },
     {
         "card_name": "The Swarm",
-        "number": 230,
+        "number": 232,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1743,7 +1748,7 @@
     },
     {
         "card_name": "Unwavering Resolve",
-        "number": 231,
+        "number": 234,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1751,7 +1756,7 @@
     },
     {
         "card_name": "Garden of Recollection",
-        "number": 209,
+        "number": 210,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1759,7 +1764,7 @@
     },
     {
         "card_name": "Past, Present, and Eternal Show",
-        "number": 214,
+        "number": 215,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1767,7 +1772,7 @@
     },
     {
         "card_name": "Dr. Ratio, Mundanite",
-        "number": 205,
+        "number": 206,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1775,7 +1780,7 @@
     },
     {
         "card_name": "Path of Propagation",
-        "number": 222,
+        "number": 223,
         "shape": "class",
         "set": "HSR",
         "rotated": false,
@@ -1783,7 +1788,7 @@
     },
     {
         "card_name": "All Karma Comes Due",
-        "number": 196,
+        "number": 197,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1791,7 +1796,7 @@
     },
     {
         "card_name": "Path of Remembrance",
-        "number": 223,
+        "number": 224,
         "shape": "class",
         "set": "HSR",
         "rotated": false,
@@ -1799,7 +1804,7 @@
     },
     {
         "card_name": "Path of Harmony",
-        "number": 219,
+        "number": 220,
         "shape": "class",
         "set": "HSR",
         "rotated": false,
@@ -1807,29 +1812,39 @@
     },
     {
         "card_name": "Currency Wars",
-        "number": 203,
+        "number": 204,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
         "position": "135"
     },
     {
-        "card_name": "e"
+        "card_name": "Second Rise of Propagation",
+        "number": 228,
+        "shape": "normal",
+        "set": "HSR",
+        "rotated": false,
+        "position": "299"
     },
     {
         "card_name": "Blade, Stellaron Hunter",
-        "number": 200,
+        "number": 201,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
         "position": "5"
     },
     {
-        "card_name": "e"
+        "card_name": "Titan of Reason",
+        "number": 233,
+        "shape": "normal",
+        "set": "HSR",
+        "rotated": false,
+        "position": "298"
     },
     {
         "card_name": "Sunday of the Astral Express",
-        "number": 229,
+        "number": 231,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1837,7 +1852,7 @@
     },
     {
         "card_name": "Path of Erudition",
-        "number": 218,
+        "number": 219,
         "shape": "class",
         "set": "HSR",
         "rotated": false,
@@ -1848,7 +1863,7 @@
     },
     {
         "card_name": "Path of Destruction",
-        "number": 216,
+        "number": 217,
         "shape": "class",
         "set": "HSR",
         "rotated": false,
@@ -1874,7 +1889,7 @@
     },
     {
         "card_name": "Asat Pramad, Sentinel of Time",
-        "number": 197,
+        "number": 198,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1882,7 +1897,7 @@
     },
     {
         "card_name": "Embryo of Philosophy",
-        "number": 206,
+        "number": 207,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1890,7 +1905,7 @@
     },
     {
         "card_name": "Fluffy Across the Blue",
-        "number": 208,
+        "number": 209,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1898,7 +1913,7 @@
     },
     {
         "card_name": "Phantylia, Lord Ravager",
-        "number": 226,
+        "number": 227,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1922,7 +1937,7 @@
     "a->colorless",
     {
         "card_name": "The Astral Express",
-        "number": 234,
+        "number": 237,
         "shape": "leveler",
         "set": "HSR",
         "rotated": false,
@@ -1954,7 +1969,7 @@
     },
     {
         "card_name": "As I've Written",
-        "number": 233,
+        "number": 236,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1970,7 +1985,7 @@
     },
     {
         "card_name": "Daybreak Squadron",
-        "number": 235,
+        "number": 238,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1978,7 +1993,7 @@
     },
     {
         "card_name": "Galactic Baseball Bat",
-        "number": 236,
+        "number": 239,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1986,7 +2001,7 @@
     },
     {
         "card_name": "Hard Chip of Nihility",
-        "number": 237,
+        "number": 240,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1994,7 +2009,7 @@
     },
     {
         "card_name": "Rating Pistol",
-        "number": 239,
+        "number": 242,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -2010,7 +2025,7 @@
     },
     {
         "card_name": "Lordly Trashcan",
-        "number": 238,
+        "number": 241,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -2040,7 +2055,7 @@
     "a->land",
     {
         "card_name": "Amphoreus",
-        "number": 240,
+        "number": 243,
         "shape": "leveler",
         "set": "HSR",
         "rotated": false,
@@ -2048,7 +2063,7 @@
     },
     {
         "card_name": "Jarilo-VI",
-        "number": 242,
+        "number": 245,
         "shape": "leveler",
         "set": "HSR",
         "rotated": false,
@@ -2056,7 +2071,7 @@
     },
     {
         "card_name": "Horizon of Existence",
-        "number": 241,
+        "number": 244,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -2064,7 +2079,7 @@
     },
     {
         "card_name": "Planarcadia",
-        "number": 244,
+        "number": 247,
         "shape": "leveler",
         "set": "HSR",
         "rotated": false,
@@ -2072,7 +2087,7 @@
     },
     {
         "card_name": "The Xianzhou Luofu",
-        "number": 194,
+        "number": 195,
         "shape": "leveler",
         "set": "HSR",
         "rotated": false,
@@ -2086,7 +2101,7 @@
     },
     {
         "card_name": "Penacony",
-        "number": 243,
+        "number": 246,
         "shape": "leveler",
         "set": "HSR",
         "rotated": false,
@@ -2115,7 +2130,7 @@
     },
     {
         "card_name": "Heritage Hall",
-        "number": 250,
+        "number": 253,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -2123,7 +2138,7 @@
     },
     {
         "card_name": "Dreamflux Reef",
-        "number": 248,
+        "number": 251,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -2131,7 +2146,7 @@
     },
     {
         "card_name": "Tavern Lobby",
-        "number": 256,
+        "number": 259,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -2139,7 +2154,7 @@
     },
     {
         "card_name": "Palace of Astrum",
-        "number": 253,
+        "number": 256,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -2147,7 +2162,7 @@
     },
     {
         "card_name": "Court of Tranquility",
-        "number": 247,
+        "number": 250,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -2170,7 +2185,7 @@
     },
     {
         "card_name": "Grand Theater",
-        "number": 249,
+        "number": 252,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -2178,7 +2193,7 @@
     },
     {
         "card_name": "Storage Zone",
-        "number": 255,
+        "number": 258,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -2186,7 +2201,7 @@
     },
     {
         "card_name": "Infested Wasteland",
-        "number": 251,
+        "number": 254,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -2194,7 +2209,7 @@
     },
     {
         "card_name": "Malevolent Metropolis",
-        "number": 252,
+        "number": 255,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -2202,7 +2217,7 @@
     },
     {
         "card_name": "Slumbering Courtyard",
-        "number": 254,
+        "number": 257,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -2225,7 +2240,7 @@
     },
     {
         "card_name": "The Simulated Universe",
-        "number": 245,
+        "number": 248,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -2233,7 +2248,7 @@
     },
     {
         "card_name": "Vibrant Cityscape",
-        "number": 246,
+        "number": 249,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -2265,7 +2280,7 @@
     },
     {
         "card_name": "Forest",
-        "number": 266,
+        "number": 268,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -2273,7 +2288,7 @@
     },
     {
         "card_name": "Mountain",
-        "number": 264,
+        "number": 267,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -2281,7 +2296,7 @@
     },
     {
         "card_name": "Plains",
-        "number": 257,
+        "number": 261,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -2289,7 +2304,7 @@
     },
     {
         "card_name": "Swamp",
-        "number": 261,
+        "number": 264,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -2297,7 +2312,7 @@
     },
     {
         "card_name": "Forest",
-        "number": 265,
+        "number": 269,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -2305,7 +2320,7 @@
     },
     {
         "card_name": "Island",
-        "number": 259,
+        "number": 263,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -2313,7 +2328,7 @@
     },
     {
         "card_name": "Mountain",
-        "number": 263,
+        "number": 266,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -2321,7 +2336,7 @@
     },
     {
         "card_name": "Swamp",
-        "number": 262,
+        "number": 265,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -2329,7 +2344,7 @@
     },
     {
         "card_name": "Island",
-        "number": 260,
+        "number": 262,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -2337,7 +2352,7 @@
     },
     {
         "card_name": "Plains",
-        "number": 258,
+        "number": 260,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -2366,7 +2381,7 @@
     },
     {
         "card_name": "Construct",
-        "number": 7,
+        "number": 8,
         "shape": "token",
         "set": "HSR",
         "rotated": false,
@@ -2374,7 +2389,7 @@
     },
     {
         "card_name": "Construct",
-        "number": 8,
+        "number": 9,
         "shape": "token",
         "set": "HSR",
         "rotated": false,
@@ -2382,7 +2397,7 @@
     },
     {
         "card_name": "Construct",
-        "number": 9,
+        "number": 10,
         "shape": "token",
         "set": "HSR",
         "rotated": false,
@@ -2390,7 +2405,7 @@
     },
     {
         "card_name": "Food",
-        "number": 10,
+        "number": 11,
         "shape": "token",
         "set": "HSR",
         "rotated": false,
@@ -2398,7 +2413,7 @@
     },
     {
         "card_name": "Garmentmaker",
-        "number": 11,
+        "number": 12,
         "shape": "token",
         "set": "HSR",
         "rotated": false,
@@ -2406,7 +2421,7 @@
     },
     {
         "card_name": "Treasure",
-        "number": 12,
+        "number": 13,
         "shape": "token",
         "set": "HSR",
         "rotated": false,
@@ -2445,15 +2460,20 @@
         "position": "212"
     },
     {
-        "card_name": "Plant",
+        "card_name": "Insect",
         "number": 6,
         "shape": "token",
         "set": "HSR",
         "rotated": false,
-        "position": "209"
+        "position": "301"
     },
     {
-        "card_name": "e"
+        "card_name": "Plant",
+        "number": 7,
+        "shape": "token",
+        "set": "HSR",
+        "rotated": false,
+        "position": "209"
     },
     {
         "card_name": "e"

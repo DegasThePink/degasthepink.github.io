@@ -1,4 +1,41 @@
-﻿VERSION 25 CHANGELOG
+﻿VERSION 26 CHANGELOG
+====================
+
+Titan of the Sky added.
+Splendid Opportunist added.
+Titan of Reason added.
+Second Rise of Propagation added.
+All-Out Footlight Parade added.
+Insect added.
+
+Sky Titan removed.
+Careerist Opportunist removed.
+
+Aglaea's Wheelchair
+rules_text: At the beginning of combat on your turn, put a charge counter on this Equipment.
+Equipped creature gets +1/+1 for each counter on this Equipment.
+As long as this Equipment has four or more counters on it, equipped creature has double strike.
+Equip—Pay {3} or remove a counter from Aglaea's Wheelchair. => At the beginning of combat on your turn, put a charge counter on this Equipment.
+Equipped creature gets +1/+1 for each counter on this Equipment.
+As long as this Equipment has four or more counters on it, equipped creature has double strike.
+Equip—Pay {3} or remove a counter from this Equipment.
+
+Treasure
+rules_text: {T}, Sacrifice this token: Add one mana of any color. => {T}, Sacrifice this artifact: Add one mana of any color.
+
+Food
+rules_text: {2}, {T}, Sacrifice this token: You gain 3 life. => {2}, {T}, Sacrifice this artifact: You gain 3 life.
+
+Watchful Cat
+type: Creature — Cat Incarnation => Creature — Cat Incarnation Rogue
+
+Forgotten Hall
+rules_text: Whenever a creature you control leaves the battlefield with counters on it, put those counters on this enchantment.
+{3}{U}: Move all counters from this enchantment to target creature or artifact you control. Sacrifice this enchantment. Activate only as a sorcery. => Whenever a creature you control leaves the battlefield with counters on it, put those counters on this enchantment.
+{3}{U}: Move all counters from this enchantment onto target creature or artifact you control. Sacrifice this enchantment. Activate only as a sorcery.
+
+
+VERSION 25 CHANGELOG
 ====================
 
 Vengeful Ancestor added.
