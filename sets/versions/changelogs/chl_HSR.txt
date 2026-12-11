@@ -1,4 +1,52 @@
-﻿VERSION 24 CHANGELOG
+﻿VERSION 25 CHANGELOG
+====================
+
+Vengeful Ancestor added.
+Silver Rails added.
+Sword Hunter added.
+Soul Adrift added.
+Careerist Opportunist added.
+Delusional Theater added.
+Essence of Clockwork added.
+Expansion Chips added.
+All Karma Comes Due added.
+Abrade added.
+Akivili's Legacy added.
+Forgotten Hall added.
+
+Food Stall Owner removed.
+Star Rail removed.
+
+March 7th of the Astral Express
+rules_text: Reach
+Whenever one or more counters are removed from a permanent during your turn, you may put a stun counter on target creature. => First strike, reach
+Whenever one or more counters are removed from a permanent during your turn, you may put a stun counter on target creature.
+
+Blade, Stellaron Hunter
+rules_text: As long as it's your turn, Blade has indestructible.
+As long as your life total is less than half your starting life total, Blade has double strike. => First strike
+As long as it's your turn, Blade has indestructible.
+As long as your life total is half your starting life total or less, Blade has double strike.
+
+Exploration Begins
+rules_text: [i]Trailblaze[/i] — Search your library for a land card with a basic land type or a Planet card, reveal it, then shuffle. If an opponent lost life during combat this turn, put that card onto the battlefield tapped. Otherwise, put it into your hand.” => [i]Trailblaze[/i] — Search your library for a land card with a basic land type or a Planet card, reveal it, then shuffle. If an opponent lost life during combat this turn, put that card onto the battlefield tapped. Otherwise, put it into your hand.
+
+Transactional Recovery
+cost: {3}{W} => {2}{W}
+
+Automaton Beetle
+cost: {2}{W} => {1}{W}
+
+Pom-Pom of the Astral Express
+type: Legendary Creature — Beast Pilot Nameless => Legendary Creature — Beast Nameless Pilot
+rules_text: Whenever a permanent you control enters tapped, you may tap another untapped permanent you control. If you do, untap the entering permanent. => [i]Trailblaze[/i] — Whenever a permanent you control enters tapped, untap it if you trailblazed this turn. If you didn't, you may tap another untapped permanent you control. If you do, untap the entering permanent. [i](You trailblaze the first time an opponent loses life during each combat on your turn.)[/i]
+flavor_text: [i]“That's what a professional conductor should do!”[/i] => [i][/i]
+
+Cyborg Cowboy
+flavor_text: [i]“This is some fudgin' fine weather we're “havin'.”[/i] => [i]“This is some fudgin' fine weather we're havin'.”[/i]
+
+
+VERSION 24 CHANGELOG
 ====================
 
 Impulse Draw added.
