@@ -1,4 +1,11 @@
-﻿VERSION 26 CHANGELOG
+﻿VERSION 27 CHANGELOG
+====================
+
+Baiheng, Foxian Traveler added.
+
+
+
+VERSION 26 CHANGELOG
 ====================
 
 Titan of the Sky added.

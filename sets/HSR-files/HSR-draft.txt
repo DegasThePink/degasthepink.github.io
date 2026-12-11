@@ -35,7 +35,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{1}{G}{W}",
 			"type": "Legendary Creature — Dragon Doctor",
-			"collector_number": "199",
+			"collector_number": "200",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/3.png"
 			}
@@ -55,7 +55,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{1}{R}{W}",
 			"type": "Legendary Creature — Human Warrior Rogue",
-			"collector_number": "201",
+			"collector_number": "202",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/5.png"
 			}
@@ -65,7 +65,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{W}{B}",
 			"type": "Legendary Creature — Angel Nameless",
-			"collector_number": "231",
+			"collector_number": "232",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/6.png"
 			}
@@ -105,7 +105,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{2}{B}{R}",
 			"type": "Legendary Creature — Human Performer",
-			"collector_number": "229",
+			"collector_number": "230",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/10.png"
 			}
@@ -115,7 +115,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "248",
+			"collector_number": "249",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/11.png"
 			}
@@ -135,7 +135,7 @@
 			"rarity": "mythic",
 			"mana_cost": "{4}",
 			"type": "Legendary Artifact — Spacecraft",
-			"collector_number": "237",
+			"collector_number": "238",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/13.png"
 			}
@@ -185,7 +185,7 @@
 			"rarity": "rare",
 			"mana_cost": "",
 			"type": "Land — Planet",
-			"collector_number": "246",
+			"collector_number": "247",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/18.png"
 			}
@@ -195,7 +195,7 @@
 			"rarity": "rare",
 			"mana_cost": "",
 			"type": "Land — Planet",
-			"collector_number": "245",
+			"collector_number": "246",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/19.png"
 			}
@@ -205,7 +205,7 @@
 			"rarity": "rare",
 			"mana_cost": "",
 			"type": "Land — Planet",
-			"collector_number": "243",
+			"collector_number": "244",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/20.png"
 			}
@@ -225,7 +225,7 @@
 			"rarity": "rare",
 			"mana_cost": "",
 			"type": "Land — Planet",
-			"collector_number": "247",
+			"collector_number": "248",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/22.png"
 			}
@@ -295,7 +295,7 @@
 			"rarity": "rare",
 			"mana_cost": "{1}",
 			"type": "Legendary Artifact",
-			"collector_number": "236",
+			"collector_number": "237",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/29.png"
 			}
@@ -315,7 +315,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{R}{G}",
 			"type": "Legendary Enchantment — Class",
-			"collector_number": "225",
+			"collector_number": "226",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/31.png"
 			}
@@ -325,7 +325,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{B}{R}",
 			"type": "Legendary Enchantment — Class",
-			"collector_number": "218",
+			"collector_number": "219",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/32.png"
 			}
@@ -335,7 +335,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{G}{W}",
 			"type": "Legendary Enchantment — Class",
-			"collector_number": "216",
+			"collector_number": "217",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/33.png"
 			}
@@ -345,7 +345,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{W}{B}",
 			"type": "Legendary Enchantment — Class",
-			"collector_number": "220",
+			"collector_number": "221",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/34.png"
 			}
@@ -355,7 +355,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{U}{B}",
 			"type": "Legendary Enchantment — Class",
-			"collector_number": "221",
+			"collector_number": "222",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/35.png"
 			}
@@ -365,7 +365,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{G}{U}",
 			"type": "Legendary Enchantment — Class",
-			"collector_number": "224",
+			"collector_number": "225",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/36.png"
 			}
@@ -375,7 +375,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{R}{W}",
 			"type": "Legendary Enchantment — Class",
-			"collector_number": "217",
+			"collector_number": "218",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/37.png"
 			}
@@ -385,7 +385,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{B}{G}",
 			"type": "Legendary Enchantment — Class",
-			"collector_number": "223",
+			"collector_number": "224",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/38.png"
 			}
@@ -395,7 +395,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{W}{U}",
 			"type": "Legendary Enchantment — Class",
-			"collector_number": "222",
+			"collector_number": "223",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/39.png"
 			}
@@ -415,7 +415,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{U}{R}",
 			"type": "Legendary Enchantment — Class",
-			"collector_number": "219",
+			"collector_number": "220",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/41.png"
 			}
@@ -455,7 +455,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{2}",
 			"type": "Artifact",
-			"collector_number": "240",
+			"collector_number": "241",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/45.png"
 			}
@@ -529,7 +529,7 @@
 			"rarity": "rare",
 			"mana_cost": "{2}{B}{G}",
 			"type": "Creature — Insect",
-			"collector_number": "232",
+			"collector_number": "233",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/53.png"
 			}
@@ -606,7 +606,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{2}{B}{R}",
 			"type": "Legendary Creature — Human Performer",
-			"collector_number": "230",
+			"collector_number": "231",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/61.png"
 			}
@@ -700,7 +700,7 @@
 			"rarity": "rare",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "244",
+			"collector_number": "245",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/71.png"
 			}
@@ -817,7 +817,7 @@
 			"rarity": "common",
 			"mana_cost": "{6}",
 			"type": "Artifact Creature — Spirit",
-			"collector_number": "241",
+			"collector_number": "242",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/83.png"
 			}
@@ -874,7 +874,7 @@
 			"rarity": "rare",
 			"mana_cost": "{4}{R}{G}",
 			"type": "Legendary Creature — Fox Incarnation Soldier",
-			"collector_number": "208",
+			"collector_number": "209",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/89.png"
 			}
@@ -884,7 +884,7 @@
 			"rarity": "rare",
 			"mana_cost": "{2}{R}{G}{W}",
 			"type": "Legendary Creature — Horror Incarnation",
-			"collector_number": "227",
+			"collector_number": "228",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/90.png"
 			}
@@ -894,7 +894,7 @@
 			"rarity": "mythic",
 			"mana_cost": "{1}{B}{R}",
 			"type": "Enchantment — Plan",
-			"collector_number": "226",
+			"collector_number": "227",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/91.png"
 			}
@@ -904,7 +904,7 @@
 			"rarity": "mythic",
 			"mana_cost": "{B}{R}",
 			"type": "Legendary Creature — Avatar",
-			"collector_number": "214",
+			"collector_number": "215",
 			"back": {
 				"name": "Aha, Aeon of Elation",
 				"type": "Legendary Creature — Avatar",
@@ -991,7 +991,7 @@
 			"rarity": "rare",
 			"mana_cost": "{2}{R}{G}",
 			"type": "Legendary Creature — Dragon Demigod Nameless",
-			"collector_number": "205",
+			"collector_number": "206",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/101.png"
 			}
@@ -1001,7 +1001,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Basic Land — Forest",
-			"collector_number": "268",
+			"collector_number": "270",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/102.png"
 			}
@@ -1011,7 +1011,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Basic Land — Mountain",
-			"collector_number": "267",
+			"collector_number": "268",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/103.png"
 			}
@@ -1021,7 +1021,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Basic Land — Plains",
-			"collector_number": "261",
+			"collector_number": "262",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/104.png"
 			}
@@ -1031,7 +1031,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Basic Land — Swamp",
-			"collector_number": "264",
+			"collector_number": "266",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/105.png"
 			}
@@ -1061,7 +1061,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Basic Land — Mountain",
-			"collector_number": "266",
+			"collector_number": "267",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/108.png"
 			}
@@ -1081,7 +1081,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Basic Land — Island",
-			"collector_number": "262",
+			"collector_number": "264",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/110.png"
 			}
@@ -1091,7 +1091,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Basic Land — Plains",
-			"collector_number": "260",
+			"collector_number": "261",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/111.png"
 			}
@@ -1101,7 +1101,7 @@
 			"rarity": "rare",
 			"mana_cost": "{G}{U}",
 			"type": "Enchantment",
-			"collector_number": "210",
+			"collector_number": "211",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/112.png"
 			}
@@ -1138,7 +1138,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{5}{W}{B}",
 			"type": "Sorcery",
-			"collector_number": "215",
+			"collector_number": "216",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/116.png"
 			}
@@ -1178,7 +1178,7 @@
 			"rarity": "rare",
 			"mana_cost": "{2}{U}{R}",
 			"type": "Legendary Creature — Human Scientist",
-			"collector_number": "206",
+			"collector_number": "207",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/120.png"
 			}
@@ -1218,7 +1218,7 @@
 			"rarity": "rare",
 			"mana_cost": "{3}{U}{B}",
 			"type": "Legendary Creature — Demigod Rogue",
-			"collector_number": "202",
+			"collector_number": "203",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/124.png"
 			}
@@ -1308,7 +1308,7 @@
 			"rarity": "mythic",
 			"mana_cost": "{U}{R}",
 			"type": "Legendary Artifact Creature — Robot Incarnation Scientist",
-			"collector_number": "235",
+			"collector_number": "236",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/133.png"
 			}
@@ -1318,7 +1318,7 @@
 			"rarity": "rare",
 			"mana_cost": "{2}{G}{W}",
 			"type": "Legendary Creature — Demigod Cleric",
-			"collector_number": "212",
+			"collector_number": "213",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/134.png"
 			}
@@ -1328,7 +1328,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{1}{U}{R}",
 			"type": "Enchantment — Plan",
-			"collector_number": "204",
+			"collector_number": "205",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/135.png"
 			}
@@ -1338,7 +1338,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "249",
+			"collector_number": "250",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/136.png"
 			}
@@ -1365,7 +1365,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land — Mountain Forest",
-			"collector_number": "256",
+			"collector_number": "257",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/139.png"
 			}
@@ -1375,7 +1375,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land — Swamp Mountain",
-			"collector_number": "259",
+			"collector_number": "260",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/140.png"
 			}
@@ -1385,7 +1385,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land — Forest Plains",
-			"collector_number": "250",
+			"collector_number": "251",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/141.png"
 			}
@@ -1395,7 +1395,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land — Island Mountain",
-			"collector_number": "258",
+			"collector_number": "259",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/142.png"
 			}
@@ -1405,7 +1405,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land — Plains Swamp",
-			"collector_number": "252",
+			"collector_number": "253",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/143.png"
 			}
@@ -1415,7 +1415,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land — Forest Island",
-			"collector_number": "257",
+			"collector_number": "258",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/144.png"
 			}
@@ -1425,7 +1425,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land — Mountain Plains",
-			"collector_number": "255",
+			"collector_number": "256",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/145.png"
 			}
@@ -1435,7 +1435,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land — Swamp Forest",
-			"collector_number": "254",
+			"collector_number": "255",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/146.png"
 			}
@@ -1445,7 +1445,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land — Plains Island",
-			"collector_number": "253",
+			"collector_number": "254",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/147.png"
 			}
@@ -1455,7 +1455,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land — Island Swamp",
-			"collector_number": "251",
+			"collector_number": "252",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/148.png"
 			}
@@ -1525,7 +1525,7 @@
 			"rarity": "rare",
 			"mana_cost": "{2}{W}{W}{B}{B}",
 			"type": "Legendary Artifact Creature — Incarnation Construct",
-			"collector_number": "211",
+			"collector_number": "212",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/155.png"
 			}
@@ -1535,7 +1535,7 @@
 			"rarity": "mythic",
 			"mana_cost": "{5}{U}{B}{R}",
 			"type": "Legendary Creature — Avatar",
-			"collector_number": "207",
+			"collector_number": "208",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/156.png"
 			}
@@ -1545,7 +1545,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{3}{W}{U}",
 			"type": "Legendary Creature — Horror",
-			"collector_number": "203",
+			"collector_number": "204",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/157.png"
 			}
@@ -1705,7 +1705,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{4}",
 			"type": "Artifact",
-			"collector_number": "242",
+			"collector_number": "243",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/173.png"
 			}
@@ -1855,7 +1855,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{3}",
 			"type": "Artifact Creature — Human Illusion",
-			"collector_number": "238",
+			"collector_number": "239",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/188.png"
 			}
@@ -1865,7 +1865,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{1}{W}{U}",
 			"type": "Enchantment — Plan",
-			"collector_number": "200",
+			"collector_number": "201",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/189.png"
 			}
@@ -1975,7 +1975,7 @@
 			"rarity": "rare",
 			"mana_cost": "{1}{U}{R}{W}",
 			"type": "Enchantment",
-			"collector_number": "209",
+			"collector_number": "210",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/200.png"
 			}
@@ -2285,7 +2285,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{1}{U}{B}",
 			"type": "Creature — Performer",
-			"collector_number": "213",
+			"collector_number": "214",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/231.png"
 			}
@@ -2465,7 +2465,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{3}",
 			"type": "Artifact — Equipment",
-			"collector_number": "239",
+			"collector_number": "240",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/249.png"
 			}
@@ -2675,7 +2675,7 @@
 			"rarity": "rare",
 			"mana_cost": "{3}{R}{W}",
 			"type": "Instant",
-			"collector_number": "234",
+			"collector_number": "235",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/270.png"
 			}
@@ -2955,7 +2955,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{2}{G}{U}",
 			"type": "Creature — Illusion Plant God",
-			"collector_number": "233",
+			"collector_number": "234",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/298.png"
 			}
@@ -2965,7 +2965,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{1}{B}{G}",
 			"type": "Enchantment",
-			"collector_number": "228",
+			"collector_number": "229",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/299.png"
 			}
@@ -2988,6 +2988,16 @@
 			"collector_number": "6",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/301.png"
+			}
+		},
+		{
+			"name": "Baiheng, Foxian Traveler",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{R}{G}",
+			"type": "Legendary Creature — Fox Nameless Pilot",
+			"collector_number": "199",
+			"image_uris": {
+				"en": "https://degasthepink.github.io/sets/HSR-files/img/302.png"
 			}
 		}
 	]
@@ -3170,6 +3180,7 @@
 	4 Forgotten Hall
 	4 Titan of Reason
 	4 Second Rise of Propagation
+	4 Baiheng, Foxian Traveler
 [common(6)]
 	8 Herta Puppet
 	8 Iron Cavalry
@@ -3578,6 +3589,7 @@
 	6 Titan of Reason
 	6 Second Rise of Propagation
 	12 All-Out Footlight Parade
+	6 Baiheng, Foxian Traveler
 [wildcard(1)]
 	6 Herta Puppet
 	15 March 7th of the Astral Express
@@ -3828,6 +3840,7 @@
 	15 Titan of Reason
 	15 Second Rise of Propagation
 	6 All-Out Footlight Parade
+	15 Baiheng, Foxian Traveler
 [land(1)]
 	1 Forest
 	1 Mountain
