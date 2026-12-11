@@ -825,7 +825,7 @@
 		{
 			"name": "Automaton Beetle",
 			"rarity": "common",
-			"mana_cost": "{1}{W}",
+			"mana_cost": "{2}{W}",
 			"type": "Artifact Creature — Robot",
 			"collector_number": "9",
 			"image_uris": {
@@ -2223,7 +2223,7 @@
 		{
 			"name": "Divergent Universe",
 			"rarity": "rare",
-			"mana_cost": "{1}{G}",
+			"mana_cost": "{2}{G}",
 			"type": "Enchantment",
 			"collector_number": "169",
 			"image_uris": {
@@ -2543,7 +2543,7 @@
 		{
 			"name": "Tonal Harmony",
 			"rarity": "common",
-			"mana_cost": "{1}{W}",
+			"mana_cost": "{2}{W}",
 			"type": "Instant",
 			"collector_number": "39",
 			"image_uris": {

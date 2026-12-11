@@ -1,4 +1,67 @@
-﻿VERSION 27 CHANGELOG
+﻿VERSION 28 CHANGELOG
+====================
+
+
+
+Fight With Me
+rules_text: [i]Trailblaze[/i] — Put a +1/+1 counter on each creature you control. If an opponent lost life during combat this turn, proliferate. => [i]Trailblaze[/i] — Put a +1/+1 counter on each creature you control. If you trailblazed this turn, proliferate. [i](You trailblaze the first time an opponent loses life during each combat on your turn.)[/i]
+
+Fluffy, the Galactic Baseballer
+rules_text: {1}, {T}: Add one mana of any color.
+[i]Grandeur[/i] — Discard another card named Fluffy, the Galactic Baseballer: Move a counter from target creature you control onto another target creature you control. Activate only as a sorcery. => Fluffy enters with a +1/+1 counter on it.
+{1}, {T}: Add one mana of any color.
+[i]Grandeur[/i] — Discard another card named Fluffy, the Galactic Baseballer: Put a +1/+1 counter on target creature you control. Activate only as a sorcery.
+
+Exploration Begins
+rules_text: [i]Trailblaze[/i] — Search your library for a land card with a basic land type or a Planet card, reveal it, then shuffle. If an opponent lost life during combat this turn, put that card onto the battlefield tapped. Otherwise, put it into your hand. => [i]Trailblaze[/i] — Search your library for a land card with a basic land type or a Planet card, reveal it, then shuffle. If you trailblazed this turn, put that card onto the battlefield tapped. Otherwise, put it into your hand. [i](You trailblaze the first time an opponent loses life during each combat on your turn.)[/i]
+flavor_text: [i]“Come back when you've got the time. Pom-Pom has some things for you.”
+—Pom-Pom[/i] => [i][/i]
+
+Automaton Beetle
+cost: {1}{W} => {2}{W}
+
+Heavenly Flare
+rules_text: [i]Trailblaze[/i] — Heavenly Flare deals 2 damage to each creature you don't control. If an opponent lost life during combat this turn, draw a card. => [i]Trailblaze[/i] — Heavenly Flare deals 2 damage to each creature you don't control. If you trailblazed this turn, draw a card. [i](You trailblaze the first time an opponent loses life during each combat on your turn.)[/i]
+
+Synthetic Black Hole
+rules_text: [i]Trailblaze[/i] — Target player discards a card. If an opponent lost life during combat this turn, draw a card. => [i]Trailblaze[/i] — Target player discards a card. If you trailblazed this turn, draw a card. [i](You trailblaze the first time an opponent loses life during each combat on your turn.)[/i]
+
+Thundercoil
+pt: 5/5 => 4/4
+
+Analyzing Potential Futures
+rules_text: [i]Trailblaze[/i] — Look at the top five cards of your library, then put them back in any order. If an opponent lost life during combat this turn, surveil 5 instead.
+Flashback {2}{U} [i](You may cast this card from your graveyard for its flashback cost. Then exile it.)[/i] => [i]Trailblaze[/i] — Look at the top five cards of your library, then put them back in any order. If you trailblazed this turn, surveil 5 instead. [i](You trailblaze the first time an opponent loses life during each combat on your turn.)[/i]
+Flashback {2}{U} [i](You may cast this card from your graveyard for its flashback cost. Then exile it.)[/i]
+flavor_text: [i]“Facing the Lord Ravager Irontomb, that is the safest path among all possibilities.”
+—Kafka[/i] => [i][/i]
+
+Divergent Universe
+cost: {1}{G} => {2}{G}
+rules_text: [i]Landfall[/i] — Whenever a land you control enters, surveil 1. Trailblaze. [i](Abilities that trigger whenever you trailblaze trigger.)[/i] => [i]Trailblaze[/i] — Whenever you trailblaze, search your library for a basic land card, put it onto the battlefield tapped, then shuffle. [i](You trailblaze the first time an opponent loses life during each combat on your turn.)[/i]
+
+Tonal Harmony
+cost: {1}{W} => {2}{W}
+
+Attentive Mixologist
+rules_text: [i]Trailblaze[/i] — At the beginning of your end step, if an opponent lost life during combat this turn, draw a card, then discard a card. => [i]Trailblaze[/i] — At the beginning of your end step, if you trailblazed this turn, draw a card, then discard a card. [i](You trailblaze the first time an opponent loses life during each combat on your turn.)[/i]
+
+Ashen Detective
+rules_text: {3}{B}, {T}: Draw a card and lose 1 life. This ability costs {1} less to activate for each tapped creature your opponents control. => {3}{B}, {T}: Draw a card and you lose 1 life. This ability costs {1} less to activate for each tapped creature your opponents control.
+
+Impulse Draw
+rules_text: [i]Trailblaze[/i] — Exile the top two cards of your library. Exile the top three instead if an opponent lost life during combat this turn. Until the end of your next turn, you may play those cards. => [i]Trailblaze[/i] — Exile the top two cards of your library. Exile the top three instead if you trailblazed this turn. Until the end of your next turn, you may play those cards. [i](You trailblaze the first time an opponent loses life during each combat on your turn.)[/i]
+flavor_text: [i]“I've also written tons of fanfiction. From unauthorized Aeon histories to juicy trailblaze gossip, every single one was a smash hit.”
+—Nihilux[/i] => [i]“I've also written tons of fanfiction. From unauthorized Aeon histories to juicy trailblaze gossip.”
+—Nihilux[/i]
+
+Akivili's Legacy
+rules_text: [i]Trailblaze[/i] — This spell costs {2} less to cast if an opponent lost life during combat this turn.
+Search your library and/or graveyard for a Nameless creature card, reveal it, and put it into your hand. If you search your library this way, shuffle. => [i]Trailblaze[/i] — This spell costs {2} less to cast if you trailblazed this turn. [i](You trailblaze the first time an opponent loses life during each combat on your turn.)[/i]
+Search your library and/or graveyard for a Nameless creature card, reveal it, and put it into your hand. If you search your library this way, shuffle.
+
+
+VERSION 27 CHANGELOG
 ====================
 
 Baiheng, Foxian Traveler added.

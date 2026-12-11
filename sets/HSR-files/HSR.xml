@@ -290,7 +290,7 @@ Draw a card.</text>
 		</card>
 		<card>
 			<name>Fight With Me</name>
-			<text>Trailblaze — Put a +1/+1 counter on each creature you control. If an opponent lost life during combat this turn, proliferate.</text>
+			<text>Trailblaze — Put a +1/+1 counter on each creature you control. If you trailblazed this turn, proliferate. (You trailblaze the first time an opponent loses life during each combat on your turn.)</text>
 			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/16.png" num="18">HSR</set>
 			<prop>
 				<layout>normal</layout>
@@ -531,8 +531,9 @@ Whenever Kafka deals combat damage to a player, that player gets two bleed count
 		</card>
 		<card>
 			<name>Fluffy, the Galactic Baseballer</name>
-			<text>{1}, {T}: Add one mana of any color.
-Grandeur — Discard another card named Fluffy, the Galactic Baseballer: Move a counter from target creature you control onto another target creature you control. Activate only as a sorcery.</text>
+			<text>Fluffy enters with a +1/+1 counter on it.
+{1}, {T}: Add one mana of any color.
+Grandeur — Discard another card named Fluffy, the Galactic Baseballer: Put a +1/+1 counter on target creature you control. Activate only as a sorcery.</text>
 			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/30.png" num="2">HSR</set>
 			<prop>
 				<layout>normal</layout>
@@ -946,7 +947,7 @@ Whenever Cyrene attacks, you may choose a kind of counter among creatures you co
 		</card>
 		<card>
 			<name>Exploration Begins</name>
-			<text>Trailblaze — Search your library for a land card with a basic land type or a Planet card, reveal it, then shuffle. If an opponent lost life during combat this turn, put that card onto the battlefield tapped. Otherwise, put it into your hand.</text>
+			<text>Trailblaze — Search your library for a land card with a basic land type or a Planet card, reveal it, then shuffle. If you trailblazed this turn, put that card onto the battlefield tapped. Otherwise, put it into your hand. (You trailblaze the first time an opponent loses life during each combat on your turn.)</text>
 			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/51.png" num="172">HSR</set>
 			<prop>
 				<layout>normal</layout>
@@ -1544,8 +1545,8 @@ Basic landcycling {2} ({2}, Discard this card: Search your library for a basic l
 				<side>front</side>
 				<type>Artifact Creature — Robot</type>
 				<maintype>Creature</maintype>
-				<manacost>1W</manacost>
-				<cmc>2</cmc>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
 				<colors>W</colors>
 				<coloridentity>W</coloridentity>
 				<pt>2/2</pt>
@@ -3045,7 +3046,7 @@ Darting Arrow deals 5 damage to target creature. If that creature would die this
 		</card>
 		<card>
 			<name>Heavenly Flare</name>
-			<text>Trailblaze — Heavenly Flare deals 2 damage to each creature you don&apos;t control. If an opponent lost life during combat this turn, draw a card.</text>
+			<text>Trailblaze — Heavenly Flare deals 2 damage to each creature you don&apos;t control. If you trailblazed this turn, draw a card. (You trailblaze the first time an opponent loses life during each combat on your turn.)</text>
 			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/171.png" num="137">HSR</set>
 			<prop>
 				<layout>normal</layout>
@@ -3061,7 +3062,7 @@ Darting Arrow deals 5 damage to target creature. If that creature would die this
 		</card>
 		<card>
 			<name>Synthetic Black Hole</name>
-			<text>Trailblaze — Target player discards a card. If an opponent lost life during combat this turn, draw a card.</text>
+			<text>Trailblaze — Target player discards a card. If you trailblazed this turn, draw a card. (You trailblaze the first time an opponent loses life during each combat on your turn.)</text>
 			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/172.png" num="114">HSR</set>
 			<prop>
 				<layout>normal</layout>
@@ -3174,7 +3175,7 @@ Whenever this creature blocks, it loses defender and gains trample.</text>
 				<cmc>5</cmc>
 				<colors>G</colors>
 				<coloridentity>G</coloridentity>
-				<pt>5/5</pt>
+				<pt>4/4</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
@@ -3547,7 +3548,7 @@ Whenever you cast a historic spell, create a Treasure token.</text>
 		</card>
 		<card>
 			<name>Analyzing Potential Futures</name>
-			<text>Trailblaze — Look at the top five cards of your library, then put them back in any order. If an opponent lost life during combat this turn, surveil 5 instead.
+			<text>Trailblaze — Look at the top five cards of your library, then put them back in any order. If you trailblazed this turn, surveil 5 instead. (You trailblaze the first time an opponent loses life during each combat on your turn.)
 Flashback {2}{U} (You may cast this card from your graveyard for its flashback cost. Then exile it.)</text>
 			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/201.png" num="46">HSR</set>
 			<prop>
@@ -3964,15 +3965,15 @@ End the turn. Take an extra turn after this one. (Exile all spells and abilities
 		</card>
 		<card>
 			<name>Divergent Universe</name>
-			<text>Landfall — Whenever a land you control enters, surveil 1. Trailblaze. (Abilities that trigger whenever you trailblaze trigger.)</text>
+			<text>Trailblaze — Whenever you trailblaze, search your library for a basic land card, put it onto the battlefield tapped, then shuffle. (You trailblaze the first time an opponent loses life during each combat on your turn.)</text>
 			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/225.png" num="169">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
 				<type>Enchantment</type>
 				<maintype>Enchantment</maintype>
-				<manacost>1G</manacost>
-				<cmc>2</cmc>
+				<manacost>2G</manacost>
+				<cmc>3</cmc>
 				<colors>G</colors>
 				<coloridentity>G</coloridentity>
 			</prop>
@@ -4521,8 +4522,8 @@ Whenever enchanted creature is dealt damage, it deals that much damage to each o
 				<side>front</side>
 				<type>Instant</type>
 				<maintype>Instant</maintype>
-				<manacost>1W</manacost>
-				<cmc>2</cmc>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
 				<colors>W</colors>
 				<coloridentity>W</coloridentity>
 			</prop>
@@ -4718,7 +4719,7 @@ Counter target spell unless its controller pays {2}. Counter that spell unless i
 		</card>
 		<card>
 			<name>Attentive Mixologist</name>
-			<text>Trailblaze — At the beginning of your end step, if an opponent lost life during combat this turn, draw a card, then discard a card.</text>
+			<text>Trailblaze — At the beginning of your end step, if you trailblazed this turn, draw a card, then discard a card. (You trailblaze the first time an opponent loses life during each combat on your turn.)</text>
 			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/269.png" num="48">HSR</set>
 			<prop>
 				<layout>normal</layout>
@@ -4838,7 +4839,7 @@ Whenever enchanted creature deals combat damage to a player, that player gets tw
 		</card>
 		<card>
 			<name>Ashen Detective</name>
-			<text>{3}{B}, {T}: Draw a card and lose 1 life. This ability costs {1} less to activate for each tapped creature your opponents control.</text>
+			<text>{3}{B}, {T}: Draw a card and you lose 1 life. This ability costs {1} less to activate for each tapped creature your opponents control.</text>
 			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/276.png" num="85">HSR</set>
 			<prop>
 				<layout>normal</layout>
@@ -5011,7 +5012,7 @@ Flashback {3}{U} (You may cast this card from your graveyard for its flashback c
 		</card>
 		<card>
 			<name>Impulse Draw</name>
-			<text>Trailblaze — Exile the top two cards of your library. Exile the top three instead if an opponent lost life during combat this turn. Until the end of your next turn, you may play those cards.</text>
+			<text>Trailblaze — Exile the top two cards of your library. Exile the top three instead if you trailblazed this turn. Until the end of your next turn, you may play those cards. (You trailblaze the first time an opponent loses life during each combat on your turn.)</text>
 			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/286.png" num="141">HSR</set>
 			<prop>
 				<layout>normal</layout>
@@ -5181,7 +5182,7 @@ Put a double strike counter on target creature you control.</text>
 		</card>
 		<card>
 			<name>Akivili&apos;s Legacy</name>
-			<text>Trailblaze — This spell costs {2} less to cast if an opponent lost life during combat this turn.
+			<text>Trailblaze — This spell costs {2} less to cast if you trailblazed this turn. (You trailblaze the first time an opponent loses life during each combat on your turn.)
 Search your library and/or graveyard for a Nameless creature card, reveal it, and put it into your hand. If you search your library this way, shuffle.</text>
 			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/296.png" num="7">HSR</set>
 			<prop>
