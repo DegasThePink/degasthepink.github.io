@@ -1,4 +1,142 @@
-﻿VERSION 28 CHANGELOG
+﻿VERSION 29 CHANGELOG
+====================
+
+Starblazer added.
+The Old Express Crew added.
+Ancient Witness added.
+Dragon of Permanence added.
+Nymph Collectibles added.
+Exit the Stage added.
+Memory Exchange added.
+Evernight's Veil added.
+The Tavern added.
+Business Decisions added.
+Conquering For Profits added.
+
+Great Heliobus removed.
+
+Himeko of the Astral Express
+rules_text: First strike
+[i]Trailblaze[/i] — Whenever you trailblaze, creatures you control get +1/+0 until end of turn. [i](You trailblaze the first time an opponent loses life during each combat on your turn.)[/i] => First strike
+Whenever you trailblaze, creatures you control get +1/+0 until end of turn. [i](You trailblaze the first time an opponent loses life during each combat on your turn.)[/i]
+
+All In!
+flavor_text: [i]“Bust? Or maybe I'll take it all!”[/i] => [i]“Bust? Or maybe I'll take it all!”
+—Aventurine[/i]
+
+Fight With Me
+rules_text: [i]Trailblaze[/i] — Put a +1/+1 counter on each creature you control. If you trailblazed this turn, proliferate. [i](You trailblaze the first time an opponent loses life during each combat on your turn.)[/i] => Put a +1/+1 counter on each creature you control. If you trailblazed this turn, proliferate. [i](You trailblaze the first time an opponent loses life during each combat on your turn.)[/i]
+
+Zero Skill, All Grind
+rules_text: [i]Trailblaze[/i] — Whenever you trailblaze, you get an experience counter. [i](You trailblaze the first time an opponent loses life during each combat on your turn.)[/i]
+Creatures you control get +1/+1 for each experience counter you have. => Whenever you trailblaze, you get an experience counter. [i](You trailblaze the first time an opponent loses life during each combat on your turn.)[/i]
+Creatures you control get +1/+1 for each experience counter you have.
+
+Herta Space Station
+rules_text: Whenever you draw a card, put a charge counter on this Spacecraft.
+Station [i](Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery.)[/i]
+[level 8+] Flying, vigilance
+[i]Trailblaze[/i] — Whenever you trailblaze, draw a card. [i](You trailblaze the first time an opponent loses life during each combat on your turn.)[/i] [4/4]
+ => Whenever you draw a card, put a charge counter on this Spacecraft.
+Station [i](Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery.)[/i]
+[level 8+] Flying, vigilance
+Whenever you trailblaze, draw a card. [i](You trailblaze the first time an opponent loses life during each combat on your turn.)[/i] [4/4]
+
+special_text: Whenever you draw a card, put a charge counter on this Spacecraft.
+Station [i](Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery.)[/i]
+[level 8+] Flying, vigilance
+[i]Trailblaze[/i] — Whenever you trailblaze, draw a card. [i](You trailblaze the first time an opponent loses life during each combat on your turn.)[/i] [4/4]
+ => Whenever you draw a card, put a charge counter on this Spacecraft.
+Station [i](Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery.)[/i]
+[level 8+] Flying, vigilance
+Whenever you trailblaze, draw a card. [i](You trailblaze the first time an opponent loses life during each combat on your turn.)[/i] [4/4]
+
+
+Trailblazer of the Astral Express
+rules_text: [i]Trailblaze[/i] — Whenever you trailblaze, put a +1/+1 counter on Trailblazer. [i](You trailblaze the first time an opponent loses life during each combat on your turn.)[/i] => Whenever you trailblaze, put a +1/+1 counter on Trailblazer. [i](You trailblaze the first time an opponent loses life during each combat on your turn.)[/i]
+
+Exploration Begins
+rules_text: [i]Trailblaze[/i] — Search your library for a land card with a basic land type or a Planet card, reveal it, then shuffle. If you trailblazed this turn, put that card onto the battlefield tapped. Otherwise, put it into your hand. [i](You trailblaze the first time an opponent loses life during each combat on your turn.)[/i] => Search your library for a land card with a basic land type or a Planet card, reveal it, then shuffle. If you trailblazed this turn, put that card onto the battlefield tapped. Otherwise, put it into your hand. [i](You trailblaze the first time an opponent loses life during each combat on your turn.)[/i]
+
+Asta, Head Researcher
+rules_text: [i]Trailblaze[/i] — Whenever you trailblaze, create a Treasure token. [i](You trailblaze the first time an opponent loses life during each combat on your turn.)[/i] => Whenever you trailblaze, create a Treasure token. [i](You trailblaze the first time an opponent loses life during each combat on your turn.)[/i]
+
+Garden of Recollection
+cost: {G}{U} => {2}{G}{U}
+rules_text: At the beginning of your upkeep, you may tap target untapped creature you control and put a stun counter on it. If you do, you may cast one instant or sorcery spell from your graveyard this turn. If that spell would be put into a graveyard, exile it instead. => At the beginning of your upkeep, you may tap an untapped creature you control. If you do, you may cast one instant or sorcery spell from your graveyard this turn. If a spell cast this way would be put into a graveyard, exile it instead.
+
+Trailblazer
+
+Asat Pramad, Sentinel of Time
+rules_text: Ward—Discard a card at random
+[i]Trailblaze[/i] — Whenever you trailblaze, choose two. Each mode must target a different player. [i](You trailblaze the first time an opponent loses life during each combat on your turn.)[/i]
+• Target player discards a card.
+• Target player exiles a creature they control.
+• Target player reveals the top card of their library and loses life equal to its mana value. => Ward—Discard a card at random
+Whenever you trailblaze, choose two. Each mode must target a different player. [i](You trailblaze the first time an opponent loses life during each combat on your turn.)[/i]
+• Target player discards a card.
+• Target player exiles a creature they control.
+• Target player reveals the top card of their library and loses life equal to its mana value.
+
+Pom-Pom of the Astral Express
+rules_text: [i]Trailblaze[/i] — Whenever a permanent you control enters tapped, untap it if you trailblazed this turn. If you didn't, you may tap another untapped permanent you control. If you do, untap the entering permanent. [i](You trailblaze the first time an opponent loses life during each combat on your turn.)[/i] => Whenever a permanent you control enters tapped, untap it if you trailblazed this turn. If you didn't, you may tap another untapped permanent you control. If you do, untap the entering permanent. [i](You trailblaze the first time an opponent loses life during each combat on your turn.)[/i]
+
+Fu Xuan, Master Diviner
+rules_text: Vigilance
+You may look at the top card of your library at any time.
+At the beginning of your upkeep, surveil 1. => Vigilance
+You may look at the top card of your library at any time.
+Once each turn, you may pay {2} and exile the top card of your library face down. It becomes foretold. Its foretell cost is its mana cost reduced by {2}.
+
+Vengeful Ancestor
+rules_text: Whenever another creature you control dies, put a +1/+1 counter on this creature. This ability triggers only once each turn. => Whenever another creature you control dies, if it's the first time a creature you controlled has died this turn, put a +1/+1 counter on this creature.
+
+Heavenly Flare
+rules_text: [i]Trailblaze[/i] — Heavenly Flare deals 2 damage to each creature you don't control. If you trailblazed this turn, draw a card. [i](You trailblaze the first time an opponent loses life during each combat on your turn.)[/i] => Heavenly Flare deals 2 damage to each creature you don't control. If you trailblazed this turn, draw a card. [i](You trailblaze the first time an opponent loses life during each combat on your turn.)[/i]
+
+Synthetic Black Hole
+rules_text: [i]Trailblaze[/i] — Target player discards a card. If you trailblazed this turn, draw a card. [i](You trailblaze the first time an opponent loses life during each combat on your turn.)[/i] => Target player discards a card. If you trailblazed this turn, draw a card. [i](You trailblaze the first time an opponent loses life during each combat on your turn.)[/i]
+
+Field Personnel
+cost: {1}{U} => {3}{U}
+flavor_text: [i]An Interastral Peace Corporation grunt worker whose job mainly involves maintaining order in locations ruled by the IPC.[/i] => [i]Interastral Peace Corporation grunt workers whose job mainly involves maintaining order in locations ruled by the IPC.[/i]
+pt: 1/2 => 3/2
+
+Analyzing Potential Futures
+rules_text: [i]Trailblaze[/i] — Look at the top five cards of your library, then put them back in any order. If you trailblazed this turn, surveil 5 instead. [i](You trailblaze the first time an opponent loses life during each combat on your turn.)[/i]
+Flashback {2}{U} [i](You may cast this card from your graveyard for its flashback cost. Then exile it.)[/i] => Look at the top five cards of your library, then put them back in any order. If you trailblazed this turn, surveil 5 instead. [i](You trailblaze the first time an opponent loses life during each combat on your turn.)[/i]
+Flashback {2}{U} [i](You may cast this card from your graveyard for its flashback cost. Then exile it.)[/i]
+
+Silver Rails
+rules_text: [i]Trailblaze[/i] — Whenever you trailblaze, put a +1/+1 counter on each Nameless you control. [i](You trailblaze the first time an opponent loses life during each combat on your turn.)[/i] => Whenever you trailblaze, put a +1/+1 counter on each Nameless you control. [i](You trailblaze the first time an opponent loses life during each combat on your turn.)[/i]
+
+Divergent Universe
+rules_text: [i]Trailblaze[/i] — Whenever you trailblaze, search your library for a basic land card, put it onto the battlefield tapped, then shuffle. [i](You trailblaze the first time an opponent loses life during each combat on your turn.)[/i] => Whenever you trailblaze, search your library for a basic land card, put it onto the battlefield tapped, then shuffle. [i](You trailblaze the first time an opponent loses life during each combat on your turn.)[/i]
+
+Jingliu, Traitor of the Xianzhou
+cost: {1}{B} => {2}{B}
+pt: 2/2 => 3/2
+
+Finality Arrives
+rules_text: [i]Trailblaze[/i] — Whenever you trailblaze, each opponent gets a bleed counter. [i](You trailblaze the first time an opponent loses life during each combat on your turn. [i]You lose 1 life for each bleed counter removed from you. At the beginning of your upkeep, remove half of them, rounded up.)[/i][/i]
+Spells you cast cost {1} less to cast if an opponent has three or more counters. => Whenever you trailblaze, each opponent gets a bleed counter. [i](You trailblaze the first time an opponent loses life during each combat on your turn. [i]You lose 1 life for each bleed counter removed from you. At the beginning of your upkeep, remove half of them, rounded up.)[/i][/i]
+Spells you cast cost {1} less to cast if an opponent has three or more counters.
+
+Attentive Mixologist
+rules_text: [i]Trailblaze[/i] — At the beginning of your end step, if you trailblazed this turn, draw a card, then discard a card. [i](You trailblaze the first time an opponent loses life during each combat on your turn.)[/i] => At the beginning of your end step, if you trailblazed this turn, draw a card, then discard a card. [i](You trailblaze the first time an opponent loses life during each combat on your turn.)[/i]
+
+Learn Fear
+
+Impulse Draw
+rules_text: [i]Trailblaze[/i] — Exile the top two cards of your library. Exile the top three instead if you trailblazed this turn. Until the end of your next turn, you may play those cards. [i](You trailblaze the first time an opponent loses life during each combat on your turn.)[/i] => Exile the top two cards of your library. Exile the top three instead if you trailblazed this turn. Until the end of your next turn, you may play those cards. [i](You trailblaze the first time an opponent loses life during each combat on your turn.)[/i]
+
+Akivili's Legacy
+rules_text: [i]Trailblaze[/i] — This spell costs {2} less to cast if you trailblazed this turn. [i](You trailblaze the first time an opponent loses life during each combat on your turn.)[/i]
+Search your library and/or graveyard for a Nameless creature card, reveal it, and put it into your hand. If you search your library this way, shuffle. => This spell costs {2} less to cast if you trailblazed this turn. [i](You trailblaze the first time an opponent loses life during each combat on your turn.)[/i]
+Search your library and/or graveyard for a Nameless creature card, reveal it, and put it into your hand. If you search your library this way, shuffle.
+
+
+VERSION 28 CHANGELOG
 ====================
 
 
