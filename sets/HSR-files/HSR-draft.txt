@@ -161,7 +161,7 @@
 			}
 		},
 		{
-			"name": "Fight With Me",
+			"name": "Fight with Me",
 			"rarity": "common",
 			"mana_cost": "{2}{W}",
 			"type": "Instant",
@@ -967,7 +967,7 @@
 			}
 		},
 		{
-			"name": "Awake From a Winter Dream",
+			"name": "Awake from a Winter Dream",
 			"rarity": "uncommon",
 			"mana_cost": "{1}{W}",
 			"type": "Sorcery",
@@ -1781,7 +1781,7 @@
 			}
 		},
 		{
-			"name": "Too Spicy For You",
+			"name": "Too Spicy for You",
 			"rarity": "common",
 			"mana_cost": "{R}",
 			"type": "Instant",
@@ -3091,7 +3091,7 @@
 			}
 		},
 		{
-			"name": "Conquering For Profits",
+			"name": "Conquering for Profits",
 			"rarity": "rare",
 			"mana_cost": "{3}{B}",
 			"type": "Sorcery",
@@ -3179,7 +3179,7 @@
 	2 Dragon of Permanence
 	2 The Tavern
 	2 Business Decisions
-	2 Conquering For Profits
+	2 Conquering for Profits
 [uncommon(3)]
 	4 March 7th of the Astral Express
 	4 Dan Heng of the Astral Express
@@ -3216,7 +3216,7 @@
 	4 Clara
 	4 Warp Trotter
 	4 Celestial Maiden
-	4 Awake From a Winter Dream
+	4 Awake from a Winter Dream
 	4 Past, Present, and Eternal Show
 	4 Mortal Tenacity
 	4 Argenti, Knight of Beauty
@@ -3295,7 +3295,7 @@
 	8 Herta Puppet
 	8 Iron Cavalry
 	8 You Suck, Bro
-	8 Fight With Me
+	8 Fight with Me
 	8 Fluffy, the Galactic Baseballer
 	8 Time to Twirl
 	8 Charmony Dove
@@ -3333,7 +3333,7 @@
 	8 Arbiter of the Lost Abyss
 	8 Thundercoil
 	8 Shock
-	8 Too Spicy For You
+	8 Too Spicy for You
 	8 Wishpower Overload
 	8 Remains of Voracity
 	8 Giant Growth
@@ -3369,7 +3369,7 @@
 	8 Herta Puppet
 	8 Iron Cavalry
 	8 You Suck, Bro
-	8 Fight With Me
+	8 Fight with Me
 	8 Fluffy, the Galactic Baseballer
 	8 Time to Twirl
 	8 Charmony Dove
@@ -3408,7 +3408,7 @@
 	8 Arbiter of the Lost Abyss
 	8 Thundercoil
 	8 Shock
-	8 Too Spicy For You
+	8 Too Spicy for You
 	8 Wishpower Overload
 	3 Trailblazer's Boots
 	3 Planar Cleansing
@@ -3466,7 +3466,7 @@
 	1 The Astral Express
 	12 You Suck, Bro
 	2 All In!
-	12 Fight With Me
+	12 Fight with Me
 	2 Zero Skill, All Grind
 	2 Penacony
 	2 Jarilo-VI
@@ -3541,7 +3541,7 @@
 	12 Howling Casket
 	1 Jing Yuan, Divine Foresight
 	12 Luminary Wardance
-	6 Awake From a Winter Dream
+	6 Awake from a Winter Dream
 	12 Make Your Move
 	2 Dan Heng, Cloud Piercing Spear
 	1 Garden of Recollection
@@ -3593,7 +3593,7 @@
 	12 Thundercoil
 	6 True Sting
 	12 Shock
-	12 Too Spicy For You
+	12 Too Spicy for You
 	12 Wishpower Overload
 	1 The Ambrosial Arbor
 	6 Daybreak Squadron
@@ -3709,7 +3709,7 @@
 	6 Evernight's Veil
 	2 The Tavern
 	2 Business Decisions
-	2 Conquering For Profits
+	2 Conquering for Profits
 [wildcard(1)]
 	6 Herta Puppet
 	15 March 7th of the Astral Express
@@ -3727,7 +3727,7 @@
 	4 The Astral Express
 	6 You Suck, Bro
 	7 All In!
-	6 Fight With Me
+	6 Fight with Me
 	7 Zero Skill, All Grind
 	7 Penacony
 	7 Jarilo-VI
@@ -3802,7 +3802,7 @@
 	6 Howling Casket
 	4 Jing Yuan, Divine Foresight
 	6 Luminary Wardance
-	15 Awake From a Winter Dream
+	15 Awake from a Winter Dream
 	6 Make Your Move
 	7 Dan Heng, Cloud Piercing Spear
 	4 Garden of Recollection
@@ -3854,7 +3854,7 @@
 	6 Thundercoil
 	15 True Sting
 	6 Shock
-	6 Too Spicy For You
+	6 Too Spicy for You
 	6 Wishpower Overload
 	4 The Ambrosial Arbor
 	15 Daybreak Squadron
@@ -3970,7 +3970,7 @@
 	15 Evernight's Veil
 	7 The Tavern
 	7 Business Decisions
-	7 Conquering For Profits
+	7 Conquering for Profits
 [land(1)]
 	1 Forest
 	1 Mountain

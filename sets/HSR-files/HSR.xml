@@ -224,7 +224,7 @@ Whenever Sparkle deals combat damage to a player, you may discard your hand. If 
 		</card>
 		<card>
 			<name>Aeon&apos;s Gaze</name>
-			<text>Choose one — 
+			<text>Choose one —
 • Exile target creature you don&apos;t control.
 • Put an indestructible counter on target creature you control.</text>
 			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/12.png" num="1">HSR</set>
@@ -289,7 +289,7 @@ Draw a card.</text>
 			<tablerow>3</tablerow>
 		</card>
 		<card>
-			<name>Fight With Me</name>
+			<name>Fight with Me</name>
 			<text>Put a +1/+1 counter on each creature you control. If you trailblazed this turn, proliferate. (You trailblaze the first time an opponent loses life during each combat on your turn.)</text>
 			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/16.png" num="19">HSR</set>
 			<prop>
@@ -1575,7 +1575,7 @@ Madness {1}{R} (If you discard this card, discard it into exile. When you do, ca
 			<name>Evernight</name>
 			<text>Vigilance
 At the beginning of your upkeep, create a blue 1/1 Spirit creature token named Memosprite. 
-Sacrifice a Memosprite: Target creature gains shroud until end of turn. Transform Evernight. (This creature can&apos;t be the target of spells or abilities.)
+Sacrifice a Memosprite: Target creature gains shroud until end of turn. Transform Evernight. (It can&apos;t be the target of spells or abilities.)
 ---
 (Back): March 7th and Evernight</text>
 			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/86_front.png" num="58a">HSR</set>
@@ -1816,7 +1816,7 @@ Whenever you cast a noncreature spell, Jing Yuan deals 2 damage divided as you c
 			<tablerow>3</tablerow>
 		</card>
 		<card>
-			<name>Awake From a Winter Dream</name>
+			<name>Awake from a Winter Dream</name>
 			<text>Choose a kind of counter. Remove all counters of that kind from permanents you control, then untap each creature you control.</text>
 			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/99.png" num="10">HSR</set>
 			<prop>
@@ -3214,7 +3214,7 @@ When this creature enters, target player discards a card.</text>
 			<tablerow>3</tablerow>
 		</card>
 		<card>
-			<name>Too Spicy For You</name>
+			<name>Too Spicy for You</name>
 			<text>Until end of turn, target creature you control gets +2/+0 and gains trample and &quot;Whenever this creature deals combat damage to a player, that player gets two bleed counters.&quot; (You lose 1 life for each bleed counter removed from you. At the beginning of your upkeep, remove half of them, rounded up.)</text>
 			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/181.png" num="161">HSR</set>
 			<prop>
@@ -3497,7 +3497,7 @@ Destroy target creature.</text>
 		<card>
 			<name>Judgment of the Fallen</name>
 			<text>Choose one or both —
- • Return target creature card from your graveyard to your hand.
+• Return target creature card from your graveyard to your hand.
 • Exile target creature card from a graveyard.</text>
 			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/198.png" num="103">HSR</set>
 			<prop>
@@ -3840,7 +3840,7 @@ Whenever this creature attacks, another target attacking creature gains flying u
 		</card>
 		<card>
 			<name>Wrath of the Lightning Lord</name>
-			<text>Choose one or more — 
+			<text>Choose one or more —
 • Destroy target artifact.
 • Destroy target enchantment.
 • Destroy target creature with flying.</text>
@@ -4324,7 +4324,7 @@ Whenever this creature deals combat damage to a player, you may return it to you
 		</card>
 		<card>
 			<name>First Battles</name>
-			<text>Choose one — 
+			<text>Choose one —
 • Destroy target blocking creature.
 • Return up to two target creatures you control to their owners&apos; hands.</text>
 			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/246.png" num="20">HSR</set>
@@ -4854,7 +4854,7 @@ Whenever enchanted creature deals combat damage to a player, that player gets tw
 		</card>
 		<card>
 			<name>Talisman: Protection</name>
-			<text>Choose one — 
+			<text>Choose one —
 • Target creature you control gains hexproof and indestructible until end of turn.
 • Create a green 0/1 Plant creature token with &quot;{T}: Add {G}.&quot;</text>
 			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/277.png" num="200">HSR</set>
@@ -4940,7 +4940,7 @@ Whenever a creature an opponent controls enters, surveil 1.</text>
 		</card>
 		<card>
 			<name>Warmth in Cold Nights</name>
-			<text>Choose one or both — 
+			<text>Choose one or both —
 • Put a +1/+1 counter on target creature.
 • Tap target creature. Put a stun counter on it.
 Flashback {3}{U} (You may cast this card from your graveyard for its flashback cost. Then exile it.)</text>
@@ -5145,7 +5145,7 @@ Put a double strike counter on target creature you control.</text>
 		</card>
 		<card>
 			<name>Abrade</name>
-			<text>Choose one — 
+			<text>Choose one —
 • Abrade deals 3 damage to target creature.
 • Destroy target artifact.</text>
 			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/294.png" num="128">HSR</set>
@@ -5433,7 +5433,7 @@ At the beginning of each upkeep, if an opponent was dealt noncombat damage last 
 		</card>
 		<card>
 			<name>Business Decisions</name>
-			<text>Whenever an artifact or creature an opponent controls enters untapped, they may tap that permanent. If they don&apos;t, you create a tapped Treasure token.</text>
+			<text>Whenever an artifact or creature an opponent controls enters untapped, that player may tap it. If they don&apos;t, you create a tapped Treasure token.</text>
 			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/311.png" num="12">HSR</set>
 			<prop>
 				<layout>normal</layout>
@@ -5448,7 +5448,7 @@ At the beginning of each upkeep, if an opponent was dealt noncombat damage last 
 			<tablerow>1</tablerow>
 		</card>
 		<card>
-			<name>Conquering For Profits</name>
+			<name>Conquering for Profits</name>
 			<text>Until end of turn, whenever a creature you don&apos;t control dies, return it to the battlefield under your control at the beginning of the next end step.</text>
 			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/312.png" num="90">HSR</set>
 			<prop>

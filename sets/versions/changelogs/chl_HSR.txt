@@ -1,4 +1,115 @@
-﻿VERSION 29 CHANGELOG
+﻿VERSION 30 CHANGELOG
+====================
+
+Fight with Me added.
+Awake from a Winter Dream added.
+Too Spicy for You added.
+Conquering for Profits added.
+
+Fight With Me removed.
+Awake From a Winter Dream removed.
+Too Spicy For You removed.
+Conquering For Profits removed.
+
+Aeon's Gaze
+rules_text: Choose one — 
+• Exile target creature you don't control.
+• Put an indestructible counter on target creature you control. => Choose one —
+• Exile target creature you don't control.
+• Put an indestructible counter on target creature you control.
+
+Evernight
+rules_text: Vigilance
+At the beginning of your upkeep, create a blue 1/1 Spirit creature token named Memosprite. 
+Sacrifice a Memosprite: Target creature gains shroud until end of turn. Transform Evernight. [i](This creature can't be the target of spells or abilities.)[/i] => Vigilance
+At the beginning of your upkeep, create a blue 1/1 Spirit creature token named Memosprite. 
+Sacrifice a Memosprite: Target creature gains shroud until end of turn. Transform Evernight. [i](It can't be the target of spells or abilities.)[/i]
+
+Jing Yuan, Divine Foresight
+flavor_text: [i]“A sword without a sheath is nothing more than a lethal weapon. The Ten-Lords Commission is the sheath that reigns in our long lives.”[/i] => [i]“A sword without a sheath is nothing more than a lethal weapon. The Ten-Lords Commission is the sheath that reins in our long lives.”[/i]
+
+Infested Wasteland
+flavor_text: [i]At its peak, the republic of Glamoth spanned tens of thousands of light-years in relative happiness. This was until they encountered the Swarm.[/i] => [i]At its peak, the Republic of Glamoth spanned tens of thousands of light-years in relative happiness. This was until they encountered the Swarm.[/i]
+
+Voidranger: Reaver
+flavor_text: [i]Warriors yet to perish were recast in the Warforge and gained the Destruction's power. Antimatter completes their bodies and negative particles reverberate throughout their forms.[/i] => [i]Warriors yet to perish were recast in the Warforge and gained the power of Destruction. Antimatter completes their bodies and negative particles reverberate throughout their forms.[/i]
+
+The Great Septimus
+flavor_text: [i]Materialized as the Hive Mind's response to wishes, the hymns he conducts can reshape the world and create new laws per the wishes.[/i] => [i]Materialized as the Hive Mind's response to wishes, the hymns he conducts can reshape the world and create new laws as they are wished for.[/i]
+
+Aftertaste
+flavor_text: [i]“Long ago, I stole Ouroboros' aftertaste, and for the first time, it felt satisfaction.”
+—Aha[/i] => [i]“Long ago, I stole Oroboros' aftertaste, and for the first time, it felt satisfaction.”
+—Aha[/i]
+
+Indelible Promise
+flavor_text: [i]A dream to blaze a trail across the world. These were entrusted to the unworldly youth by a pair of rough, calloused hands.[/i] => [i]A dream to blaze a trail across the world. It was entrusted to the unworldly youth by a pair of rough, calloused hands.[/i]
+
+Judgment of the Fallen
+rules_text: Choose one or both —
+ • Return target creature card from your graveyard to your hand.
+• Exile target creature card from a graveyard. => Choose one or both —
+• Return target creature card from your graveyard to your hand.
+• Exile target creature card from a graveyard.
+
+Sky-Faring Helm Master
+flavor_text: [i]Having been a pilot since young, she had become the commission's head with her outstanding combat achievements.[/i] => [i]Having been a pilot since she was young, she had become the commission's head with her outstanding combat achievements.[/i]
+
+Wrath of the Lightning Lord
+rules_text: Choose one or more — 
+• Destroy target artifact.
+• Destroy target enchantment.
+• Destroy target creature with flying. => Choose one or more —
+• Destroy target artifact.
+• Destroy target enchantment.
+• Destroy target creature with flying.
+
+First Battles
+rules_text: Choose one — 
+• Destroy target blocking creature.
+• Return up to two target creatures you control to their owners' hands. => Choose one —
+• Destroy target blocking creature.
+• Return up to two target creatures you control to their owners' hands.
+
+Talisman: Protection
+rules_text: Choose one — 
+• Target creature you control gains hexproof and indestructible until end of turn.
+• Create a green 0/1 Plant creature token with “{T}: Add {G}.” => Choose one —
+• Target creature you control gains hexproof and indestructible until end of turn.
+• Create a green 0/1 Plant creature token with “{T}: Add {G}.”
+
+Warmth in Cold Nights
+rules_text: Choose one or both — 
+• Put a +1/+1 counter on target creature.
+• Tap target creature. Put a stun counter on it.
+Flashback {3}{U} [i](You may cast this card from your graveyard for its flashback cost. Then exile it.)[/i] => Choose one or both —
+• Put a +1/+1 counter on target creature.
+• Tap target creature. Put a stun counter on it.
+Flashback {3}{U} [i](You may cast this card from your graveyard for its flashback cost. Then exile it.)[/i]
+
+Punchline
+flavor_text: [i]“I decide the rules of the game... And you're out!”
+—Evanescia[/i] => [i]“I decide the rules of the game. . . And you're out!”
+—Evanescia[/i]
+
+All Karma Comes Due
+flavor_text: [i]Torn flesh, tempered a thousand times into a blade... what kind of answer will it forge?[/i] => [i]Torn flesh, tempered a thousand times into a blade. . . what kind of answer will it forge?[/i]
+
+Abrade
+rules_text: Choose one — 
+• Abrade deals 3 damage to target creature.
+• Destroy target artifact. => Choose one —
+• Abrade deals 3 damage to target creature.
+• Destroy target artifact.
+
+Dragon of Permanence
+flavor_text: [i]It traversed the universe with the primary goal of seeking the meaning to life itself.[/i] => [i]It traversed the universe with the primary goal of seeking the meaning of life itself.[/i]
+
+Business Decisions
+rules_text: Whenever an artifact or creature an opponent controls enters untapped, they may tap that permanent. If they don't, you create a tapped Treasure token. => Whenever an artifact or creature an opponent controls enters untapped, that player may tap it. If they don't, you create a tapped Treasure token.
+
+
+VERSION 29 CHANGELOG
 ====================
 
 Starblazer added.
