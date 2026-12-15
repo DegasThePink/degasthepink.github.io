@@ -1,4 +1,36 @@
-﻿VERSION 30 CHANGELOG
+﻿VERSION 31 CHANGELOG
+====================
+
+Reunification of Belobog added.
+
+Belobog removed.
+
+Past, Present, and Eternal Show
+rules_text: Create three colorless 3/3 Construct artifact creature tokens with “At the beginning of your upkeep, each opponent loses 1 life” and “If this creature would die, exile all Constructs you control instead.” => Create three colorless 0/0 Construct artifact creature tokens with “At the beginning of your end step, each opponent loses 1 life” and “Other Constructs you control get +2/+2.”
+
+Yanqing, General's Retainer
+cost: {1}{G} => {2}{G}
+
+Construct
+rules_text: At the beginning of your upkeep, each opponent loses 1 life.
+If this creature would die, exile all Constructs you control instead. => At the beginning of your end step, each opponent loses 1 life.
+Other Constructs you control get +2/+2.
+pt: 3/3 => 0/0
+
+Construct
+rules_text: At the beginning of your upkeep, each opponent loses 1 life.
+If this creature would die, exile all Constructs you control instead. => At the beginning of your end step, each opponent loses 1 life.
+Other Constructs you control get +2/+2.
+pt: 3/3 => 0/0
+
+Construct
+rules_text: At the beginning of your upkeep, each opponent loses 1 life.
+If this creature would die, exile all Constructs you control instead. => At the beginning of your end step, each opponent loses 1 life.
+Other Constructs you control get +2/+2.
+pt: 3/3 => 0/0
+
+
+VERSION 30 CHANGELOG
 ====================
 
 Fight with Me added.

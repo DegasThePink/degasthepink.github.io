@@ -55,7 +55,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{1}{R}{W}",
 			"type": "Legendary Creature — Human Warrior Rogue",
-			"collector_number": "212",
+			"collector_number": "211",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/5.png"
 			}
@@ -315,7 +315,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{R}{G}",
 			"type": "Legendary Enchantment — Class",
-			"collector_number": "236",
+			"collector_number": "235",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/31.png"
 			}
@@ -325,7 +325,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{B}{R}",
 			"type": "Legendary Enchantment — Class",
-			"collector_number": "229",
+			"collector_number": "228",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/32.png"
 			}
@@ -335,7 +335,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{G}{W}",
 			"type": "Legendary Enchantment — Class",
-			"collector_number": "227",
+			"collector_number": "226",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/33.png"
 			}
@@ -345,7 +345,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{W}{B}",
 			"type": "Legendary Enchantment — Class",
-			"collector_number": "231",
+			"collector_number": "230",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/34.png"
 			}
@@ -355,7 +355,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{U}{B}",
 			"type": "Legendary Enchantment — Class",
-			"collector_number": "232",
+			"collector_number": "231",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/35.png"
 			}
@@ -365,7 +365,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{G}{U}",
 			"type": "Legendary Enchantment — Class",
-			"collector_number": "235",
+			"collector_number": "234",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/36.png"
 			}
@@ -375,7 +375,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{R}{W}",
 			"type": "Legendary Enchantment — Class",
-			"collector_number": "228",
+			"collector_number": "227",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/37.png"
 			}
@@ -385,7 +385,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{B}{G}",
 			"type": "Legendary Enchantment — Class",
-			"collector_number": "234",
+			"collector_number": "233",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/38.png"
 			}
@@ -395,7 +395,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{W}{U}",
 			"type": "Legendary Enchantment — Class",
-			"collector_number": "233",
+			"collector_number": "232",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/39.png"
 			}
@@ -415,7 +415,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{U}{R}",
 			"type": "Legendary Enchantment — Class",
-			"collector_number": "230",
+			"collector_number": "229",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/41.png"
 			}
@@ -874,7 +874,7 @@
 			"rarity": "rare",
 			"mana_cost": "{4}{R}{G}",
 			"type": "Legendary Creature — Fox Incarnation Soldier",
-			"collector_number": "219",
+			"collector_number": "218",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/89.png"
 			}
@@ -884,7 +884,7 @@
 			"rarity": "rare",
 			"mana_cost": "{2}{R}{G}{W}",
 			"type": "Legendary Creature — Horror Incarnation",
-			"collector_number": "238",
+			"collector_number": "237",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/90.png"
 			}
@@ -894,7 +894,7 @@
 			"rarity": "mythic",
 			"mana_cost": "{1}{B}{R}",
 			"type": "Enchantment — Plan",
-			"collector_number": "237",
+			"collector_number": "236",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/91.png"
 			}
@@ -904,7 +904,7 @@
 			"rarity": "mythic",
 			"mana_cost": "{B}{R}",
 			"type": "Legendary Creature — Avatar",
-			"collector_number": "225",
+			"collector_number": "224",
 			"back": {
 				"name": "Aha, Aeon of Elation",
 				"type": "Legendary Creature — Avatar",
@@ -991,7 +991,7 @@
 			"rarity": "rare",
 			"mana_cost": "{2}{R}{G}",
 			"type": "Legendary Creature — Dragon Demigod Nameless",
-			"collector_number": "216",
+			"collector_number": "215",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/101.png"
 			}
@@ -1021,7 +1021,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Basic Land — Plains",
-			"collector_number": "272",
+			"collector_number": "271",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/104.png"
 			}
@@ -1031,7 +1031,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Basic Land — Swamp",
-			"collector_number": "276",
+			"collector_number": "275",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/105.png"
 			}
@@ -1051,7 +1051,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Basic Land — Island",
-			"collector_number": "273",
+			"collector_number": "274",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/107.png"
 			}
@@ -1071,7 +1071,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Basic Land — Swamp",
-			"collector_number": "275",
+			"collector_number": "276",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/109.png"
 			}
@@ -1081,7 +1081,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Basic Land — Island",
-			"collector_number": "274",
+			"collector_number": "273",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/110.png"
 			}
@@ -1091,7 +1091,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Basic Land — Plains",
-			"collector_number": "271",
+			"collector_number": "272",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/111.png"
 			}
@@ -1101,7 +1101,7 @@
 			"rarity": "mythic",
 			"mana_cost": "{2}{G}{U}",
 			"type": "Enchantment",
-			"collector_number": "221",
+			"collector_number": "220",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/112.png"
 			}
@@ -1138,7 +1138,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{5}{W}{B}",
 			"type": "Sorcery",
-			"collector_number": "226",
+			"collector_number": "225",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/116.png"
 			}
@@ -1178,7 +1178,7 @@
 			"rarity": "rare",
 			"mana_cost": "{2}{U}{R}",
 			"type": "Legendary Creature — Human Scientist",
-			"collector_number": "217",
+			"collector_number": "216",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/120.png"
 			}
@@ -1218,7 +1218,7 @@
 			"rarity": "rare",
 			"mana_cost": "{3}{U}{B}",
 			"type": "Legendary Creature — Demigod Rogue",
-			"collector_number": "213",
+			"collector_number": "212",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/124.png"
 			}
@@ -1276,7 +1276,7 @@
 		{
 			"name": "Yanqing, General's Retainer",
 			"rarity": "uncommon",
-			"mana_cost": "{1}{G}",
+			"mana_cost": "{2}{G}",
 			"type": "Legendary Creature — Human Soldier",
 			"collector_number": "206",
 			"image_uris": {
@@ -1318,7 +1318,7 @@
 			"rarity": "rare",
 			"mana_cost": "{2}{G}{W}",
 			"type": "Legendary Creature — Demigod Cleric",
-			"collector_number": "223",
+			"collector_number": "222",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/134.png"
 			}
@@ -1328,7 +1328,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{1}{U}{R}",
 			"type": "Enchantment — Plan",
-			"collector_number": "215",
+			"collector_number": "214",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/135.png"
 			}
@@ -1525,7 +1525,7 @@
 			"rarity": "rare",
 			"mana_cost": "{2}{W}{W}{B}{B}",
 			"type": "Legendary Artifact Creature — Incarnation Construct",
-			"collector_number": "222",
+			"collector_number": "221",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/155.png"
 			}
@@ -1535,7 +1535,7 @@
 			"rarity": "mythic",
 			"mana_cost": "{5}{U}{B}{R}",
 			"type": "Legendary Creature — Avatar",
-			"collector_number": "218",
+			"collector_number": "217",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/156.png"
 			}
@@ -1545,7 +1545,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{3}{W}{U}",
 			"type": "Legendary Creature — Horror",
-			"collector_number": "214",
+			"collector_number": "213",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/157.png"
 			}
@@ -1861,11 +1861,11 @@
 			}
 		},
 		{
-			"name": "Belobog",
+			"name": "Reunification of Belobog",
 			"rarity": "uncommon",
 			"mana_cost": "{1}{W}{U}",
 			"type": "Enchantment — Plan",
-			"collector_number": "211",
+			"collector_number": "238",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/189.png"
 			}
@@ -1975,7 +1975,7 @@
 			"rarity": "rare",
 			"mana_cost": "{1}{U}{R}{W}",
 			"type": "Enchantment",
-			"collector_number": "220",
+			"collector_number": "219",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/200.png"
 			}
@@ -2275,7 +2275,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{1}{U}{B}",
 			"type": "Creature — Performer",
-			"collector_number": "224",
+			"collector_number": "223",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/230.png"
 			}
@@ -3236,7 +3236,7 @@
 	4 Malefic Ape
 	4 True Sting
 	4 Daybreak Squadron
-	4 Belobog
+	4 Reunification of Belobog
 	4 Borisin Warhead
 	4 Analyzing Potential Futures
 	4 Something Unto Death
@@ -3597,7 +3597,7 @@
 	12 Wishpower Overload
 	1 The Ambrosial Arbor
 	6 Daybreak Squadron
-	6 Belobog
+	6 Reunification of Belobog
 	12 Remains of Voracity
 	12 Giant Growth
 	2 Pearl of Appraisal
@@ -3858,7 +3858,7 @@
 	6 Wishpower Overload
 	4 The Ambrosial Arbor
 	15 Daybreak Squadron
-	15 Belobog
+	15 Reunification of Belobog
 	6 Remains of Voracity
 	6 Giant Growth
 	7 Pearl of Appraisal

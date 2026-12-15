@@ -1613,16 +1613,16 @@
     },
     "a->gold",
     {
-        "card_name": "Belobog",
-        "number": 211,
+        "card_name": "Cocolia, Mother of Deception",
+        "number": 213,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
-        "position": "189"
+        "position": "157"
     },
     {
         "card_name": "Cipher, the Trickery",
-        "number": 213,
+        "number": 212,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1630,7 +1630,7 @@
     },
     {
         "card_name": "Nihilux",
-        "number": 225,
+        "number": 224,
         "shape": "transform double faced",
         "set": "HSR",
         "rotated": false,
@@ -1638,7 +1638,7 @@
     },
     {
         "card_name": "Dan Heng, Cloud Piercing Spear",
-        "number": 216,
+        "number": 215,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1646,23 +1646,23 @@
     },
     {
         "card_name": "Hyacine, the Sky",
-        "number": 223,
+        "number": 222,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
         "position": "134"
     },
     {
-        "card_name": "Cocolia, Mother of Deception",
-        "number": 214,
-        "shape": "normal",
+        "card_name": "Path of Preservation",
+        "number": 232,
+        "shape": "class",
         "set": "HSR",
         "rotated": false,
-        "position": "157"
+        "position": "39"
     },
     {
         "card_name": "Masked Fools",
-        "number": 224,
+        "number": 223,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1670,7 +1670,7 @@
     },
     {
         "card_name": "Phantasmoon Games",
-        "number": 237,
+        "number": 236,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1678,7 +1678,7 @@
     },
     {
         "card_name": "Feixiao, the Lacking General",
-        "number": 219,
+        "number": 218,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1693,16 +1693,16 @@
         "position": "3"
     },
     {
-        "card_name": "Path of Preservation",
-        "number": 233,
-        "shape": "class",
+        "card_name": "Reunification of Belobog",
+        "number": 238,
+        "shape": "normal",
         "set": "HSR",
         "rotated": false,
-        "position": "39"
+        "position": "189"
     },
     {
         "card_name": "Path of Nihility",
-        "number": 232,
+        "number": 231,
         "shape": "class",
         "set": "HSR",
         "rotated": false,
@@ -1710,7 +1710,7 @@
     },
     {
         "card_name": "Path of Elation",
-        "number": 229,
+        "number": 228,
         "shape": "class",
         "set": "HSR",
         "rotated": false,
@@ -1726,7 +1726,7 @@
     },
     {
         "card_name": "Path of Abundance",
-        "number": 227,
+        "number": 226,
         "shape": "class",
         "set": "HSR",
         "rotated": false,
@@ -1748,7 +1748,7 @@
     },
     {
         "card_name": "Path of the Hunt",
-        "number": 236,
+        "number": 235,
         "shape": "class",
         "set": "HSR",
         "rotated": false,
@@ -1794,7 +1794,7 @@
     },
     {
         "card_name": "The Great Septimus",
-        "number": 222,
+        "number": 221,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1826,7 +1826,7 @@
     },
     {
         "card_name": "Garden of Recollection",
-        "number": 221,
+        "number": 220,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1834,7 +1834,7 @@
     },
     {
         "card_name": "Past, Present, and Eternal Show",
-        "number": 226,
+        "number": 225,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1842,7 +1842,7 @@
     },
     {
         "card_name": "Dr. Ratio, Mundanite",
-        "number": 217,
+        "number": 216,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1850,7 +1850,7 @@
     },
     {
         "card_name": "Path of Propagation",
-        "number": 234,
+        "number": 233,
         "shape": "class",
         "set": "HSR",
         "rotated": false,
@@ -1866,7 +1866,7 @@
     },
     {
         "card_name": "Path of Remembrance",
-        "number": 235,
+        "number": 234,
         "shape": "class",
         "set": "HSR",
         "rotated": false,
@@ -1874,7 +1874,7 @@
     },
     {
         "card_name": "Path of Harmony",
-        "number": 231,
+        "number": 230,
         "shape": "class",
         "set": "HSR",
         "rotated": false,
@@ -1882,7 +1882,7 @@
     },
     {
         "card_name": "Currency Wars",
-        "number": 215,
+        "number": 214,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1898,7 +1898,7 @@
     },
     {
         "card_name": "Blade, Stellaron Hunter",
-        "number": 212,
+        "number": 211,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1922,7 +1922,7 @@
     },
     {
         "card_name": "Path of Erudition",
-        "number": 230,
+        "number": 229,
         "shape": "class",
         "set": "HSR",
         "rotated": false,
@@ -1933,7 +1933,7 @@
     },
     {
         "card_name": "Path of Destruction",
-        "number": 228,
+        "number": 227,
         "shape": "class",
         "set": "HSR",
         "rotated": false,
@@ -1967,7 +1967,7 @@
     },
     {
         "card_name": "Embryo of Philosophy",
-        "number": 218,
+        "number": 217,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1975,7 +1975,7 @@
     },
     {
         "card_name": "Fluffy Across the Blue",
-        "number": 220,
+        "number": 219,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1983,7 +1983,7 @@
     },
     {
         "card_name": "Phantylia, Lord Ravager",
-        "number": 238,
+        "number": 237,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -2366,7 +2366,7 @@
     },
     {
         "card_name": "Plains",
-        "number": 272,
+        "number": 271,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -2374,7 +2374,7 @@
     },
     {
         "card_name": "Swamp",
-        "number": 276,
+        "number": 275,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -2390,7 +2390,7 @@
     },
     {
         "card_name": "Island",
-        "number": 273,
+        "number": 274,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -2406,7 +2406,7 @@
     },
     {
         "card_name": "Swamp",
-        "number": 275,
+        "number": 276,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -2414,7 +2414,7 @@
     },
     {
         "card_name": "Island",
-        "number": 274,
+        "number": 273,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -2422,7 +2422,7 @@
     },
     {
         "card_name": "Plains",
-        "number": 271,
+        "number": 272,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,

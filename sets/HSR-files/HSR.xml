@@ -5,7 +5,7 @@
 			<name>HSR</name>
 			<longname>Honkai: Star Rail</longname>
 			<settype>Custom</settype>
-			<releasedate>2026-12-13</releasedate>
+			<releasedate>2026-12-15</releasedate>
 		</set>
 	</sets>
 	<cards>
@@ -104,7 +104,7 @@ Whenever you trailblaze, creatures you control get +1/+0 until end of turn. (You
 			<text>First strike
 As long as it&apos;s your turn, Blade has indestructible.
 As long as your life total is half your starting life total or less, Blade has double strike.</text>
-			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/5.png" num="212">HSR</set>
+			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/5.png" num="211">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -554,7 +554,7 @@ When this Class enters, put a trample counter on target creature you control.
 Whenever a creature you control deals combat damage to a player, that player gets a bleed counter. (You lose 1 life for each bleed counter removed from you. At the beginning of your upkeep, remove half of them, rounded up.)
 {2}{R} Level 3
 If a source you control would deal damage to a player who has a bleed counter, it deals double that damage instead.</text>
-			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/31.png" num="236">HSR</set>
+			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/31.png" num="235">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -575,7 +575,7 @@ When this Class enters, put a menace counter on target creature you control.
 Whenever a player draws their second card each turn, that player discards a card.
 {1}{R}{B} Level 3
 Whenever one or more cards are put into a graveyard from a hand or library, this Class deals 1 damage to target player and you gain 1 life.</text>
-			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/32.png" num="229">HSR</set>
+			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/32.png" num="228">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -596,7 +596,7 @@ When this Class enters, put a vigilance counter on target creature you control.
 When this Class becomes level 2, return target permanent card with mana value 3 or less from your graveyard to your hand.
 {3}{W} Level 3
 When this Class becomes level 3, return target permanent card with mana value 3 or less from your graveyard to the battlefield.</text>
-			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/33.png" num="227">HSR</set>
+			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/33.png" num="226">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -617,7 +617,7 @@ When this Class enters, put a lifelink counter on target creature you control.
 At the beginning of your end step, if a player lost life and gained life this turn, draw a card.
 {W}{B} Level 3
 Whenever you gain life, each opponent loses 1 life.</text>
-			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/34.png" num="231">HSR</set>
+			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/34.png" num="230">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -638,7 +638,7 @@ When this Class enters, put a stun counter on target creature you don&apos;t con
 If a card you don&apos;t own would be put into a graveyard, exile it instead.
 {1}{B}{B} Level 3
 Whenever a nonland permanent you don&apos;t own leaves the battlefield, its owner loses 1 life.</text>
-			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/35.png" num="232">HSR</set>
+			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/35.png" num="231">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -659,7 +659,7 @@ When this Class enters, put a hexproof counter on target creature you control.
 When this Class becomes level 2, you may cast target instant or sorcery card from a graveyard without paying its mana cost. If a spell cast this way would be put into a graveyard, exile it instead.
 {2}{G}{G} Level 3
 When this Class becomes level 3, return this Class and up to one other target permanent to their owners&apos; hands.</text>
-			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/36.png" num="235">HSR</set>
+			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/36.png" num="234">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -680,7 +680,7 @@ When this Class enters, put a first strike counter on target creature you contro
 Whenever you attack, put a +1/+1 counter on target attacking creature.
 {R}{R} Level 3
 All creatures attack each combat if able.</text>
-			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/37.png" num="228">HSR</set>
+			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/37.png" num="227">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -701,7 +701,7 @@ When this Class enters, put a deathtouch counter on target creature you control.
 At the beginning of your upkeep, create a black 1/1 Insect creature token with flying.
 {1}{B}{B} Level 3
 Tokens you control have menace and haste.</text>
-			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/38.png" num="234">HSR</set>
+			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/38.png" num="233">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -722,7 +722,7 @@ When this Class enters, put a shield counter on target creature you control.
 Creatures you control have ward {1}.
 {2}{U}{U} Level 3
 At the beginning of your end step, you may exile target creature you control, then return that card to the battlefield under its owner&apos;s control with a shield counter on it.</text>
-			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/39.png" num="233">HSR</set>
+			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/39.png" num="232">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -762,7 +762,7 @@ When this Class enters, put a prowess counter on target creature you control.
 When this Class becomes level 2, draw two cards.
 {2}{R} Level 3
 Whenever you activate an ability whose cost includes removing one or more counters, if it isn&apos;t a mana ability, copy that ability. You may choose new targets for the copy.</text>
-			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/41.png" num="230">HSR</set>
+			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/41.png" num="229">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1636,7 +1636,7 @@ Sacrifice a Memosprite: Put a +1/+1 counter on target creature you control. Draw
 			<name>Feixiao, the Lacking General</name>
 			<text>Double strike, trample
 Whenever Feixiao deals combat damage to a player, put a +1/+1 counter on Feixiao.</text>
-			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/89.png" num="219">HSR</set>
+			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/89.png" num="218">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1654,7 +1654,7 @@ Whenever Feixiao deals combat damage to a player, put a +1/+1 counter on Feixiao
 			<name>Phantylia, Lord Ravager</name>
 			<text>Vigilance, lifelink, trample
 Other creatures you control have trample and attack each combat if able.</text>
-			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/90.png" num="238">HSR</set>
+			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/90.png" num="237">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1674,7 +1674,7 @@ Other creatures you control have trample and attack each combat if able.</text>
 When the seventh plan counter is put on this enchantment, sacrifice it. When you do, choose one —
 • Search your library for a card, exile it, then shuffle. You may play it until the end of your next turn without paying its mana cost.
 • Put target permanent card from a graveyard onto the battlefield under your control.</text>
-			<set rarity="mythic" picurl="https://degasthepink.github.io/sets/HSR-files/img/91.png" num="237">HSR</set>
+			<set rarity="mythic" picurl="https://degasthepink.github.io/sets/HSR-files/img/91.png" num="236">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1692,7 +1692,7 @@ When the seventh plan counter is put on this enchantment, sacrifice it. When you
 			<text>Delirium — When Nihilux enters and at the beginning of your upkeep, if there are four or more card types among cards in your graveyard, transform Nihilux.
 ---
 (Back): Aha, Aeon of Elation</text>
-			<set rarity="mythic" picurl="https://degasthepink.github.io/sets/HSR-files/img/92_front.png" num="225a">HSR</set>
+			<set rarity="mythic" picurl="https://degasthepink.github.io/sets/HSR-files/img/92_front.png" num="224a">HSR</set>
 			<prop>
 				<layout>transform</layout>
 				<side>front</side>
@@ -1713,7 +1713,7 @@ When the seventh plan counter is put on this enchantment, sacrifice it. When you
 At the beginning of combat on your turn, creatures you control gain first strike until end of turn if a creature you control has first strike. The same is true for deathtouch, hexproof, lifelink, prowess, menace, trample, and vigilance.
 ---
 (Front): Nihilux</text>
-			<set rarity="mythic" picurl="https://degasthepink.github.io/sets/HSR-files/img/92_back.png" num="225b">HSR</set>
+			<set rarity="mythic" picurl="https://degasthepink.github.io/sets/HSR-files/img/92_back.png" num="224b">HSR</set>
 			<prop>
 				<layout>transform</layout>
 				<side>back</side>
@@ -1851,7 +1851,7 @@ Whenever you cast a noncreature spell, Jing Yuan deals 2 damage divided as you c
 			<name>Dan Heng, Cloud Piercing Spear</name>
 			<text>Vigilance, first strike, trample
 You can trailblaze up to three times each combat instead of once. (You trailblaze the first three times an opponent loses life during each combat on your turn.)</text>
-			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/101.png" num="216">HSR</set>
+			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/101.png" num="215">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1898,7 +1898,7 @@ You can trailblaze up to three times each combat instead of once. (You trailblaz
 		<card>
 			<name>Plains</name>
 			<text></text>
-			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/104.png" num="272">HSR</set>
+			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/104.png" num="271">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1913,7 +1913,7 @@ You can trailblaze up to three times each combat instead of once. (You trailblaz
 		<card>
 			<name>Swamp</name>
 			<text></text>
-			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/105.png" num="276">HSR</set>
+			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/105.png" num="275">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1943,7 +1943,7 @@ You can trailblaze up to three times each combat instead of once. (You trailblaz
 		<card>
 			<name>Island</name>
 			<text></text>
-			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/107.png" num="273">HSR</set>
+			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/107.png" num="274">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1973,7 +1973,7 @@ You can trailblaze up to three times each combat instead of once. (You trailblaz
 		<card>
 			<name>Swamp</name>
 			<text></text>
-			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/109.png" num="275">HSR</set>
+			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/109.png" num="276">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1988,7 +1988,7 @@ You can trailblaze up to three times each combat instead of once. (You trailblaz
 		<card>
 			<name>Island</name>
 			<text></text>
-			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/110.png" num="274">HSR</set>
+			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/110.png" num="273">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2003,7 +2003,7 @@ You can trailblaze up to three times each combat instead of once. (You trailblaz
 		<card>
 			<name>Plains</name>
 			<text></text>
-			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/111.png" num="271">HSR</set>
+			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/111.png" num="272">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2018,7 +2018,7 @@ You can trailblaze up to three times each combat instead of once. (You trailblaz
 		<card>
 			<name>Garden of Recollection</name>
 			<text>At the beginning of your upkeep, you may tap an untapped creature you control. If you do, you may cast one instant or sorcery spell from your graveyard this turn. If a spell cast this way would be put into a graveyard, exile it instead.</text>
-			<set rarity="mythic" picurl="https://degasthepink.github.io/sets/HSR-files/img/112.png" num="221">HSR</set>
+			<set rarity="mythic" picurl="https://degasthepink.github.io/sets/HSR-files/img/112.png" num="220">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2091,8 +2091,8 @@ When you control a level 3 Class enchantment, transform Trailblazer.
 		</card>
 		<card>
 			<name>Past, Present, and Eternal Show</name>
-			<text>Create three colorless 3/3 Construct artifact creature tokens with &quot;At the beginning of your upkeep, each opponent loses 1 life&quot; and &quot;If this creature would die, exile all Constructs you control instead.&quot;</text>
-			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/116.png" num="226">HSR</set>
+			<text>Create three colorless 0/0 Construct artifact creature tokens with &quot;At the beginning of your end step, each opponent loses 1 life&quot; and &quot;Other Constructs you control get +2/+2.&quot;</text>
+			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/116.png" num="225">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2159,7 +2159,7 @@ When you control a level 3 Class enchantment, transform Trailblazer.
 			<name>Dr. Ratio, Mundanite</name>
 			<text>Whenever another creature with a counter on it dies, untap Dr. Ratio and draw a card. This ability triggers only once each turn.
 {T}: Put a charge counter on target permanent. If it&apos;s a creature, Dr. Ratio deals 1 damage to it.</text>
-			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/120.png" num="217">HSR</set>
+			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/120.png" num="216">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2234,7 +2234,7 @@ You may cast spells from anywhere other than your hand as though they had flash.
 			<text>Ward {2}
 When Cipher enters, exile target nonland permanent until Cipher leaves the battlefield.
 Nonland permanent spells you cast may enter as a copy of the exiled card. They remain copies for as long as you control Cipher.</text>
-			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/124.png" num="213">HSR</set>
+			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/124.png" num="212">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2348,8 +2348,8 @@ Whenever Yanqing deals combat damage, put a +1/+1 counter on Yanqing.</text>
 				<side>front</side>
 				<type>Legendary Creature — Human Soldier</type>
 				<maintype>Creature</maintype>
-				<manacost>1G</manacost>
-				<cmc>2</cmc>
+				<manacost>2G</manacost>
+				<cmc>3</cmc>
 				<colors>G</colors>
 				<coloridentity>G</coloridentity>
 				<pt>2/3</pt>
@@ -2416,7 +2416,7 @@ As long as Zandar has seven or more +1/+1 counters, Zandar has protection from c
 			<text>Lifelink
 When Hyacine enters, create Little Ica, a legendary 2/2 white Pegasus Spirit creature token with flying.
 Whenever you gain life, if you control Little Ica, put a +1/+1 counter on it. Otherwise, create Little Ica.</text>
-			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/134.png" num="223">HSR</set>
+			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/134.png" num="222">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2434,7 +2434,7 @@ Whenever you gain life, if you control Little Ica, put a +1/+1 counter on it. Ot
 			<name>Currency Wars</name>
 			<text>At the beginning of your second main phase, put a plan counter on this enchantment and create a Treasure token.
 When the third plan counter is put on this enchantment, sacrifice it. When you do, you may sacrifice any number of Treasures, then draw that many cards.</text>
-			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/135.png" num="215">HSR</set>
+			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/135.png" num="214">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2774,7 +2774,7 @@ When this creature enters, it deals 2 damage to any target.</text>
 			<text>Pay 2 life: Choose one —
 • Target creature can&apos;t attack this turn.
 • Target creature attacks this turn if able.</text>
-			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/155.png" num="222">HSR</set>
+			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/155.png" num="221">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2792,7 +2792,7 @@ When this creature enters, it deals 2 damage to any target.</text>
 			<name>Embryo of Philosophy</name>
 			<text>Embryo of Philosophy enters tapped with a stun counter on it.
 When Embryo of Philosophy enters, if it was cast, each player shuffles all other nonland permanents they own into their library. Put a +1/+1 counter on Embryo of Philosophy for each permanent shuffled this way.</text>
-			<set rarity="mythic" picurl="https://degasthepink.github.io/sets/HSR-files/img/156.png" num="218">HSR</set>
+			<set rarity="mythic" picurl="https://degasthepink.github.io/sets/HSR-files/img/156.png" num="217">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2810,7 +2810,7 @@ When Embryo of Philosophy enters, if it was cast, each player shuffles all other
 			<name>Cocolia, Mother of Deception</name>
 			<text>Flying, vigilance
 When Cocolia enters, put a stun counter on each tapped creature.</text>
-			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/157.png" num="214">HSR</set>
+			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/157.png" num="213">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2892,8 +2892,8 @@ Equip—Pay {3} or remove a counter from this Equipment.</text>
 		</card>
 		<card>
 			<name>Construct HSR</name>
-			<text>At the beginning of your upkeep, each opponent loses 1 life.
-If this creature would die, exile all Constructs you control instead.</text>
+			<text>At the beginning of your end step, each opponent loses 1 life.
+Other Constructs you control get +2/+2.</text>
 			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/162.png" num="8">HSR</set>
 			<prop>
 				<layout>normal</layout>
@@ -2902,15 +2902,15 @@ If this creature would die, exile all Constructs you control instead.</text>
 				<maintype>Creature</maintype>
 				<manacost></manacost>
 				<cmc>0</cmc>
-				<pt>3/3</pt>
+				<pt>0/0</pt>
 			</prop>
 			<tablerow>2</tablerow>
 			<token>1</token>
 		</card>
 		<card>
 			<name>Construct HSR</name>
-			<text>At the beginning of your upkeep, each opponent loses 1 life.
-If this creature would die, exile all Constructs you control instead.</text>
+			<text>At the beginning of your end step, each opponent loses 1 life.
+Other Constructs you control get +2/+2.</text>
 			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/163.png" num="9">HSR</set>
 			<prop>
 				<layout>normal</layout>
@@ -2919,15 +2919,15 @@ If this creature would die, exile all Constructs you control instead.</text>
 				<maintype>Creature</maintype>
 				<manacost></manacost>
 				<cmc>0</cmc>
-				<pt>3/3</pt>
+				<pt>0/0</pt>
 			</prop>
 			<tablerow>2</tablerow>
 			<token>1</token>
 		</card>
 		<card>
 			<name>Construct HSR</name>
-			<text>At the beginning of your upkeep, each opponent loses 1 life.
-If this creature would die, exile all Constructs you control instead.</text>
+			<text>At the beginning of your end step, each opponent loses 1 life.
+Other Constructs you control get +2/+2.</text>
 			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/164.png" num="10">HSR</set>
 			<prop>
 				<layout>normal</layout>
@@ -2936,7 +2936,7 @@ If this creature would die, exile all Constructs you control instead.</text>
 				<maintype>Creature</maintype>
 				<manacost></manacost>
 				<cmc>0</cmc>
-				<pt>3/3</pt>
+				<pt>0/0</pt>
 			</prop>
 			<tablerow>2</tablerow>
 			<token>1</token>
@@ -3340,10 +3340,10 @@ If damage would be dealt to this creature while it has a +1/+1 counter on it, pr
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>Belobog</name>
-			<text>Whenever a creature you control enters, put a plan counter on this enchantment for each creature type it has that no other creature you control has, then scry that many.
-When the fifth plan counter is put on this enchantment, sacrifice it. When you do, put two +1/+1 counters on each creature you control.</text>
-			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/189.png" num="211">HSR</set>
+			<name>Reunification of Belobog</name>
+			<text>Whenever a creature you control enters, put a plan counter on this enchantment, then scry 1.
+When the fifth plan counter is put on this enchantment, sacrifice it. When you do, draw a card and put two +1/+1 counters on each creature you control.</text>
+			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/189.png" num="238">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3533,7 +3533,7 @@ If See You Tomorrow would be put into a graveyard from anywhere, reveal See You 
 			<name>Fluffy Across the Blue</name>
 			<text>Nonland permanents you control are historic. The same is true for permanent spells you control.
 Whenever you cast a historic spell, create a Treasure token.</text>
-			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/200.png" num="220">HSR</set>
+			<set rarity="rare" picurl="https://degasthepink.github.io/sets/HSR-files/img/200.png" num="219">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4051,7 +4051,7 @@ Whenever Qingque deals combat damage to a player, put a +1/+1 counter on Qingque
 		<card>
 			<name>Masked Fools</name>
 			<text>You may have this creature enter as a copy of a legendary creature you control or a legendary creature card in your graveyard with mana value 4 or less, except it isn&apos;t legendary.</text>
-			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/230.png" num="224">HSR</set>
+			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/230.png" num="223">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>

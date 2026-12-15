@@ -43,7 +43,7 @@ html body .button-grid button {
 	font-weight: 500;
 	font-size: 12.6px; /* 90% of the default 14px */
 	border: 1px solid transparent;
-	border-radius: 10px;
+	border-radius: 4px;
 }
 html body .button-grid button:hover {
 	background-color: #000000;
