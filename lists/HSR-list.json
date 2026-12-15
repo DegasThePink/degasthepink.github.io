@@ -945,7 +945,7 @@
     },
     {
         "card_name": "Seele, Butterfly of Tempest",
-        "number": 153,
+        "number": 154,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1344,12 +1344,12 @@
         "position": "308"
     },
     {
-        "card_name": "Romantic Rendezvous",
+        "card_name": "Roaring Thunderclap",
         "number": 151,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
-        "position": "63"
+        "position": "180"
     },
     {
         "card_name": "Luminary Wardance",
@@ -1384,12 +1384,12 @@
         "position": "80"
     },
     {
-        "card_name": "Sableclaw Wolftrooper",
+        "card_name": "Romantic Rendezvous",
         "number": 152,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
-        "position": "94"
+        "position": "63"
     },
     {
         "card_name": "Mara-Struck Soldier",
@@ -1424,12 +1424,12 @@
         "position": "197"
     },
     {
-        "card_name": "Shock",
-        "number": 154,
+        "card_name": "Sableclaw Wolftrooper",
+        "number": 153,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
-        "position": "180"
+        "position": "94"
     },
     {
         "card_name": "Memosnatcher",

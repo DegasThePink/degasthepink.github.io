@@ -1,4 +1,12 @@
-﻿VERSION 31 CHANGELOG
+﻿VERSION 32 CHANGELOG
+====================
+
+Roaring Thunderclap added.
+
+Shock removed.
+
+
+VERSION 31 CHANGELOG
 ====================
 
 Reunification of Belobog added.

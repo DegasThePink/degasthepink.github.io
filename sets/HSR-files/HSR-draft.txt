@@ -255,7 +255,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{1}{R}{R}",
 			"type": "Legendary Creature — Human Rogue",
-			"collector_number": "153",
+			"collector_number": "154",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/25.png"
 			}
@@ -626,7 +626,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{R}",
 			"type": "Sorcery",
-			"collector_number": "151",
+			"collector_number": "152",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/63.png"
 			}
@@ -921,7 +921,7 @@
 			"rarity": "common",
 			"mana_cost": "{3}{R}",
 			"type": "Creature — Wolf Warrior",
-			"collector_number": "152",
+			"collector_number": "153",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/94.png"
 			}
@@ -1771,11 +1771,11 @@
 			}
 		},
 		{
-			"name": "Shock",
+			"name": "Roaring Thunderclap",
 			"rarity": "common",
 			"mana_cost": "{R}",
 			"type": "Instant",
-			"collector_number": "154",
+			"collector_number": "151",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/180.png"
 			}
@@ -3332,7 +3332,7 @@
 	8 Field Personnel
 	8 Arbiter of the Lost Abyss
 	8 Thundercoil
-	8 Shock
+	8 Roaring Thunderclap
 	8 Too Spicy for You
 	8 Wishpower Overload
 	8 Remains of Voracity
@@ -3407,7 +3407,7 @@
 	8 Field Personnel
 	8 Arbiter of the Lost Abyss
 	8 Thundercoil
-	8 Shock
+	8 Roaring Thunderclap
 	8 Too Spicy for You
 	8 Wishpower Overload
 	3 Trailblazer's Boots
@@ -3592,7 +3592,7 @@
 	6 Malefic Ape
 	12 Thundercoil
 	6 True Sting
-	12 Shock
+	12 Roaring Thunderclap
 	12 Too Spicy for You
 	12 Wishpower Overload
 	1 The Ambrosial Arbor
@@ -3853,7 +3853,7 @@
 	15 Malefic Ape
 	6 Thundercoil
 	15 True Sting
-	6 Shock
+	6 Roaring Thunderclap
 	6 Too Spicy for You
 	6 Wishpower Overload
 	4 The Ambrosial Arbor

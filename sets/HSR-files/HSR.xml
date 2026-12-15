@@ -452,7 +452,7 @@ If an ability of an Angel or a Nameless you control triggers, that ability trigg
 			<name>Seele, Butterfly of Tempest</name>
 			<text>Haste
 Whenever a blocking creature dies during your turn, put a +1/+1 counter on Seele. Untap Seele.</text>
-			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/25.png" num="153">HSR</set>
+			<set rarity="uncommon" picurl="https://degasthepink.github.io/sets/HSR-files/img/25.png" num="154">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1157,7 +1157,7 @@ When Sparxie enters, you may have each player discard their hand, then draw that
 		<card>
 			<name>Romantic Rendezvous</name>
 			<text>Discard a card, then draw two cards.</text>
-			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/63.png" num="151">HSR</set>
+			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/63.png" num="152">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1732,7 +1732,7 @@ At the beginning of combat on your turn, creatures you control gain first strike
 			<name>Sableclaw Wolftrooper</name>
 			<text>Trample
 Whenever this creature deals combat damage to a player, that player gets two bleed counters. (You lose 1 life for each bleed counter removed from you. At the beginning of your upkeep, remove half of them, rounded up.)</text>
-			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/94.png" num="152">HSR</set>
+			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/94.png" num="153">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3198,9 +3198,9 @@ When this creature enters, target player discards a card.</text>
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>Shock</name>
-			<text>Shock deals 2 damage to any target.</text>
-			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/180.png" num="154">HSR</set>
+			<name>Roaring Thunderclap</name>
+			<text>Roaring Thunderclap deals 2 damage to any target. If you trailblazed this turn, you may discard a card. If you do, draw a card. (You trailblaze the first time an opponent loses life during each combat on your turn.)</text>
+			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/180.png" num="151">HSR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
