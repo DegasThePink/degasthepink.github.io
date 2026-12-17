@@ -1,4 +1,35 @@
-﻿VERSION 32 CHANGELOG
+﻿VERSION 33 CHANGELOG
+====================
+
+Snakeskin Veil added.
+
+Giant Growth removed.
+
+Phantasmoon Games
+cost: {1}{B}{R} => {B}{R}
+rules_text: Whenever you discard one or more cards, put a plan counter on this enchantment and draw a card.
+When the seventh plan counter is put on this enchantment, sacrifice it. When you do, choose one —
+• Search your library for a card, exile it, then shuffle. You may play it until the end of your next turn without paying its mana cost.
+• Put target permanent card from a graveyard onto the battlefield under your control. => Whenever you discard for the first time each turn, put a plan counter on this enchantment and draw a card.
+When the seventh plan counter is put on this enchantment, sacrifice it. When you do, search your library and/or a graveyard for a card, exile it, then shuffle. Until your next end step, you may play that card without paying its mana cost.
+
+Hyacine, the Sky
+rules_text: Lifelink
+When Hyacine enters, create Little Ica, a legendary 2/2 white Pegasus Spirit creature token with flying.
+Whenever you gain life, if you control Little Ica, put a +1/+1 counter on it. Otherwise, create Little Ica. => Lifelink
+Whenever you gain life, put a +1/+1 counter on Little Ica if you control it. Otherwise, create Little Ica, a legendary 2/2 white Pegasus Spirit creature token with flying.
+
+Vibrant Cityscape
+rules_text: Sacrifice this land: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle. => {T}, Sacrifice this land: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle.
+
+Arbiter of the Lost Abyss
+rules_text: Trample, haste
+This creature enters with two +1/+1 counters on it. => Trample, haste
+When this creature dies, put two +1/+1 counters on target creature you control.
+pt: 3/1 => 4/1
+
+
+VERSION 32 CHANGELOG
 ====================
 
 Roaring Thunderclap added.

@@ -559,7 +559,7 @@
 			"rarity": "common",
 			"mana_cost": "{3}{G}",
 			"type": "Creature — Zombie Soldier",
-			"collector_number": "190",
+			"collector_number": "189",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/56.png"
 			}
@@ -892,7 +892,7 @@
 		{
 			"name": "Phantasmoon Games",
 			"rarity": "mythic",
-			"mana_cost": "{1}{B}{R}",
+			"mana_cost": "{B}{R}",
 			"type": "Enchantment — Plan",
 			"collector_number": "236",
 			"image_uris": {
@@ -941,7 +941,7 @@
 			"rarity": "common",
 			"mana_cost": "{G}",
 			"type": "Artifact Creature — Wolf Robot",
-			"collector_number": "186",
+			"collector_number": "185",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/96.png"
 			}
@@ -961,7 +961,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{G}",
 			"type": "Sorcery",
-			"collector_number": "188",
+			"collector_number": "187",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/98.png"
 			}
@@ -1111,7 +1111,7 @@
 			"rarity": "common",
 			"mana_cost": "{2}{G}",
 			"type": "Creature — Human Cleric",
-			"collector_number": "191",
+			"collector_number": "190",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/113.png"
 			}
@@ -1238,7 +1238,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{1}{G}",
 			"type": "Legendary Creature — Beast Nameless Pilot",
-			"collector_number": "193",
+			"collector_number": "192",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/126.png"
 			}
@@ -1485,7 +1485,7 @@
 			"rarity": "rare",
 			"mana_cost": "{2}{G}",
 			"type": "Legendary Creature — Fox Doctor",
-			"collector_number": "187",
+			"collector_number": "186",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/151.png"
 			}
@@ -1675,7 +1675,7 @@
 			"rarity": "common",
 			"mana_cost": "{2}{G}",
 			"type": "Creature — Illusion Citizen",
-			"collector_number": "183",
+			"collector_number": "182",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/170.png"
 			}
@@ -1745,7 +1745,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{2}{G}",
 			"type": "Creature — Spirit Ape",
-			"collector_number": "189",
+			"collector_number": "188",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/177.png"
 			}
@@ -1875,17 +1875,17 @@
 			"rarity": "common",
 			"mana_cost": "{1}{G}",
 			"type": "Sorcery",
-			"collector_number": "195",
+			"collector_number": "194",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/190.png"
 			}
 		},
 		{
-			"name": "Giant Growth",
+			"name": "Snakeskin Veil",
 			"rarity": "common",
 			"mana_cost": "{G}",
 			"type": "Instant",
-			"collector_number": "182",
+			"collector_number": "196",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/191.png"
 			}
@@ -1925,7 +1925,7 @@
 			"rarity": "common",
 			"mana_cost": "{2}{G}",
 			"type": "Creature — Human Soldier",
-			"collector_number": "196",
+			"collector_number": "195",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/195.png"
 			}
@@ -2075,7 +2075,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{2}{G}",
 			"type": "Sorcery",
-			"collector_number": "184",
+			"collector_number": "183",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/210.png"
 			}
@@ -2485,7 +2485,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{2}{G}{G}",
 			"type": "Creature — Insect Horror",
-			"collector_number": "185",
+			"collector_number": "184",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/251.png"
 			}
@@ -2805,7 +2805,7 @@
 			"rarity": "rare",
 			"mana_cost": "{1}{G}{G}",
 			"type": "Sorcery",
-			"collector_number": "194",
+			"collector_number": "193",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/283.png"
 			}
@@ -3035,7 +3035,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{3}{G}",
 			"type": "Sorcery",
-			"collector_number": "192",
+			"collector_number": "191",
 			"image_uris": {
 				"en": "https://degasthepink.github.io/sets/HSR-files/img/306.png"
 			}
@@ -3336,7 +3336,7 @@
 	8 Too Spicy for You
 	8 Wishpower Overload
 	8 Remains of Voracity
-	8 Giant Growth
+	8 Snakeskin Veil
 	8 Indelible Promise
 	8 Shadow Guard
 	8 This World Does Not Welcome You
@@ -3413,7 +3413,7 @@
 	3 Trailblazer's Boots
 	3 Planar Cleansing
 	8 Remains of Voracity
-	8 Giant Growth
+	8 Snakeskin Veil
 	8 Indelible Promise
 	8 Shadow Guard
 	8 This World Does Not Welcome You
@@ -3599,7 +3599,7 @@
 	6 Daybreak Squadron
 	6 Reunification of Belobog
 	12 Remains of Voracity
-	12 Giant Growth
+	12 Snakeskin Veil
 	2 Pearl of Appraisal
 	12 Indelible Promise
 	6 Borisin Warhead
@@ -3860,7 +3860,7 @@
 	15 Daybreak Squadron
 	15 Reunification of Belobog
 	6 Remains of Voracity
-	6 Giant Growth
+	6 Snakeskin Veil
 	7 Pearl of Appraisal
 	6 Indelible Promise
 	15 Borisin Warhead

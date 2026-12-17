@@ -273,7 +273,7 @@
     },
     {
         "card_name": "Jiaoqiu, Gastropolitical Harmony",
-        "number": 187,
+        "number": 186,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -313,7 +313,7 @@
     },
     {
         "card_name": "Punchline",
-        "number": 194,
+        "number": 193,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -673,7 +673,7 @@
     },
     {
         "card_name": "Happiness Surgery",
-        "number": 184,
+        "number": 183,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -713,7 +713,7 @@
     },
     {
         "card_name": "Harbinger of Death",
-        "number": 185,
+        "number": 184,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -753,7 +753,7 @@
     },
     {
         "card_name": "Malefic Ape",
-        "number": 189,
+        "number": 188,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -793,7 +793,7 @@
     },
     {
         "card_name": "Nymph Collectibles",
-        "number": 192,
+        "number": 191,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -833,7 +833,7 @@
     },
     {
         "card_name": "Pom-Pom of the Astral Express",
-        "number": 193,
+        "number": 192,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
@@ -1232,12 +1232,12 @@
         "position": "223"
     },
     {
-        "card_name": "Giant Growth",
+        "card_name": "Graphia Academy Lecturer",
         "number": 182,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
-        "position": "191"
+        "position": "170"
     },
     {
         "card_name": "Peppy Found Something",
@@ -1272,12 +1272,12 @@
         "position": "285"
     },
     {
-        "card_name": "Graphia Academy Lecturer",
-        "number": 183,
+        "card_name": "Howling Casket",
+        "number": 185,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
-        "position": "170"
+        "position": "96"
     },
     {
         "card_name": "Silvermane Guards",
@@ -1312,12 +1312,12 @@
         "position": "264"
     },
     {
-        "card_name": "Howling Casket",
-        "number": 186,
+        "card_name": "Luminary Wardance",
+        "number": 187,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
-        "position": "96"
+        "position": "98"
     },
     {
         "card_name": "Silvermane Lieutenant",
@@ -1352,12 +1352,12 @@
         "position": "180"
     },
     {
-        "card_name": "Luminary Wardance",
-        "number": 188,
+        "card_name": "Mara-Struck Soldier",
+        "number": 189,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
-        "position": "98"
+        "position": "56"
     },
     {
         "card_name": "Sky-Faring Helm Master",
@@ -1392,12 +1392,12 @@
         "position": "63"
     },
     {
-        "card_name": "Mara-Struck Soldier",
+        "card_name": "Memosnatcher",
         "number": 190,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
-        "position": "56"
+        "position": "113"
     },
     {
         "card_name": "Tonal Harmony",
@@ -1432,12 +1432,12 @@
         "position": "94"
     },
     {
-        "card_name": "Memosnatcher",
-        "number": 191,
+        "card_name": "Remains of Voracity",
+        "number": 194,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
-        "position": "113"
+        "position": "190"
     },
     {
         "card_name": "Transactional Recovery",
@@ -1472,12 +1472,12 @@
         "position": "85"
     },
     {
-        "card_name": "Remains of Voracity",
+        "card_name": "Shadow Guard",
         "number": 195,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
-        "position": "190"
+        "position": "195"
     },
     {
         "card_name": "Underworld Doctor",
@@ -1512,12 +1512,12 @@
         "position": "181"
     },
     {
-        "card_name": "Shadow Guard",
+        "card_name": "Snakeskin Veil",
         "number": 196,
         "shape": "normal",
         "set": "HSR",
         "rotated": false,
-        "position": "195"
+        "position": "191"
     },
     {
         "card_name": "Unwelcome Guests",
