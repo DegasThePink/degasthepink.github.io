@@ -1,4 +1,14 @@
-﻿VERSION 33 CHANGELOG
+﻿VERSION 34 CHANGELOG
+====================
+
+Cosmic Reboot added.
+Vengeful Matriarch added.
+
+Cosmic Reversal removed.
+Vengeful Ancestor removed.
+
+
+VERSION 33 CHANGELOG
 ====================
 
 Snakeskin Veil added.

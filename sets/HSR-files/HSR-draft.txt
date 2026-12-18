@@ -716,7 +716,7 @@
 			}
 		},
 		{
-			"name": "Cosmic Reversal",
+			"name": "Cosmic Reboot",
 			"rarity": "common",
 			"mana_cost": "{B}",
 			"type": "Instant",
@@ -1661,7 +1661,7 @@
 			}
 		},
 		{
-			"name": "Vengeful Ancestor",
+			"name": "Vengeful Matriarch",
 			"rarity": "common",
 			"mana_cost": "{1}{W}",
 			"type": "Creature — Spirit Angel Performer",
@@ -3307,7 +3307,7 @@
 	8 Unwelcome Guests
 	8 Silvermane Guards
 	8 Transactional Recovery
-	8 Cosmic Reversal
+	8 Cosmic Reboot
 	8 When Geniuses Meet
 	8 Lesser Sting
 	8 Remnants of Comedy
@@ -3325,7 +3325,7 @@
 	8 Voidranger: Reaver
 	8 Voidranger: Trampler
 	8 Denizens of Abundance
-	8 Vengeful Ancestor
+	8 Vengeful Matriarch
 	8 Graphia Academy Lecturer
 	8 Synthetic Black Hole
 	8 Aggressive Reading Material
@@ -3381,7 +3381,7 @@
 	8 Unwelcome Guests
 	8 Silvermane Guards
 	8 Transactional Recovery
-	8 Cosmic Reversal
+	8 Cosmic Reboot
 	8 When Geniuses Meet
 	8 Lesser Sting
 	8 Remnants of Comedy
@@ -3400,7 +3400,7 @@
 	8 Voidranger: Trampler
 	3 Aglaea's Wheelchair
 	8 Denizens of Abundance
-	8 Vengeful Ancestor
+	8 Vengeful Matriarch
 	8 Graphia Academy Lecturer
 	8 Synthetic Black Hole
 	8 Aggressive Reading Material
@@ -3518,7 +3518,7 @@
 	12 Silvermane Guards
 	2 Horizon of Existence
 	12 Transactional Recovery
-	12 Cosmic Reversal
+	12 Cosmic Reboot
 	12 When Geniuses Meet
 	6 Weakness Break
 	6 Asta, Head Researcher
@@ -3581,7 +3581,7 @@
 	6 Aftertaste
 	12 Denizens of Abundance
 	6 Darting Arrow
-	12 Vengeful Ancestor
+	12 Vengeful Matriarch
 	12 Graphia Academy Lecturer
 	6 Heavenly Flare
 	12 Synthetic Black Hole
@@ -3779,7 +3779,7 @@
 	6 Silvermane Guards
 	7 Horizon of Existence
 	6 Transactional Recovery
-	6 Cosmic Reversal
+	6 Cosmic Reboot
 	6 When Geniuses Meet
 	15 Weakness Break
 	15 Asta, Head Researcher
@@ -3842,7 +3842,7 @@
 	15 Aftertaste
 	6 Denizens of Abundance
 	15 Darting Arrow
-	6 Vengeful Ancestor
+	6 Vengeful Matriarch
 	6 Graphia Academy Lecturer
 	15 Heavenly Flare
 	6 Synthetic Black Hole

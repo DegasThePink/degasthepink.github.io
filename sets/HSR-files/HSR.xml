@@ -5,7 +5,7 @@
 			<name>HSR</name>
 			<longname>Honkai: Star Rail</longname>
 			<settype>Custom</settype>
-			<releasedate>2026-12-17</releasedate>
+			<releasedate>2026-12-18</releasedate>
 		</set>
 	</sets>
 	<cards>
@@ -1340,8 +1340,8 @@ When this creature enters, you may return another target nonland permanent you c
 			<tablerow>3</tablerow>
 		</card>
 		<card>
-			<name>Cosmic Reversal</name>
-			<text>Until end of turn, target creature gains &quot;When this creature dies, return it to the battlefield tapped under its owner&apos;s control and target player loses 2 life.&quot;</text>
+			<name>Cosmic Reboot</name>
+			<text>Until end of turn, target creature gains &quot;When this creature dies, it deals 2 damage to target player. Return it to the battlefield tapped under its owner&apos;s control.&quot;</text>
 			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/73.png" num="91">HSR</set>
 			<prop>
 				<layout>normal</layout>
@@ -3008,7 +3008,7 @@ Darting Arrow deals 5 damage to target creature. If that creature would die this
 			<tablerow>3</tablerow>
 		</card>
 		<card>
-			<name>Vengeful Ancestor</name>
+			<name>Vengeful Matriarch</name>
 			<text>Whenever another creature you control dies, if it&apos;s the first time a creature you controlled has died this turn, put a +1/+1 counter on this creature.</text>
 			<set rarity="common" picurl="https://degasthepink.github.io/sets/HSR-files/img/169.png" num="44">HSR</set>
 			<prop>
