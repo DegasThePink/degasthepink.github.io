@@ -687,10 +687,10 @@
             "number": 228,
             "color_identity": "BR",
             "cost": "{B}{R}",
-            "rules_text": "[i](Gain the next level as a sorcery to add its ability.)[/i]\nWhen this Class enters, put a menace counter on target creature you control.\n{B} Level 2\nWhenever a player draws their second card each turn, that player discards a card.\n{1}{R}{B} Level 3\nWhenever one or more cards are put into a graveyard from a hand or library, this Class deals 1 damage to target player and you gain 1 life.\n",
+            "rules_text": "[i](Gain the next level as a sorcery to add its ability.)[/i]\nWhen this Class enters, put a menace counter on target creature you control.\n{B} Level 2\nWhenever a player draws their second card each turn, you may have each player discard a card.\n{1}{R}{B} Level 3\nWhenever one or more cards are put into a player's graveyard from their hand or library, this Class deals 1 damage to target player and you gain 1 life.\n",
             "flavor_text": "[i][/i]",
             "pt": "",
-            "special_text": "[i](Gain the next level as a sorcery to add its ability.)[/i]\nWhen this Class enters, put a menace counter on target creature you control.\n{B} Level 2\nWhenever a player draws their second card each turn, that player discards a card.\n{1}{R}{B} Level 3\nWhenever one or more cards are put into a graveyard from a hand or library, this Class deals 1 damage to target player and you gain 1 life.\n",
+            "special_text": "[i](Gain the next level as a sorcery to add its ability.)[/i]\nWhen this Class enters, put a menace counter on target creature you control.\n{B} Level 2\nWhenever a player draws their second card each turn, you may have each player discard a card.\n{1}{R}{B} Level 3\nWhenever one or more cards are put into a player's graveyard from their hand or library, this Class deals 1 damage to target player and you gain 1 life.\n",
             "shape": "class",
             "set": "HSR",
             "loyalty": "",
@@ -1496,14 +1496,14 @@
             "notes": ""
         },
         {
-            "card_name": "Cosmic Reboot",
+            "card_name": "Cosmic Reversal",
             "color": "B",
             "rarity": "common",
             "type": "Instant",
             "number": 91,
             "color_identity": "B",
             "cost": "{B}",
-            "rules_text": "Until end of turn, target creature gains \u201cWhen this creature dies, it deals 2 damage to target player. Return it to the battlefield tapped under its owner's control.\u201d",
+            "rules_text": "Until end of turn, target creature gains \u201cWhen this creature dies, return it to the battlefield tapped under its owner's control and target player loses 2 life.\u201d",
             "flavor_text": "[i]\u201cYou have been elated.\u201d\n\u2014Aha[/i]",
             "pt": "",
             "special_text": "",
@@ -1877,39 +1877,6 @@
             "notes": ""
         },
         {
-            "card_name": "Nihilux",
-            "color": "BR",
-            "rarity": "mythic",
-            "type": "Legendary Creature \u2014 Avatar",
-            "number": 224,
-            "color_identity": "BR",
-            "cost": "{B}{R}",
-            "rules_text": "[i]Delirium[/i] \u2014 When Nihilux enters and at the beginning of your upkeep, if there are four or more card types among cards in your graveyard, transform Nihilux.",
-            "flavor_text": "[i]\u201cLook! That's me breaking the fourth wall.\u201d[/i]",
-            "pt": "2/3",
-            "special_text": "",
-            "shape": "transform double faced",
-            "set": "HSR",
-            "loyalty": "",
-            "artist": "HOYOVERSE",
-            "alias": "",
-            "position": "92",
-            "card_name2": "Aha, Aeon of Elation",
-            "color2": "BR",
-            "type2": "Legendary Creature \u2014 Avatar",
-            "cost2": "",
-            "rules_text2": "Aha's power and toughness are each equal to the number of creatures on the battlefield.\nAt the beginning of combat on your turn, creatures you control gain first strike until end of turn if a creature you control has first strike. The same is true for deathtouch, hexproof, lifelink, prowess, menace, trample, and vigilance.",
-            "flavor_text2": "[i]\u201cLet there be laughter!\u201d[/i]",
-            "pt2": "*/*",
-            "special_text2": "",
-            "loyalty2": "",
-            "artist2": "HOYOVERSE",
-            "alias2": "",
-            "rules_text3": "",
-            "rotated": false,
-            "notes": "\n"
-        },
-        {
             "card_name": "Sableclaw Wolftrooper",
             "color": "R",
             "rarity": "common",
@@ -1926,7 +1893,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "94",
+            "position": "92",
             "rotated": false,
             "notes": ""
         },
@@ -1947,7 +1914,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "95",
+            "position": "93",
             "rotated": false,
             "notes": ""
         },
@@ -1968,7 +1935,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "96",
+            "position": "94",
             "rotated": false,
             "notes": ""
         },
@@ -1989,7 +1956,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "97",
+            "position": "95",
             "rotated": false,
             "notes": ""
         },
@@ -2010,7 +1977,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "98",
+            "position": "96",
             "rotated": false,
             "notes": ""
         },
@@ -2031,7 +1998,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "99",
+            "position": "97",
             "rotated": false,
             "notes": ""
         },
@@ -2052,7 +2019,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "100",
+            "position": "98",
             "rotated": false,
             "notes": ""
         },
@@ -2073,7 +2040,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "101",
+            "position": "99",
             "rotated": false,
             "notes": ""
         },
@@ -2094,112 +2061,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "102",
-            "rotated": false,
-            "notes": ""
-        },
-        {
-            "card_name": "Mountain",
-            "color": "",
-            "rarity": "common",
-            "type": "Basic Land \u2014 Mountain",
-            "number": 278,
-            "color_identity": "R",
-            "cost": "",
-            "rules_text": "",
-            "flavor_text": "[i][/i]",
-            "pt": "",
-            "special_text": "",
-            "shape": "normal",
-            "set": "HSR",
-            "loyalty": "",
-            "artist": "HOYOVERSE",
-            "alias": "",
-            "position": "103",
-            "rotated": false,
-            "notes": ""
-        },
-        {
-            "card_name": "Plains",
-            "color": "",
-            "rarity": "common",
-            "type": "Basic Land \u2014 Plains",
-            "number": 271,
-            "color_identity": "W",
-            "cost": "",
-            "rules_text": "",
-            "flavor_text": "[i][/i]",
-            "pt": "",
-            "special_text": "",
-            "shape": "normal",
-            "set": "HSR",
-            "loyalty": "",
-            "artist": "HOYOVERSE",
-            "alias": "",
-            "position": "104",
-            "rotated": false,
-            "notes": ""
-        },
-        {
-            "card_name": "Swamp",
-            "color": "",
-            "rarity": "common",
-            "type": "Basic Land \u2014 Swamp",
-            "number": 275,
-            "color_identity": "B",
-            "cost": "",
-            "rules_text": "",
-            "flavor_text": "[i][/i]",
-            "pt": "",
-            "special_text": "",
-            "shape": "normal",
-            "set": "HSR",
-            "loyalty": "",
-            "artist": "HOYOVERSE",
-            "alias": "",
-            "position": "105",
-            "rotated": false,
-            "notes": ""
-        },
-        {
-            "card_name": "Forest",
-            "color": "",
-            "rarity": "common",
-            "type": "Basic Land \u2014 Forest",
-            "number": 279,
-            "color_identity": "G",
-            "cost": "",
-            "rules_text": "",
-            "flavor_text": "[i][/i]",
-            "pt": "",
-            "special_text": "",
-            "shape": "normal",
-            "set": "HSR",
-            "loyalty": "",
-            "artist": "HOYOVERSE",
-            "alias": "",
-            "position": "106",
-            "rotated": false,
-            "notes": ""
-        },
-        {
-            "card_name": "Island",
-            "color": "",
-            "rarity": "common",
-            "type": "Basic Land \u2014 Island",
-            "number": 274,
-            "color_identity": "U",
-            "cost": "",
-            "rules_text": "",
-            "flavor_text": "[i][/i]",
-            "pt": "",
-            "special_text": "",
-            "shape": "normal",
-            "set": "HSR",
-            "loyalty": "",
-            "artist": "HOYOVERSE",
-            "alias": "",
-            "position": "107",
+            "position": "100",
             "rotated": false,
             "notes": ""
         },
@@ -2220,7 +2082,112 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "108",
+            "position": "101",
+            "rotated": false,
+            "notes": ""
+        },
+        {
+            "card_name": "Plains",
+            "color": "",
+            "rarity": "common",
+            "type": "Basic Land \u2014 Plains",
+            "number": 271,
+            "color_identity": "W",
+            "cost": "",
+            "rules_text": "",
+            "flavor_text": "[i][/i]",
+            "pt": "",
+            "special_text": "",
+            "shape": "normal",
+            "set": "HSR",
+            "loyalty": "",
+            "artist": "HOYOVERSE",
+            "alias": "",
+            "position": "102",
+            "rotated": false,
+            "notes": ""
+        },
+        {
+            "card_name": "Swamp",
+            "color": "",
+            "rarity": "common",
+            "type": "Basic Land \u2014 Swamp",
+            "number": 275,
+            "color_identity": "B",
+            "cost": "",
+            "rules_text": "",
+            "flavor_text": "[i][/i]",
+            "pt": "",
+            "special_text": "",
+            "shape": "normal",
+            "set": "HSR",
+            "loyalty": "",
+            "artist": "HOYOVERSE",
+            "alias": "",
+            "position": "103",
+            "rotated": false,
+            "notes": ""
+        },
+        {
+            "card_name": "Forest",
+            "color": "",
+            "rarity": "common",
+            "type": "Basic Land \u2014 Forest",
+            "number": 279,
+            "color_identity": "G",
+            "cost": "",
+            "rules_text": "",
+            "flavor_text": "[i][/i]",
+            "pt": "",
+            "special_text": "",
+            "shape": "normal",
+            "set": "HSR",
+            "loyalty": "",
+            "artist": "HOYOVERSE",
+            "alias": "",
+            "position": "104",
+            "rotated": false,
+            "notes": ""
+        },
+        {
+            "card_name": "Island",
+            "color": "",
+            "rarity": "common",
+            "type": "Basic Land \u2014 Island",
+            "number": 274,
+            "color_identity": "U",
+            "cost": "",
+            "rules_text": "",
+            "flavor_text": "[i][/i]",
+            "pt": "",
+            "special_text": "",
+            "shape": "normal",
+            "set": "HSR",
+            "loyalty": "",
+            "artist": "HOYOVERSE",
+            "alias": "",
+            "position": "105",
+            "rotated": false,
+            "notes": ""
+        },
+        {
+            "card_name": "Mountain",
+            "color": "",
+            "rarity": "common",
+            "type": "Basic Land \u2014 Mountain",
+            "number": 278,
+            "color_identity": "R",
+            "cost": "",
+            "rules_text": "",
+            "flavor_text": "[i][/i]",
+            "pt": "",
+            "special_text": "",
+            "shape": "normal",
+            "set": "HSR",
+            "loyalty": "",
+            "artist": "HOYOVERSE",
+            "alias": "",
+            "position": "106",
             "rotated": false,
             "notes": ""
         },
@@ -2241,7 +2208,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "109",
+            "position": "107",
             "rotated": false,
             "notes": ""
         },
@@ -2262,7 +2229,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "110",
+            "position": "108",
             "rotated": false,
             "notes": ""
         },
@@ -2283,7 +2250,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "111",
+            "position": "109",
             "rotated": false,
             "notes": ""
         },
@@ -2304,7 +2271,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "112",
+            "position": "110",
             "rotated": false,
             "notes": ""
         },
@@ -2325,7 +2292,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "113",
+            "position": "111",
             "rotated": false,
             "notes": ""
         },
@@ -2346,7 +2313,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "114",
+            "position": "112",
             "card_name2": "Trailblazer, Will of Akivili",
             "color2": "",
             "type2": "Legendary Creature \u2014 Human Avatar Nameless",
@@ -2379,7 +2346,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "116",
+            "position": "114",
             "rotated": false,
             "notes": ""
         },
@@ -2400,7 +2367,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "117",
+            "position": "115",
             "rotated": false,
             "notes": ""
         },
@@ -2421,7 +2388,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "118",
+            "position": "116",
             "rotated": false,
             "notes": ""
         },
@@ -2442,7 +2409,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "119",
+            "position": "117",
             "rotated": false,
             "notes": ""
         },
@@ -2463,7 +2430,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "120",
+            "position": "118",
             "rotated": false,
             "notes": ""
         },
@@ -2484,7 +2451,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "121",
+            "position": "119",
             "rotated": false,
             "notes": ""
         },
@@ -2505,7 +2472,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "122",
+            "position": "120",
             "rotated": false,
             "notes": ""
         },
@@ -2526,7 +2493,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "123",
+            "position": "121",
             "rotated": false,
             "notes": ""
         },
@@ -2547,7 +2514,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "124",
+            "position": "122",
             "rotated": false,
             "notes": ""
         },
@@ -2568,7 +2535,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "125",
+            "position": "123",
             "rotated": false,
             "notes": ""
         },
@@ -2589,7 +2556,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "126",
+            "position": "124",
             "rotated": false,
             "notes": ""
         },
@@ -2610,7 +2577,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "127",
+            "position": "125",
             "rotated": false,
             "notes": ""
         },
@@ -2631,7 +2598,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "128",
+            "position": "126",
             "rotated": false,
             "notes": ""
         },
@@ -2652,7 +2619,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "129",
+            "position": "127",
             "rotated": false,
             "notes": ""
         },
@@ -2673,7 +2640,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "130",
+            "position": "128",
             "rotated": false,
             "notes": ""
         },
@@ -2694,7 +2661,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "131",
+            "position": "129",
             "rotated": false,
             "notes": ""
         },
@@ -2715,7 +2682,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "132",
+            "position": "130",
             "rotated": false,
             "notes": ""
         },
@@ -2736,7 +2703,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "133",
+            "position": "131",
             "rotated": false,
             "notes": ""
         },
@@ -2757,7 +2724,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "134",
+            "position": "132",
             "rotated": false,
             "notes": ""
         },
@@ -2778,7 +2745,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "135",
+            "position": "133",
             "rotated": false,
             "notes": ""
         },
@@ -2799,7 +2766,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "136",
+            "position": "134",
             "rotated": false,
             "notes": ""
         },
@@ -2820,7 +2787,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "137",
+            "position": "135",
             "card_name2": "Silver Wolf LV.999",
             "color2": "BR",
             "type2": "Legendary Creature \u2014 Human Incarnation Rogue",
@@ -2853,7 +2820,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "139",
+            "position": "137",
             "rotated": false,
             "notes": "!land"
         },
@@ -2874,7 +2841,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "140",
+            "position": "138",
             "rotated": false,
             "notes": "!land"
         },
@@ -2895,7 +2862,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "141",
+            "position": "139",
             "rotated": false,
             "notes": "!land"
         },
@@ -2916,7 +2883,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "142",
+            "position": "140",
             "rotated": false,
             "notes": "!land"
         },
@@ -2937,7 +2904,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "143",
+            "position": "141",
             "rotated": false,
             "notes": "!land"
         },
@@ -2958,7 +2925,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "144",
+            "position": "142",
             "rotated": false,
             "notes": "!land"
         },
@@ -2979,7 +2946,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "145",
+            "position": "143",
             "rotated": false,
             "notes": "!land"
         },
@@ -3000,7 +2967,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "146",
+            "position": "144",
             "rotated": false,
             "notes": "!land"
         },
@@ -3021,7 +2988,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "147",
+            "position": "145",
             "rotated": false,
             "notes": "!land"
         },
@@ -3042,7 +3009,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "148",
+            "position": "146",
             "rotated": false,
             "notes": "!land"
         },
@@ -3063,7 +3030,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "149",
+            "position": "147",
             "rotated": false,
             "notes": ""
         },
@@ -3084,7 +3051,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "150",
+            "position": "148",
             "rotated": false,
             "notes": ""
         },
@@ -3105,7 +3072,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "151",
+            "position": "149",
             "rotated": false,
             "notes": ""
         },
@@ -3126,7 +3093,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "152",
+            "position": "150",
             "rotated": false,
             "notes": ""
         },
@@ -3147,7 +3114,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "153",
+            "position": "151",
             "rotated": false,
             "notes": ""
         },
@@ -3168,7 +3135,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "154",
+            "position": "152",
             "rotated": false,
             "notes": ""
         },
@@ -3189,7 +3156,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "155",
+            "position": "153",
             "rotated": false,
             "notes": ""
         },
@@ -3210,7 +3177,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "156",
+            "position": "154",
             "rotated": false,
             "notes": ""
         },
@@ -3231,7 +3198,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "157",
+            "position": "155",
             "rotated": false,
             "notes": ""
         },
@@ -3252,7 +3219,7 @@
             "loyalty": "",
             "artist": "\u7693\u6708-moonqshine",
             "alias": "Gavel of the Righteous",
-            "position": "158",
+            "position": "156",
             "rotated": false,
             "notes": ""
         },
@@ -3273,7 +3240,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "159",
+            "position": "157",
             "rotated": false,
             "notes": ""
         },
@@ -3294,7 +3261,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "160",
+            "position": "158",
             "rotated": false,
             "notes": ""
         },
@@ -3315,7 +3282,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "161",
+            "position": "159",
             "rotated": false,
             "notes": ""
         },
@@ -3336,7 +3303,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "162",
+            "position": "160",
             "rotated": false,
             "notes": ""
         },
@@ -3357,7 +3324,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "163",
+            "position": "161",
             "rotated": false,
             "notes": ""
         },
@@ -3378,7 +3345,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "164",
+            "position": "162",
             "rotated": false,
             "notes": ""
         },
@@ -3399,7 +3366,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "165",
+            "position": "163",
             "rotated": false,
             "notes": ""
         },
@@ -3420,7 +3387,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "166",
+            "position": "164",
             "rotated": false,
             "notes": ""
         },
@@ -3441,7 +3408,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "167",
+            "position": "165",
             "rotated": false,
             "notes": ""
         },
@@ -3462,7 +3429,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "168",
+            "position": "166",
             "rotated": false,
             "notes": ""
         },
@@ -3483,7 +3450,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "169",
+            "position": "167",
             "rotated": false,
             "notes": ""
         },
@@ -3504,7 +3471,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "170",
+            "position": "168",
             "rotated": false,
             "notes": ""
         },
@@ -3525,7 +3492,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "171",
+            "position": "169",
             "rotated": false,
             "notes": ""
         },
@@ -3546,7 +3513,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "172",
+            "position": "170",
             "rotated": false,
             "notes": ""
         },
@@ -3567,7 +3534,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "173",
+            "position": "171",
             "rotated": false,
             "notes": ""
         },
@@ -3588,7 +3555,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "174",
+            "position": "172",
             "rotated": false,
             "notes": ""
         },
@@ -3609,7 +3576,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "175",
+            "position": "173",
             "rotated": false,
             "notes": ""
         },
@@ -3630,7 +3597,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "176",
+            "position": "174",
             "rotated": false,
             "notes": ""
         },
@@ -3651,7 +3618,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "177",
+            "position": "175",
             "rotated": false,
             "notes": ""
         },
@@ -3672,7 +3639,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "178",
+            "position": "176",
             "rotated": false,
             "notes": ""
         },
@@ -3693,7 +3660,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "179",
+            "position": "177",
             "rotated": false,
             "notes": ""
         },
@@ -3714,7 +3681,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "180",
+            "position": "178",
             "rotated": false,
             "notes": ""
         },
@@ -3735,7 +3702,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "181",
+            "position": "179",
             "rotated": false,
             "notes": ""
         },
@@ -3756,7 +3723,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "182",
+            "position": "180",
             "rotated": false,
             "notes": ""
         },
@@ -3777,7 +3744,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "183",
+            "position": "181",
             "rotated": false,
             "notes": ""
         },
@@ -3798,7 +3765,7 @@
             "loyalty": "",
             "artist": "HappySmileFrend",
             "alias": "",
-            "position": "184",
+            "position": "182",
             "rotated": false,
             "notes": ""
         },
@@ -3819,7 +3786,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "185",
+            "position": "183",
             "rotated": false,
             "notes": ""
         },
@@ -3840,7 +3807,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "186",
+            "position": "184",
             "rotated": false,
             "notes": ""
         },
@@ -3861,7 +3828,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "187",
+            "position": "185",
             "rotated": false,
             "notes": ""
         },
@@ -3882,7 +3849,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "188",
+            "position": "186",
             "rotated": false,
             "notes": ""
         },
@@ -3903,7 +3870,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "189",
+            "position": "187",
             "rotated": false,
             "notes": ""
         },
@@ -3924,7 +3891,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "190",
+            "position": "188",
             "rotated": false,
             "notes": ""
         },
@@ -3945,7 +3912,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "191",
+            "position": "189",
             "rotated": false,
             "notes": ""
         },
@@ -3966,7 +3933,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "192",
+            "position": "190",
             "rotated": false,
             "notes": ""
         },
@@ -3987,7 +3954,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "193",
+            "position": "191",
             "rotated": false,
             "notes": ""
         },
@@ -4008,7 +3975,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "194",
+            "position": "192",
             "rotated": false,
             "notes": ""
         },
@@ -4029,7 +3996,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "195",
+            "position": "193",
             "rotated": false,
             "notes": ""
         },
@@ -4050,7 +4017,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "196",
+            "position": "194",
             "rotated": false,
             "notes": ""
         },
@@ -4071,7 +4038,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "197",
+            "position": "195",
             "rotated": false,
             "notes": ""
         },
@@ -4092,7 +4059,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "198",
+            "position": "196",
             "rotated": false,
             "notes": ""
         },
@@ -4113,7 +4080,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "Nexus of Fate",
-            "position": "199",
+            "position": "197",
             "rotated": false,
             "notes": ""
         },
@@ -4134,7 +4101,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "200",
+            "position": "198",
             "rotated": false,
             "notes": ""
         },
@@ -4155,7 +4122,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "201",
+            "position": "199",
             "rotated": false,
             "notes": ""
         },
@@ -4176,7 +4143,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "202",
+            "position": "200",
             "rotated": false,
             "notes": ""
         },
@@ -4197,7 +4164,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "203",
+            "position": "201",
             "rotated": false,
             "notes": ""
         },
@@ -4218,7 +4185,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "204",
+            "position": "202",
             "rotated": false,
             "notes": ""
         },
@@ -4239,7 +4206,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "205",
+            "position": "203",
             "rotated": false,
             "notes": ""
         },
@@ -4260,7 +4227,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "206",
+            "position": "204",
             "rotated": false,
             "notes": ""
         },
@@ -4281,7 +4248,7 @@
             "loyalty": "",
             "artist": "Cioccolatodorima",
             "alias": "",
-            "position": "207",
+            "position": "205",
             "rotated": false,
             "notes": ""
         },
@@ -4302,7 +4269,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "208",
+            "position": "206",
             "rotated": false,
             "notes": ""
         },
@@ -4323,7 +4290,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "209",
+            "position": "207",
             "rotated": false,
             "notes": ""
         },
@@ -4344,7 +4311,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "210",
+            "position": "208",
             "rotated": false,
             "notes": ""
         },
@@ -4365,7 +4332,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "211",
+            "position": "209",
             "rotated": false,
             "notes": ""
         },
@@ -4386,7 +4353,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "212",
+            "position": "210",
             "rotated": false,
             "notes": ""
         },
@@ -4407,7 +4374,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "213",
+            "position": "211",
             "rotated": false,
             "notes": ""
         },
@@ -4428,7 +4395,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "214",
+            "position": "212",
             "rotated": false,
             "notes": ""
         },
@@ -4449,7 +4416,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "215",
+            "position": "213",
             "rotated": false,
             "notes": ""
         },
@@ -4470,7 +4437,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "216",
+            "position": "214",
             "rotated": false,
             "notes": ""
         },
@@ -4491,7 +4458,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "217",
+            "position": "215",
             "rotated": false,
             "notes": ""
         },
@@ -4512,7 +4479,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "218",
+            "position": "216",
             "rotated": false,
             "notes": ""
         },
@@ -4533,7 +4500,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "219",
+            "position": "217",
             "rotated": false,
             "notes": ""
         },
@@ -4554,7 +4521,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "220",
+            "position": "218",
             "rotated": false,
             "notes": ""
         },
@@ -4575,7 +4542,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "221",
+            "position": "219",
             "rotated": false,
             "notes": ""
         },
@@ -4596,7 +4563,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "222",
+            "position": "220",
             "rotated": false,
             "notes": ""
         },
@@ -4617,7 +4584,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "223",
+            "position": "221",
             "rotated": false,
             "notes": ""
         },
@@ -4638,7 +4605,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "224",
+            "position": "222",
             "rotated": false,
             "notes": ""
         },
@@ -4659,7 +4626,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "225",
+            "position": "223",
             "rotated": false,
             "notes": ""
         },
@@ -4680,7 +4647,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "226",
+            "position": "224",
             "rotated": false,
             "notes": ""
         },
@@ -4701,7 +4668,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "227",
+            "position": "225",
             "rotated": false,
             "notes": ""
         },
@@ -4722,7 +4689,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "228",
+            "position": "226",
             "rotated": false,
             "notes": ""
         },
@@ -4743,7 +4710,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "229",
+            "position": "227",
             "rotated": false,
             "notes": ""
         },
@@ -4764,7 +4731,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "230",
+            "position": "228",
             "rotated": false,
             "notes": ""
         },
@@ -4785,7 +4752,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "231",
+            "position": "229",
             "rotated": false,
             "notes": ""
         },
@@ -4806,7 +4773,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "232",
+            "position": "230",
             "rotated": false,
             "notes": ""
         },
@@ -4827,7 +4794,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "233",
+            "position": "231",
             "rotated": false,
             "notes": ""
         },
@@ -4848,7 +4815,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "234",
+            "position": "232",
             "rotated": false,
             "notes": ""
         },
@@ -4869,7 +4836,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "235",
+            "position": "233",
             "rotated": false,
             "notes": ""
         },
@@ -4890,7 +4857,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "The Ozolith",
-            "position": "236",
+            "position": "234",
             "rotated": false,
             "notes": ""
         },
@@ -4911,7 +4878,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "237",
+            "position": "235",
             "rotated": false,
             "notes": ""
         },
@@ -4932,7 +4899,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "238",
+            "position": "236",
             "rotated": false,
             "notes": ""
         },
@@ -4953,7 +4920,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "239",
+            "position": "237",
             "rotated": false,
             "notes": ""
         },
@@ -4974,7 +4941,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "240",
+            "position": "238",
             "rotated": false,
             "notes": ""
         },
@@ -4995,7 +4962,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "241",
+            "position": "239",
             "rotated": false,
             "notes": ""
         },
@@ -5016,7 +4983,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "242",
+            "position": "240",
             "rotated": false,
             "notes": ""
         },
@@ -5037,7 +5004,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "243",
+            "position": "241",
             "rotated": false,
             "notes": ""
         },
@@ -5058,7 +5025,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "244",
+            "position": "242",
             "rotated": false,
             "notes": ""
         },
@@ -5079,7 +5046,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "245",
+            "position": "243",
             "rotated": false,
             "notes": ""
         },
@@ -5100,7 +5067,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "246",
+            "position": "244",
             "rotated": false,
             "notes": ""
         },
@@ -5121,7 +5088,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "247",
+            "position": "245",
             "rotated": false,
             "notes": ""
         },
@@ -5142,7 +5109,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "248",
+            "position": "246",
             "rotated": false,
             "notes": ""
         },
@@ -5163,7 +5130,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "249",
+            "position": "247",
             "rotated": false,
             "notes": ""
         },
@@ -5184,7 +5151,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "250",
+            "position": "248",
             "rotated": false,
             "notes": ""
         },
@@ -5205,7 +5172,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "251",
+            "position": "249",
             "rotated": false,
             "notes": ""
         },
@@ -5226,7 +5193,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "252",
+            "position": "250",
             "rotated": false,
             "notes": ""
         },
@@ -5247,7 +5214,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "253",
+            "position": "251",
             "rotated": false,
             "notes": ""
         },
@@ -5268,7 +5235,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "254",
+            "position": "252",
             "rotated": false,
             "notes": ""
         },
@@ -5289,7 +5256,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "255",
+            "position": "253",
             "rotated": false,
             "notes": ""
         },
@@ -5310,7 +5277,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "256",
+            "position": "254",
             "rotated": false,
             "notes": ""
         },
@@ -5331,7 +5298,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "257",
+            "position": "255",
             "rotated": false,
             "notes": ""
         },
@@ -5352,7 +5319,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "258",
+            "position": "256",
             "rotated": false,
             "notes": ""
         },
@@ -5373,7 +5340,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "Isochron Scepter",
-            "position": "259",
+            "position": "257",
             "rotated": false,
             "notes": ""
         },
@@ -5394,7 +5361,7 @@
             "loyalty": "",
             "artist": "dorkdragon",
             "alias": "",
-            "position": "260",
+            "position": "258",
             "rotated": false,
             "notes": ""
         },
@@ -5415,7 +5382,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "Repulse",
-            "position": "261",
+            "position": "259",
             "rotated": false,
             "notes": ""
         },
@@ -5436,7 +5403,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "262",
+            "position": "260",
             "rotated": false,
             "notes": ""
         },
@@ -5457,7 +5424,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "263",
+            "position": "261",
             "rotated": false,
             "notes": ""
         },
@@ -5478,7 +5445,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "264",
+            "position": "262",
             "rotated": false,
             "notes": ""
         },
@@ -5499,7 +5466,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "265",
+            "position": "263",
             "rotated": false,
             "notes": ""
         },
@@ -5520,7 +5487,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "266",
+            "position": "264",
             "rotated": false,
             "notes": ""
         },
@@ -5541,7 +5508,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "267",
+            "position": "265",
             "rotated": false,
             "notes": ""
         },
@@ -5562,7 +5529,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "268",
+            "position": "266",
             "rotated": false,
             "notes": ""
         },
@@ -5583,7 +5550,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "269",
+            "position": "267",
             "rotated": false,
             "notes": ""
         },
@@ -5604,7 +5571,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "270",
+            "position": "268",
             "rotated": false,
             "notes": ""
         },
@@ -5625,7 +5592,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "271",
+            "position": "269",
             "rotated": false,
             "notes": ""
         },
@@ -5646,7 +5613,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "272",
+            "position": "270",
             "rotated": false,
             "notes": ""
         },
@@ -5667,7 +5634,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "273",
+            "position": "271",
             "rotated": false,
             "notes": ""
         },
@@ -5688,7 +5655,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "274",
+            "position": "272",
             "rotated": false,
             "notes": ""
         },
@@ -5709,7 +5676,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "275",
+            "position": "273",
             "rotated": false,
             "notes": ""
         },
@@ -5730,7 +5697,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "276",
+            "position": "274",
             "rotated": false,
             "notes": ""
         },
@@ -5751,7 +5718,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "277",
+            "position": "275",
             "rotated": false,
             "notes": ""
         },
@@ -5772,7 +5739,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "278",
+            "position": "276",
             "rotated": false,
             "notes": ""
         },
@@ -5793,7 +5760,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "279",
+            "position": "277",
             "rotated": false,
             "notes": ""
         },
@@ -5814,7 +5781,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "280",
+            "position": "278",
             "rotated": false,
             "notes": ""
         },
@@ -5835,7 +5802,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "281",
+            "position": "279",
             "rotated": false,
             "notes": ""
         },
@@ -5856,7 +5823,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "282",
+            "position": "280",
             "rotated": false,
             "notes": ""
         },
@@ -5877,7 +5844,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "283",
+            "position": "281",
             "rotated": false,
             "notes": ""
         },
@@ -5898,7 +5865,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "284",
+            "position": "282",
             "rotated": false,
             "notes": ""
         },
@@ -5919,7 +5886,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "285",
+            "position": "283",
             "rotated": false,
             "notes": ""
         },
@@ -5940,7 +5907,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "286",
+            "position": "284",
             "rotated": false,
             "notes": ""
         },
@@ -5961,7 +5928,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "287",
+            "position": "285",
             "rotated": false,
             "notes": ""
         },
@@ -5982,7 +5949,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "288",
+            "position": "286",
             "rotated": false,
             "notes": ""
         },
@@ -6003,7 +5970,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "289",
+            "position": "287",
             "rotated": false,
             "notes": ""
         },
@@ -6024,7 +5991,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "290",
+            "position": "288",
             "rotated": false,
             "notes": ""
         },
@@ -6045,7 +6012,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "291",
+            "position": "289",
             "rotated": false,
             "notes": ""
         },
@@ -6066,7 +6033,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "292",
+            "position": "290",
             "rotated": false,
             "notes": ""
         },
@@ -6087,7 +6054,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "293",
+            "position": "291",
             "rotated": false,
             "notes": ""
         },
@@ -6108,7 +6075,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "294",
+            "position": "292",
             "rotated": false,
             "notes": ""
         },
@@ -6129,7 +6096,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "295",
+            "position": "293",
             "rotated": false,
             "notes": ""
         },
@@ -6150,7 +6117,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "296",
+            "position": "294",
             "rotated": false,
             "notes": ""
         },
@@ -6171,7 +6138,7 @@
             "loyalty": "",
             "artist": "xu_carman",
             "alias": "",
-            "position": "297",
+            "position": "295",
             "rotated": false,
             "notes": ""
         },
@@ -6192,7 +6159,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "298",
+            "position": "296",
             "rotated": false,
             "notes": ""
         },
@@ -6213,7 +6180,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "299",
+            "position": "297",
             "rotated": false,
             "notes": ""
         },
@@ -6234,7 +6201,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "300",
+            "position": "298",
             "rotated": false,
             "notes": ""
         },
@@ -6255,7 +6222,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "301",
+            "position": "299",
             "rotated": false,
             "notes": ""
         },
@@ -6276,7 +6243,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "302",
+            "position": "300",
             "rotated": false,
             "notes": ""
         },
@@ -6297,7 +6264,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "303",
+            "position": "301",
             "rotated": false,
             "notes": ""
         },
@@ -6318,7 +6285,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "304",
+            "position": "302",
             "rotated": false,
             "notes": ""
         },
@@ -6339,7 +6306,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "305",
+            "position": "303",
             "rotated": false,
             "notes": ""
         },
@@ -6360,7 +6327,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "306",
+            "position": "304",
             "rotated": false,
             "notes": ""
         },
@@ -6381,7 +6348,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "307",
+            "position": "305",
             "rotated": false,
             "notes": ""
         },
@@ -6402,7 +6369,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "308",
+            "position": "306",
             "rotated": false,
             "notes": ""
         },
@@ -6423,7 +6390,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "309",
+            "position": "307",
             "rotated": false,
             "notes": ""
         },
@@ -6444,7 +6411,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "310",
+            "position": "308",
             "rotated": false,
             "notes": ""
         },
@@ -6465,7 +6432,7 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "311",
+            "position": "309",
             "rotated": false,
             "notes": ""
         },
@@ -6486,9 +6453,42 @@
             "loyalty": "",
             "artist": "HOYOVERSE",
             "alias": "",
-            "position": "312",
+            "position": "310",
             "rotated": false,
             "notes": ""
+        },
+        {
+            "card_name": "Nihilux",
+            "color": "BR",
+            "rarity": "mythic",
+            "type": "Legendary Creature \u2014 Avatar",
+            "number": 224,
+            "color_identity": "BR",
+            "cost": "{B}{R}",
+            "rules_text": "Flash\n{1}, {T}, Discard a card: Draw a card.\n[i]Delirium[/i] \u2014 At the beginning of your upkeep, if there are four or more card types among cards in your graveyard, exile Nihilux, then return it to the battlefield transformed under its owner's control.",
+            "flavor_text": "[i][/i]",
+            "pt": "2/3",
+            "special_text": "",
+            "shape": "transform double faced",
+            "set": "HSR",
+            "loyalty": "",
+            "artist": "HOYOVERSE",
+            "alias": "",
+            "position": "311",
+            "card_name2": "Aha, Aeon of Elation",
+            "color2": "BR",
+            "type2": "Legendary Planeswalker \u2014 Aha",
+            "cost2": "",
+            "rules_text2": "Whenever you discard a nonland card, you may cast it from your graveyard.\n[+1]: Discard a card, then draw a card.\n[-2]: The owner of target permanent shuffles it into their library, then reveals the top card of their library. If it's a permanent card, they put it onto the battlefield.",
+            "flavor_text2": "[i][/i]",
+            "pt2": "",
+            "special_text2": "Whenever you discard a nonland card, you may cast it from your graveyard.\n[+1]: Discard a card, then draw a card.\n[-2]: The owner of target permanent shuffles it into their library, then reveals the top card of their library. If it's a permanent card, they put it onto the battlefield.",
+            "loyalty2": "3",
+            "artist2": "HOYOVERSE",
+            "alias2": "",
+            "rules_text3": "",
+            "rotated": false,
+            "notes": "\n"
         }
     ]
 }

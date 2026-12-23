@@ -1,4 +1,46 @@
-﻿VERSION 34 CHANGELOG
+﻿VERSION 35 CHANGELOG
+====================
+
+Cosmic Reversal added.
+
+Cosmic Reboot removed.
+
+Path of Elation
+rules_text: [i](Gain the next level as a sorcery to add its ability.)[/i]
+When this Class enters, put a menace counter on target creature you control.
+{B} Level 2
+Whenever a player draws their second card each turn, that player discards a card.
+{1}{R}{B} Level 3
+Whenever one or more cards are put into a graveyard from a hand or library, this Class deals 1 damage to target player and you gain 1 life.
+ => [i](Gain the next level as a sorcery to add its ability.)[/i]
+When this Class enters, put a menace counter on target creature you control.
+{B} Level 2
+Whenever a player draws their second card each turn, you may have each player discard a card.
+{1}{R}{B} Level 3
+Whenever one or more cards are put into a player's graveyard from their hand or library, this Class deals 1 damage to target player and you gain 1 life.
+
+special_text: [i](Gain the next level as a sorcery to add its ability.)[/i]
+When this Class enters, put a menace counter on target creature you control.
+{B} Level 2
+Whenever a player draws their second card each turn, that player discards a card.
+{1}{R}{B} Level 3
+Whenever one or more cards are put into a graveyard from a hand or library, this Class deals 1 damage to target player and you gain 1 life.
+ => [i](Gain the next level as a sorcery to add its ability.)[/i]
+When this Class enters, put a menace counter on target creature you control.
+{B} Level 2
+Whenever a player draws their second card each turn, you may have each player discard a card.
+{1}{R}{B} Level 3
+Whenever one or more cards are put into a player's graveyard from their hand or library, this Class deals 1 damage to target player and you gain 1 life.
+
+
+Nihilux
+rules_text: [i]Delirium[/i] — When Nihilux enters and at the beginning of your upkeep, if there are four or more card types among cards in your graveyard, transform Nihilux. => Flash
+{1}, {T}, Discard a card: Draw a card.
+[i]Delirium[/i] — At the beginning of your upkeep, if there are four or more card types among cards in your graveyard, exile Nihilux, then return it to the battlefield transformed under its owner's control.
+flavor_text: [i]“Look! That's me breaking the fourth wall.”[/i] => [i][/i]
+
+
+VERSION 34 CHANGELOG
 ====================
 
 Cosmic Reboot added.
